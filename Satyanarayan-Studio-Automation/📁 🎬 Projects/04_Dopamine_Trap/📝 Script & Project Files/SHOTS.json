@@ -1,0 +1,151 @@
+{
+  "style": "sticker",
+  "aspect": "9:16",
+  "world": {
+    "era": "modern digital era",
+    "location": "minimalist flat-lay desk and psychology notebook",
+    "theme": "the dopamine scrolling loop and attention recovery"
+  },
+  "shots": [
+    {
+      "name": "ct_smartphone",
+      "kind": "asset",
+      "archetype": "tool or machine",
+      "subject": "a sleek modern smartphone displaying colourful app notifications",
+      "material": "clean glass screen and dark matte frame",
+      "view": "front isometric angle, flat vector illustration sticker",
+      "line": "01",
+      "cue": "फोन"
+    },
+    {
+      "name": "ct_clock_spinning",
+      "kind": "asset",
+      "archetype": "tool or machine",
+      "subject": "an analog clock face with blurred spinning hands showing passage of time",
+      "material": "white clock face with bold black hour markings and red second hand",
+      "view": "direct frontal view, clean sticker style",
+      "line": "01",
+      "cue": "घंटे"
+    },
+    {
+      "name": "ct_stickman_scrolling",
+      "kind": "asset",
+      "archetype": "a person in profession dress",
+      "subject": "a minimal bold ink stickman character staring down transfixed at a glowing screen",
+      "material": "clean black line-art with gentle ink shading",
+      "view": "side profile silhouette on paper",
+      "line": "01",
+      "cue": "रील्स"
+    },
+    {
+      "name": "ct_human_brain",
+      "kind": "asset",
+      "archetype": "animal",
+      "subject": "stylized human brain with glowing neural networks and circuit pathways",
+      "material": "flat pastel pink and electric cyan accents",
+      "view": "side lateral view, clean vector infographic sticker",
+      "line": "02",
+      "cue": "ट्रैप"
+    },
+    {
+      "name": "ct_dopamine_flask",
+      "kind": "asset",
+      "archetype": "food / drink / product",
+      "subject": "a glowing laboratory chemical flask with bubbling bright yellow liquid labeled dopamine",
+      "material": "translucent glass beaker with golden drops",
+      "view": "three-quarter upright view",
+      "line": "02",
+      "cue": "डोपामाइन"
+    },
+    {
+      "name": "ct_swipe_hand",
+      "kind": "asset",
+      "archetype": "tool or machine",
+      "subject": "a stylized cartoon hand performing a quick upward swipe motion with dynamic swoosh trails",
+      "material": "bold flat illustration with motion lines",
+      "view": "front angle gesture",
+      "line": "03",
+      "cue": "स्वाइप"
+    },
+    {
+      "name": "ct_energy_spark",
+      "kind": "asset",
+      "archetype": "symbol / flag",
+      "subject": "a vibrant electric energy starburst spark symbol",
+      "material": "golden yellow and electric orange sharp burst shape",
+      "view": "flat graphic symbol sticker",
+      "line": "03",
+      "cue": "स्पाइक"
+    },
+    {
+      "name": "ct_slot_machine",
+      "kind": "asset",
+      "archetype": "building / fort / factory",
+      "subject": "a retro casino slot machine displaying triple lucky seven symbols and a pulled side lever",
+      "material": "vintage red casing with polished chrome rims and flashing lights",
+      "view": "isometric front perspective",
+      "line": "04",
+      "cue": "स्लॉट"
+    },
+    {
+      "name": "ct_mystery_box",
+      "kind": "asset",
+      "archetype": "document / treaty / ledger",
+      "subject": "a wrapped surprise gift box with a glowing mystery question mark floating above",
+      "material": "vibrant purple gift wrap with golden ribbon bow",
+      "view": "three-quarter perspective sticker",
+      "line": "04",
+      "cue": "माइंड-ब्लोइंग।"
+    },
+    {
+      "name": "ct_goldfish_bowl",
+      "kind": "asset",
+      "archetype": "animal",
+      "subject": "a small cute orange goldfish swimming inside a round clear glass fishbowl",
+      "material": "crystal glass bowl with blue tinted water and an orange goldfish",
+      "view": "front eye-level view",
+      "line": "05",
+      "cue": "गोल्डफिश"
+    },
+    {
+      "name": "ct_hourglass_cracked",
+      "kind": "asset",
+      "archetype": "tool or machine",
+      "subject": "a wooden sand hourglass with falling golden sand grains running out",
+      "material": "polished mahogany wood base with clear glass bulbs",
+      "view": "vertical frontal view sticker",
+      "line": "05",
+      "cue": "अटेंशन"
+    },
+    {
+      "name": "ct_morning_sun",
+      "kind": "asset",
+      "archetype": "plant or crop",
+      "subject": "a bright smiling cheerful cartoon morning sun rising with warm radiant rays",
+      "material": "warm golden yellow and soft orange pastel sticker",
+      "view": "frontal emblem illustration",
+      "line": "06",
+      "cue": "सुबह"
+    },
+    {
+      "name": "ct_timer_60m",
+      "kind": "asset",
+      "archetype": "tool or machine",
+      "subject": "a circular kitchen stopwatch timer marked with a bold 60 minutes indicator dial",
+      "material": "white matte plastic with bold black numerals and emerald green reset button",
+      "view": "clean top-down flat-lay angle",
+      "line": "06",
+      "cue": "60"
+    },
+    {
+      "name": "ct_target_bullseye",
+      "kind": "asset",
+      "archetype": "symbol / flag",
+      "subject": "an archery target board with a red arrow hit dead center in the bullseye",
+      "material": "concentric red and white circular target rings with feathered red dart",
+      "view": "three-quarter angled triumph sticker",
+      "line": "07",
+      "cue": "फोकस"
+    }
+  ]
+}

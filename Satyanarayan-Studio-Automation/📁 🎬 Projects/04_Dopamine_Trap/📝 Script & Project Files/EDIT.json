@@ -1,0 +1,310 @@
+{
+  "style": "sticker",
+  "aspect": "9:16",
+  "scenes": [
+    {
+      "id": "s01_intro",
+      "at": 0.0,
+      "layout": "trio",
+      "bg": "paper",
+      "camera": {
+        "move": "zoom_in"
+      },
+      "transition": "cut",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "THE ATTENTION TRAP",
+          "design": "bar"
+        },
+        {
+          "type": "title",
+          "text": "सिर्फ *5 मिनट*?",
+          "at": "5"
+        },
+        {
+          "type": "asset",
+          "name": "ct_smartphone",
+          "slot": "a",
+          "label": "स्मार्टफोन",
+          "at": "फोन"
+        },
+        {
+          "type": "asset",
+          "name": "ct_clock_spinning",
+          "slot": "b",
+          "label": "2 घंटे बीत गए",
+          "at": "घंटे"
+        },
+        {
+          "type": "asset",
+          "name": "ct_stickman_scrolling",
+          "slot": "c",
+          "label": "एंडलेस स्क्रॉल",
+          "at": "रील्स"
+        }
+      ]
+    },
+    {
+      "id": "s02_neuroscience",
+      "at": "@02",
+      "layout": "duo",
+      "bg": "paper",
+      "camera": {
+        "move": "pan_right"
+      },
+      "transition": "whip_right",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "NEUROSCIENCE",
+          "design": "chip"
+        },
+        {
+          "type": "title",
+          "text": "डोपामाइन *लूप*",
+          "at": "डोपामाइन"
+        },
+        {
+          "type": "asset",
+          "name": "ct_human_brain",
+          "slot": "left",
+          "label": "ह्यूमन ब्रेन",
+          "at": "न्यूरोलॉजिकल"
+        },
+        {
+          "type": "asset",
+          "name": "ct_dopamine_flask",
+          "slot": "right",
+          "label": "Dopamine Hit",
+          "at": "डोपामाइन"
+        },
+        {
+          "type": "keyword",
+          "text": "स्मार्ट ट्रैप",
+          "slot": "label",
+          "at": "ट्रैप"
+        }
+      ]
+    },
+    {
+      "id": "s03_trigger",
+      "at": "@03",
+      "layout": "hero",
+      "bg": "paper",
+      "camera": {
+        "move": "punch_in"
+      },
+      "transition": "cut",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "THE TRIGGER",
+          "design": "bracket"
+        },
+        {
+          "type": "title",
+          "text": "हर स्वाइप पर *स्पाइक*",
+          "at": "स्वाइप"
+        },
+        {
+          "type": "asset",
+          "name": "ct_swipe_hand",
+          "slot": "right",
+          "label": "Upward Swipe",
+          "at": "स्वाइप"
+        },
+        {
+          "type": "keyword",
+          "text": "डोपामाइन रिलीज",
+          "slot": "label",
+          "at": "रिलीज"
+        },
+        {
+          "type": "stamp",
+          "text": "SPIKE",
+          "slot": "stamp",
+          "design": "seal",
+          "at": "स्पाइक"
+        }
+      ]
+    },
+    {
+      "id": "s04_slot_machine",
+      "at": "@04",
+      "layout": "focus",
+      "bg": "paper",
+      "camera": {
+        "move": "zoom_in"
+      },
+      "transition": "whip_left",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "CASINO PSYCHOLOGY",
+          "design": "rule"
+        },
+        {
+          "type": "keyword",
+          "text": "दिमाग की *स्लॉट मशीन*",
+          "slot": "l1",
+          "at": "स्लॉट"
+        },
+        {
+          "type": "asset",
+          "name": "ct_slot_machine",
+          "slot": "center",
+          "label": "777 Jackpot",
+          "at": "स्लॉट"
+        },
+        {
+          "type": "asset",
+          "name": "ct_mystery_box",
+          "slot": "r1",
+          "label": "सरप्राइज",
+          "at": "अगली"
+        },
+        {
+          "type": "keyword",
+          "text": "वेरिएबल रिवॉर्ड",
+          "slot": "l2",
+          "at": "कसीनो"
+        },
+        {
+          "type": "stamp",
+          "text": "ADDICTIVE",
+          "slot": "stamp",
+          "design": "rubber",
+          "at": "बोरिंग"
+        }
+      ]
+    },
+    {
+      "id": "s05_goldfish",
+      "at": "@05",
+      "layout": "duo",
+      "bg": "paper",
+      "camera": {
+        "move": "pan_left"
+      },
+      "transition": "cut",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "THE DANGER",
+          "design": "index"
+        },
+        {
+          "type": "title",
+          "text": "अटेंशन स्पैन *क्रैश*",
+          "at": "अटेंशन"
+        },
+        {
+          "type": "asset",
+          "name": "ct_goldfish_bowl",
+          "slot": "left",
+          "label": "गोल्डफिश",
+          "at": "गोल्डफिश"
+        },
+        {
+          "type": "asset",
+          "name": "ct_hourglass_cracked",
+          "slot": "right",
+          "label": "समय खत्म",
+          "at": "छोटा"
+        },
+        {
+          "type": "keyword",
+          "text": "8 सेकंड स्पैन",
+          "slot": "label",
+          "at": "नतीजा"
+        }
+      ]
+    },
+    {
+      "id": "s06_reset",
+      "at": "@06",
+      "layout": "hero",
+      "bg": "paper",
+      "camera": {
+        "move": "punch_in"
+      },
+      "transition": "whip_right",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "THE RESET HACK",
+          "design": "bar"
+        },
+        {
+          "type": "title",
+          "text": "पहला *60 मिनट*",
+          "at": "w:60"
+        },
+        {
+          "type": "asset",
+          "name": "ct_morning_sun",
+          "slot": "right",
+          "label": "मॉर्निंग रूटीन",
+          "at": "सुबह"
+        },
+        {
+          "type": "keyword",
+          "text": "नो स्क्रीन",
+          "slot": "label",
+          "at": "फोन"
+        },
+        {
+          "type": "stamp",
+          "text": "SOLUTION",
+          "slot": "stamp",
+          "design": "tape",
+          "at": "सीक्रेट"
+        }
+      ]
+    },
+    {
+      "id": "s07_focus",
+      "at": "@07",
+      "layout": "focus",
+      "bg": "paper",
+      "camera": {
+        "move": "settle"
+      },
+      "transition": "cut",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "VICTORY",
+          "design": "chip"
+        },
+        {
+          "type": "keyword",
+          "text": "फोकस *100%*",
+          "slot": "l1",
+          "at": "फोकस"
+        },
+        {
+          "type": "asset",
+          "name": "ct_target_bullseye",
+          "slot": "center",
+          "label": "Focus Locked",
+          "at": "फोकस"
+        },
+        {
+          "type": "keyword",
+          "text": "डे 1 रिज़ल्ट",
+          "slot": "r1",
+          "at": "लौटने"
+        },
+        {
+          "type": "stamp",
+          "text": "UNLOCKED",
+          "slot": "stamp",
+          "design": "rubber",
+          "at": "दिन"
+        }
+      ]
+    }
+  ]
+}
