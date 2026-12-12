@@ -1,0 +1,15 @@
+{
+  "phase": "recon",
+  "completed_criteria": [],
+  "pending_criteria": [],
+  "files_touched": [
+    "/dev/null"
+  ],
+  "known_failures": [],
+  "last_successful_action": null,
+  "next_action": null,
+  "read_files": [],
+  "last_updated": "2026-11-30T02:27:31.357394+00:00",
+  "impact_graph": {},
+  "verification_targets": []
+}

@@ -1,0 +1,14 @@
+{
+  "mode": "implement",
+  "objective": "Setup Telegram skills broadcaster for topic Skills in Genius Trading Wallah",
+  "acceptance_criteria": [
+    {
+      "id": "AC1",
+      "statement": "Telegram Skills Notifier setup"
+    }
+  ],
+  "required_validators": [],
+  "validators": [],
+  "budget": "balanced",
+  "session_key": "conversation-8eb531f965c40a3288ef647a"
+}

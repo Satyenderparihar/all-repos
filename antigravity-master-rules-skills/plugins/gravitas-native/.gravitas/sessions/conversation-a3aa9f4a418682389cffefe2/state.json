@@ -1,0 +1,74 @@
+{
+  "phase": "recon",
+  "completed_criteria": [],
+  "pending_criteria": [],
+  "files_touched": [
+    "(.*?)</script>',",
+    "script",
+    "script[^>]*>(.*?)</script>',",
+    "title>(.*?)</title>',"
+  ],
+  "known_failures": [
+    {
+      "tool": "write_to_file",
+      "input_summary": {
+        "Content": "# test",
+        "Path": "/data/user/0/com.termux/files/home/projects/.keep"
+      },
+      "fingerprint": "09e0fae7945e40aa",
+      "error": "",
+      "timestamp": "2026-11-30T10:03:09.132396+00:00"
+    },
+    {
+      "tool": "run_workflow",
+      "input_summary": {
+        "Cwd": "/data/user/0/ai.antigem/files/home",
+        "Description": "Search FuelDetailFragment strings",
+        "Script": "import zipfile\nimport re\n\napk_path = \"/data/app/~~t5UN1jQyys-cYzc8m8TuIg==/com.bpcl.hellob2c-Tp3iFaSj4ifV_GlVJ3hF1Q==/base.apk\"\nwith zipfile.ZipFile(apk_path, 'r') as z:\n    for dex in ['classes.dex', 'classes3.dex']:\n        data = z.read(dex)\n        idx = 0\n        while True:\n            pos = data.find(b'FuelDetailFragment', idx)\n            if pos == -1:\n                break\n            # print surrounding 300 bytes\n            start = max(0, pos - 200)\n            end = min(len(data), pos + 400)\n            chunk = data[start:end]\n            strings = re.findall(b'[\\x20-\\x7e]{4,}', chunk)\n            print(\"Found nearby strings:\", [s.decode('latin1') for s in strings if any(c in s.lower() for c in ['smart', 'fuel', 'click', 'tab', 'btn'])])\n            idx = pos + 20\n",
+        "WaitMsBeforeAsync": 5000
+      },
+      "fingerprint": "4ffad254f50b7733",
+      "error": "",
+      "timestamp": "2026-11-30T10:16:20.215221+00:00"
+    }
+  ],
+  "last_successful_action": null,
+  "next_action": null,
+  "read_files": [],
+  "impact_graph": {
+    "(.*?)</script>',": {
+      "callers": [],
+      "tests": [],
+      "config": [],
+      "importers": [],
+      "symbols": [],
+      "co_changed": []
+    },
+    "script": {
+      "callers": [],
+      "tests": [],
+      "config": [],
+      "importers": [],
+      "symbols": [],
+      "co_changed": []
+    },
+    "script[^>]*>(.*?)</script>',": {
+      "callers": [],
+      "tests": [],
+      "config": [],
+      "importers": [],
+      "symbols": [],
+      "co_changed": []
+    },
+    "title>(.*?)</title>',": {
+      "callers": [],
+      "tests": [],
+      "config": [],
+      "importers": [],
+      "symbols": [],
+      "co_changed": []
+    }
+  },
+  "verification_targets": [],
+  "last_updated": "2026-11-30T11:16:03.721657+00:00"
+}

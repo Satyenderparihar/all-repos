@@ -1,0 +1,119 @@
+{
+  "mcpServers": {
+    "android_automation_mcp": {
+      "headers": {
+        "X-Device-Id": "16618678780509b1"
+      },
+      "serverUrl": "http://127.0.0.1:8765/android"
+    },
+    "browser_mcp": {
+      "headers": {
+        "X-Device-Id": "16618678780509b1"
+      },
+      "serverUrl": "http://127.0.0.1:8765/browser"
+    },
+    "canva": {
+      "disabled": false,
+      "serverUrl": "https://mcp.canva.com/mcp"
+    },
+    "custom_plugin_developer_mcp": {
+      "headers": {
+        "X-Device-Id": "16618678780509b1"
+      },
+      "serverUrl": "http://127.0.0.1:8765/extension_developer"
+    },
+    "extension_2d-video-editing-studio": {
+      "headers": {
+        "X-Device-Id": "16618678780509b1"
+      },
+      "serverUrl": "http://127.0.0.1:8865/mcp?extension=2d-video-editing-studio"
+    },
+    "extension_3d-video-editing-part-1": {
+      "headers": {
+        "X-Device-Id": "16618678780509b1"
+      },
+      "serverUrl": "http://127.0.0.1:8865/mcp?extension=3d-video-editing-part-1"
+    },
+    "extension_satyanarayan-chat-vault": {
+      "headers": {
+        "X-Device-Id": "16618678780509b1"
+      },
+      "serverUrl": "http://127.0.0.1:8865/mcp?extension=satyanarayan-chat-vault"
+    },
+    "extension_satyanarayan-plugin-doctor": {
+      "headers": {
+        "X-Device-Id": "16618678780509b1"
+      },
+      "serverUrl": "http://127.0.0.1:8865/mcp?extension=satyanarayan-plugin-doctor"
+    },
+    "extension_satyanarayan-superfast-studio": {
+      "headers": {
+        "X-Device-Id": "16618678780509b1"
+      },
+      "serverUrl": "http://127.0.0.1:8865/mcp?extension=satyanarayan-superfast-studio"
+    },
+    "google_flow_mcp": {
+      "headers": {
+        "X-Device-Id": "16618678780509b1"
+      },
+      "serverUrl": "http://127.0.0.1:8865/mcp?extension=google-flow"
+    },
+    "jarvis_mcp": {
+      "headers": {
+        "X-Device-Id": "16618678780509b1"
+      },
+      "serverUrl": "http://127.0.0.1:8765/jarvis"
+    },
+    "mini_app_developer_mcp": {
+      "headers": {
+        "X-Device-Id": "16618678780509b1"
+      },
+      "serverUrl": "http://127.0.0.1:8765/mini_app_developer"
+    },
+    "notes_mcp": {
+      "headers": {
+        "X-Device-Id": "16618678780509b1"
+      },
+      "serverUrl": "http://127.0.0.1:8765/notes"
+    },
+    "stitch": {
+      "headers": {
+        "X-Goog-Api-Key": ""
+      },
+      "serverUrl": "https://stitch.googleapis.com/mcp"
+    },
+    "terminal_mcp": {
+      "headers": {
+        "X-Device-Id": "16618678780509b1"
+      },
+      "serverUrl": "http://127.0.0.1:8765/terminal"
+    },
+    "extension_satyanarayan-clocked-ai": {
+      "headers": {
+        "X-Device-Id": "16618678780509b1"
+      },
+      "serverUrl": "http://127.0.0.1:8865/mcp?extension=satyanarayan-clocked-ai"
+    },
+    "extension_satyanarayan-starter": {
+      "headers": {
+        "X-Device-Id": "16618678780509b1"
+      },
+      "serverUrl": "http://127.0.0.1:8865/mcp?extension=satyanarayan-starter"
+    },
+    "extension_satyanarayan-social-autopilot": {
+      "headers": {
+        "X-Device-Id": "16618678780509b1"
+      },
+      "serverUrl": "http://127.0.0.1:8865/mcp?extension=satyanarayan-social-autopilot"
+    },
+    "theme_mcp": {
+      "serverUrl": "http://127.0.0.1:8767/theme",
+      "headers": {
+        "X-Device-Id": "16618678780509b1"
+      }
+    },
+    "beacon": {
+      "url": "https://beacon.host/mcp"
+    }
+  }
+}

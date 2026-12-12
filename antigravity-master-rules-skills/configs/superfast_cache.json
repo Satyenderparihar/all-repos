@@ -1,0 +1,123 @@
+{
+  "version": "2.0.0",
+  "last_generated": "2026-11-27T09:19:22.458413",
+  "creator": "Satyanarayan Verma",
+  "studio": "Satyanarayan Studio Automation",
+  "root": "/data/user/0/ai.antigem/files/home/projects/Satyanarayan-Studio-Automation",
+  "active_projects": {
+    "01_Overthinking_30s_Rule": {
+      "path": "/data/user/0/ai.antigem/files/home/projects/Satyanarayan-Studio-Automation/📁 🎬 Projects/01_Overthinking_30s_Rule",
+      "has_shots": false,
+      "has_lines": false,
+      "has_edit": false
+    },
+    "02_Placebo_Money": {
+      "path": "/data/user/0/ai.antigem/files/home/projects/Satyanarayan-Studio-Automation/📁 🎬 Projects/02_Placebo_Money",
+      "has_shots": false,
+      "has_lines": false,
+      "has_edit": false
+    },
+    "03_Compound_Rule": {
+      "path": "/data/user/0/ai.antigem/files/home/projects/Satyanarayan-Studio-Automation/📁 🎬 Projects/03_Compound_Rule",
+      "has_shots": false,
+      "has_lines": false,
+      "has_edit": false
+    },
+    "04_Dopamine_Trap": {
+      "path": "/data/user/0/ai.antigem/files/home/projects/Satyanarayan-Studio-Automation/📁 🎬 Projects/04_Dopamine_Trap",
+      "has_shots": false,
+      "has_lines": false,
+      "has_edit": false
+    },
+    "05_72_Hour_Rule_Japanese_Secret": {
+      "path": "/data/user/0/ai.antigem/files/home/projects/Satyanarayan-Studio-Automation/📁 🎬 Projects/05_72_Hour_Rule_Japanese_Secret",
+      "has_shots": false,
+      "has_lines": false,
+      "has_edit": false
+    },
+    "06_Binance_Scam_Exposed": {
+      "path": "/data/user/0/ai.antigem/files/home/projects/Satyanarayan-Studio-Automation/📁 🎬 Projects/06_Binance_Scam_Exposed",
+      "has_shots": false,
+      "has_lines": false,
+      "has_edit": false
+    },
+    "07_Feynman_Technique_10x_Faster": {
+      "path": "/data/user/0/ai.antigem/files/home/projects/Satyanarayan-Studio-Automation/📁 🎬 Projects/07_Feynman_Technique_10x_Faster",
+      "has_shots": true,
+      "has_lines": false,
+      "has_edit": true
+    },
+    "08_Claude_Instagram_Auto_Reels": {
+      "path": "/data/user/0/ai.antigem/files/home/projects/Satyanarayan-Studio-Automation/📁 🎬 Projects/08_Claude_Instagram_Auto_Reels",
+      "has_shots": false,
+      "has_lines": false,
+      "has_edit": true
+    },
+    "09_Free_Business_Email_Cloudflare": {
+      "path": "/data/user/0/ai.antigem/files/home/projects/Satyanarayan-Studio-Automation/📁 🎬 Projects/09_Free_Business_Email_Cloudflare",
+      "has_shots": true,
+      "has_lines": true,
+      "has_edit": true
+    },
+    "10_Hermes_Agent_Autonomous_AI_Reel": {
+      "path": "/data/user/0/ai.antigem/files/home/projects/Satyanarayan-Studio-Automation/📁 🎬 Projects/10_Hermes_Agent_Autonomous_AI_Reel",
+      "has_shots": false,
+      "has_lines": false,
+      "has_edit": false
+    },
+    "11_Canvix_Free_Canva_Alternative": {
+      "path": "/data/user/0/ai.antigem/files/home/projects/Satyanarayan-Studio-Automation/📁 🎬 Projects/11_Canvix_Free_Canva_Alternative",
+      "has_shots": false,
+      "has_lines": false,
+      "has_edit": false
+    },
+    "mobile_tv_explainer": {
+      "path": "/data/user/0/ai.antigem/files/home/projects/Satyanarayan-Studio-Automation/📁 🎬 Projects/mobile_tv_explainer",
+      "has_shots": false,
+      "has_lines": false,
+      "has_edit": false
+    },
+    "🎬 Cloudflare Security Audit AI": {
+      "path": "/data/user/0/ai.antigem/files/home/projects/Satyanarayan-Studio-Automation/📁 🎬 Projects/🎬 Cloudflare Security Audit AI",
+      "has_shots": false,
+      "has_lines": false,
+      "has_edit": false
+    },
+    "🎬 Kinetic Portfolio Showcase": {
+      "path": "/data/user/0/ai.antigem/files/home/projects/Satyanarayan-Studio-Automation/📁 🎬 Projects/🎬 Kinetic Portfolio Showcase",
+      "has_shots": false,
+      "has_lines": false,
+      "has_edit": false
+    },
+    "12_Top_3_God_Tier_GitHub_Repos": {
+      "path": "/data/user/0/ai.antigem/files/home/projects/Satyanarayan-Studio-Automation/📁 🎬 Projects/12_Top_3_God_Tier_GitHub_Repos",
+      "has_shots": false,
+      "has_lines": false,
+      "has_edit": false
+    },
+    "13_DeepSeek_Free_Claude_Code_Alternative": {
+      "path": "/data/user/0/ai.antigem/files/home/projects/Satyanarayan-Studio-Automation/📁 🎬 Projects/13_DeepSeek_Free_Claude_Code_Alternative",
+      "has_shots": false,
+      "has_lines": false,
+      "has_edit": false
+    },
+    "14_Claude_Free_1M_Tokens_FreeModel": {
+      "path": "/data/user/0/ai.antigem/files/home/projects/Satyanarayan-Studio-Automation/📁 🎬 Projects/14_Claude_Free_1M_Tokens_FreeModel",
+      "has_shots": false,
+      "has_lines": false,
+      "has_edit": false
+    }
+  },
+  "counts": {
+    "projects": 17,
+    "native_skills": 43,
+    "extension_skills": 109
+  },
+  "critical_paths": {
+    "studio_py": "/data/user/0/ai.antigem/files/home/projects/Satyanarayan-Studio-Automation/studio.py",
+    "sync_py": "/data/user/0/ai.antigem/files/home/projects/Satyanarayan-Studio-Automation/📁 ⚙️ Core Engine/📁 🔄 Sync & Workspace/satyanarayan_realtime_sync.py",
+    "organizer_py": "/data/user/0/ai.antigem/files/home/projects/Satyanarayan-Studio-Automation/📁 ⚙️ Core Engine/📁 🔄 Sync & Workspace/satyanarayan_workspace_organizer.py",
+    "user_memory": "/data/user/0/ai.antigem/files/home/projects/Satyanarayan-Studio-Automation/📁 💾 Persistent Memory/user_work_memory.json",
+    "persistent_memory": "/data/user/0/ai.antigem/files/home/projects/Satyanarayan-Studio-Automation/📁 💾 Persistent Memory"
+  }
+}

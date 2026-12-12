@@ -1,0 +1,49 @@
+{
+  "phase": "recon",
+  "completed_criteria": [],
+  "pending_criteria": [],
+  "files_touched": [
+    "meta"
+  ],
+  "known_failures": [
+    {
+      "tool": "run_workflow",
+      "input_summary": {
+        "Cwd": "/data/user/0/ai.antigem/files/home",
+        "Description": "Extract text from cropped frame areas",
+        "Script": "import cv2\nimport subprocess\nimport glob\nimport os\n\nfor f in sorted(glob.glob(\"downloads/frames/*.jpg\")):\n    img = cv2.imread(f)\n    h, w, _ = img.shape\n    # Crop upper-mid (subtitles/captions) and lower\n    # Subtitles usually in middle or bottom third\n    sub_crop = img[int(h*0.3):int(h*0.8), 0:w]\n    crop_path = f.replace(\".jpg\", \"_crop.jpg\")\n    cv2.imwrite(crop_path, sub_crop)\n    res = subprocess.run(f\"tesseract {crop_path} stdout --psm 6 -l eng 2>/dev/null\", shell=True, capture_output=True, text=True)\n    t = res.stdout.strip()\n    if t:\n        print(f\"[{os.path.basename(f)}] {t}\")\n",
+        "WaitMsBeforeAsync": 10000
+      },
+      "fingerprint": "e8411cca78c2702a",
+      "error": "",
+      "timestamp": "2026-11-30T08:10:08.183341+00:00"
+    },
+    {
+      "tool": "run_workflow",
+      "input_summary": {
+        "Cwd": "/data/user/0/ai.antigem/files/home",
+        "Description": "Extract subtitle text using PIL and tesseract",
+        "Script": "from PIL import Image\nimport subprocess, glob, os\n\nfor f in sorted(glob.glob(\"downloads/frames/*.jpg\")):\n    if \"_crop\" in f: continue\n    img = Image.open(f)\n    w, h = img.size\n    # crop middle area (y: 35% to 75%)\n    crop = img.crop((0, int(h * 0.35), w, int(h * 0.85)))\n    cpath = f.replace(\".jpg\", \"_crop.jpg\")\n    crop.save(cpath)\n    res = subprocess.run(f\"tesseract {cpath} stdout --psm 11 2>/dev/null\", shell=True, capture_output=True, text=True)\n    t = res.stdout.strip()\n    if t:\n        lines = [l.strip() for l in t.splitlines() if l.strip()]\n        print(f\"=== {os.path.basename(f)} ===\")\n        print(\" | \".join(lines))\n",
+        "WaitMsBeforeAsync": 10000
+      },
+      "fingerprint": "554a9626fab39b97",
+      "error": "",
+      "timestamp": "2026-11-30T08:10:21.109245+00:00"
+    }
+  ],
+  "last_successful_action": null,
+  "next_action": null,
+  "read_files": [],
+  "impact_graph": {
+    "meta": {
+      "callers": [],
+      "tests": [],
+      "config": [],
+      "importers": [],
+      "symbols": [],
+      "co_changed": []
+    }
+  },
+  "verification_targets": [],
+  "last_updated": "2026-11-30T08:19:09.172135+00:00"
+}
