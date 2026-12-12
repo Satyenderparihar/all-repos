@@ -1,0 +1,50 @@
+[
+ {
+  "name": "bg_cyber_terminal",
+  "kind": "scene",
+  "line": "01",
+  "cue": "Claude",
+  "archetype": null,
+  "size": null
+ },
+ {
+  "name": "stk_claude_money_burn",
+  "kind": "asset",
+  "line": "01",
+  "cue": "डॉलर",
+  "archetype": null,
+  "size": null
+ },
+ {
+  "name": "stk_deepseek_whale",
+  "kind": "asset",
+  "line": "02",
+  "cue": "DeepSeek",
+  "archetype": null,
+  "size": null
+ },
+ {
+  "name": "card_kilo_interface",
+  "kind": "asset",
+  "line": "03",
+  "cue": "Kilo",
+  "archetype": null,
+  "size": null
+ },
+ {
+  "name": "stk_tokenharbor_bridge",
+  "kind": "asset",
+  "line": "04",
+  "cue": "Token",
+  "archetype": null,
+  "size": null
+ },
+ {
+  "name": "card_zero_cost_unlimited",
+  "kind": "asset",
+  "line": "06",
+  "cue": "अनलिमिटेड",
+  "archetype": null,
+  "size": null
+ }
+]

@@ -1,0 +1,8 @@
+label	kind	file	at	dur	gain_db	fade_in	fade_out
+bed	loop	audio/music/tech_and_future/cyber_pulse.mp3	0.0	all	-22	1.0	2.0
+whoosh_1	one	audio/sfx/transition/b2_film_transition_a.mp3	@01	-	-16	0	0
+stamp_1	one	audio/sfx/paper/b4_stamp_press_g.mp3	@01	-	-14	0	0
+pop_2	one	audio/sfx/foley/pop_high.mp3	@02	-	-15	0	0
+click_3	one	audio/sfx/foley/key_press.mp3	@03	-	-18	0	0
+riser_4	one	audio/sfx/transition/vacuum_riser.mp3	@04	-	-16	0	0
+cash_5	one	audio/sfx/foley/register_ding.mp3	@06	-	-14	0	0

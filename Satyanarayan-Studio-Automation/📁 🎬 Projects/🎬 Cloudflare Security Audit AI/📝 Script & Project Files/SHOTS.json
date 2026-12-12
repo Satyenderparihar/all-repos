@@ -1,0 +1,79 @@
+{
+  "style": "documentary",
+  "ratio": "9:16",
+  "world": "Cybersecurity & AI Developer Engineering Laboratory",
+  "shots": [
+    {
+      "id": "shot_01_security_glitch_lock",
+      "type": "hero",
+      "subject": "Holographic padlock with glowing red fissures of vulnerability",
+      "camera": "85mm prime lens, tight macro, slow drift punch_in",
+      "lighting": "Dark volumetric chiaroscuro with cyan & crimson laser streams",
+      "composition": "Centered lock with top 35% empty for hook text overlay"
+    },
+    {
+      "id": "shot_02_false_alarm_overload",
+      "type": "scene",
+      "subject": "Exhausted developer overwhelmed by hundreds of red alert dialogs",
+      "camera": "35mm medium shot, Dutch angle",
+      "lighting": "Harsh monitor blue & red emergency glare",
+      "composition": "Subject lower third, upper half filled with chaotic alerts"
+    },
+    {
+      "id": "shot_03_cloudflare_shield_beacon",
+      "type": "hero",
+      "subject": "Glowing Cloudflare orange glass security shield floating above circuitry",
+      "camera": "50mm eye-level, smooth cinematic rise",
+      "lighting": "Radiant amber core with cool indigo ambient fill",
+      "composition": "Centered emblem with side negative space for badges"
+    },
+    {
+      "id": "shot_04_six_phase_radar_scanner",
+      "type": "diagram",
+      "subject": "6-tier cylindrical holographic radar slicing through source code",
+      "camera": "Isometric 3D projection, steady hold",
+      "lighting": "Tri-color neon gradient (cyan, amber, violet)",
+      "composition": "Vertical column layout with phase step markers"
+    },
+    {
+      "id": "shot_05_adversarial_agent_duel",
+      "type": "hero",
+      "subject": "Two AI agent silhouettes debating bug validity across glowing table",
+      "camera": "Wide 24mm low-angle cinematic face-off",
+      "lighting": "Dramatic dual-tint rim lighting (red vs cyan)",
+      "composition": "Two figures on opposite edges, central holographic debate arena"
+    },
+    {
+      "id": "shot_06_false_positives_dissolving",
+      "type": "detail",
+      "subject": "Centrifuge dissolving false alarms and solidifying true vulnerability core",
+      "camera": "100mm macro slow pull_out",
+      "lighting": "High-contrast clinical white & ruby red",
+      "composition": "Center focus with tactile paper background texture"
+    },
+    {
+      "id": "shot_07_hardened_vault_door",
+      "type": "scene",
+      "subject": "Heavy brushed-steel biometric vault door locking into secure green state",
+      "camera": "Wide angle low perspective",
+      "lighting": "Industrial tungsten with green LED status bars",
+      "composition": "Imposing monolithic steel door"
+    },
+    {
+      "id": "shot_08_audit_report_screen",
+      "type": "prop",
+      "subject": "Developer tablet displaying REPORT.md with zero-defect checkmarks",
+      "camera": "Top-down 45 degree angle",
+      "lighting": "Soft purple ambient fill, clean sharp screen contrast",
+      "composition": "Tablet centered with room for bullet points"
+    },
+    {
+      "id": "shot_09_mobile_bullet_termux",
+      "type": "outro",
+      "subject": "Android smartphone running Termux CLI with successful audit output",
+      "camera": "Over-the-shoulder handheld look",
+      "lighting": "Cyberpunk night room with neon cyan edge glows",
+      "composition": "Phone screen clearly visible in center"
+    }
+  ]
+}
