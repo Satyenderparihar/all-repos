@@ -1,0 +1,206 @@
+[
+ {
+  "t": 1.85,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 1.95,
+  "sfx": "swish",
+  "gain": 0.7,
+  "why": "punch"
+ },
+ {
+  "t": 2.072,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 2.294,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 2.517,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 2.739,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 3.92,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 4.142,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 4.5,
+  "sfx": "impact",
+  "gain": 0.7000000000000001,
+  "why": "shake"
+ },
+ {
+  "t": 4.5,
+  "sfx": "poof",
+  "gain": 0.8,
+  "why": "appear"
+ },
+ {
+  "t": 9.69,
+  "sfx": "applause",
+  "gain": 0.8,
+  "why": "crowd cheer"
+ },
+ {
+  "t": 9.94,
+  "sfx": "swish",
+  "gain": 0.7,
+  "why": "punch"
+ },
+ {
+  "t": 15.38,
+  "sfx": "clap",
+  "gain": 1,
+  "why": "sfx"
+ },
+ {
+  "t": 15.38,
+  "sfx": "impact",
+  "gain": 0.56,
+  "why": "shake"
+ },
+ {
+  "t": 15.78,
+  "sfx": "clap",
+  "gain": 1,
+  "why": "sfx"
+ },
+ {
+  "t": 15.78,
+  "sfx": "impact",
+  "gain": 0.56,
+  "why": "shake"
+ },
+ {
+  "t": 16.18,
+  "sfx": "clap",
+  "gain": 1,
+  "why": "sfx"
+ },
+ {
+  "t": 16.18,
+  "sfx": "impact",
+  "gain": 0.7000000000000001,
+  "why": "shake"
+ },
+ {
+  "t": 27.36,
+  "sfx": "impact",
+  "gain": 0.56,
+  "why": "shake"
+ },
+ {
+  "t": 29.5,
+  "sfx": "clap",
+  "gain": 1,
+  "why": "sfx"
+ },
+ {
+  "t": 29.5,
+  "sfx": "impact",
+  "gain": 0.7000000000000001,
+  "why": "shake"
+ },
+ {
+  "t": 29.68,
+  "sfx": "clap",
+  "gain": 1,
+  "why": "sfx"
+ },
+ {
+  "t": 29.86,
+  "sfx": "clap",
+  "gain": 1,
+  "why": "sfx"
+ },
+ {
+  "t": 34.49,
+  "sfx": "clap",
+  "gain": 0.5,
+  "why": "sfx"
+ },
+ {
+  "t": 35.29,
+  "sfx": "clap",
+  "gain": 0.7,
+  "why": "sfx"
+ },
+ {
+  "t": 35.59,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "sfx"
+ },
+ {
+  "t": 35.59,
+  "sfx": "impact",
+  "gain": 0.7000000000000001,
+  "why": "shake"
+ },
+ {
+  "t": 36.51,
+  "sfx": "clap",
+  "gain": 1,
+  "why": "sfx"
+ },
+ {
+  "t": 36.51,
+  "sfx": "impact",
+  "gain": 0.84,
+  "why": "shake"
+ },
+ {
+  "t": 36.69,
+  "sfx": "clap",
+  "gain": 1,
+  "why": "sfx"
+ },
+ {
+  "t": 36.87,
+  "sfx": "clap",
+  "gain": 1,
+  "why": "sfx"
+ },
+ {
+  "t": 41.27,
+  "sfx": "flash",
+  "gain": 1,
+  "why": "flash"
+ },
+ {
+  "t": 41.37,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 41.37,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ }
+]

@@ -1,0 +1,4614 @@
+{
+ "title": "Long Legs",
+ "logline": "In this town, the more you doom scroll, the longer your legs get.",
+ "fps": 30,
+ "style": {
+  "caption": {
+   "y": 0.725
+  },
+  "clapBursts": false,
+  "saturate": 1.18,
+  "cameraSpeed": 0.6
+ },
+ "cast": {
+  "hero": {
+   "preset": "boy",
+   "shirt": "#1f7a5a",
+   "shirtDesign": "hoodie",
+   "pants": "#2a2d36",
+   "hair": "short",
+   "hairColor": "#3b2716",
+   "skin": "#e9b98f"
+  },
+  "bro": {
+   "preset": "kid",
+   "shirt": "#f28c1c",
+   "backpack": "#3a6fd6",
+   "skin": "#e9b98f",
+   "hair": "spiky",
+   "hairColor": "#3b2716"
+  },
+  "mom": {
+   "preset": "mom"
+  },
+  "student": {
+   "preset": "boy",
+   "shirt": "#2b7bf0",
+   "hair": "short",
+   "hairColor": "#1b120c"
+  },
+  "man": {
+   "preset": "dad"
+  },
+  "baller": {
+   "preset": "boy",
+   "shirt": "#e8352e",
+   "shirtDesign": "number:7",
+   "skin": "#8a5a36",
+   "bottom": "shorts"
+  },
+  "baller2": {
+   "preset": "boy",
+   "shirt": "#2b7bf0",
+   "shirtDesign": "number:3",
+   "skin": "#c58c5c",
+   "bottom": "shorts"
+  },
+  "giant": {
+   "preset": "boy",
+   "shirt": "#f2f2f2",
+   "skin": "#f5cd30",
+   "router": true
+  },
+  "teacher": {
+   "preset": "teacher"
+  },
+  "gov": {
+   "preset": "mayor"
+  },
+  "kidb": {
+   "preset": "girl"
+  },
+  "kidc": {
+   "preset": "kid",
+   "shirt": "#f783ac"
+  },
+  "worker": {
+   "preset": "worker"
+  }
+ },
+ "shots": [
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "at": [
+      -1,
+      0.3,
+      6.7
+     ],
+     "legs": 3,
+     "do": [
+      {
+       "do": "walk",
+       "at": 0,
+       "to": [
+        3,
+        0.3,
+        6.7
+       ],
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "full",
+    "angle": "eye",
+    "move": [
+     {
+      "move": "descend",
+      "amount": 0.2,
+      "ease": "glide",
+      "keep": 1
+     }
+    ]
+   },
+   "extras": {
+    "walkers": 10
+   },
+   "lines": [
+    "In this town,"
+   ],
+   "fx": [
+    {
+     "sfx": "whoosh_long",
+     "at": 0,
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "a1": {
+     "at": [
+      -2,
+      0.3,
+      6.7
+     ],
+     "legs": 2,
+     "hold": "phone",
+     "expr": "happy",
+     "do": [
+      {
+       "do": "show",
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "a1",
+    "shot": "medium",
+    "move": "ref-push"
+   },
+   "lines": [
+    "the more you"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "camera": {
+    "on": [
+     0.0,
+     3.55,
+     7.699999999999999
+    ],
+    "shot": "close",
+    "move": "ref-insert",
+    "look": [
+     0,
+     0,
+     0
+    ],
+    "focus": {
+     "on": [
+      0.0,
+      3.55,
+      7.699999999999999
+     ],
+     "strength": 0.8,
+     "depth": 0.7
+    },
+    "fit": false
+   },
+   "props": [
+    {
+     "type": "bigphone",
+     "at": [
+      0.0,
+      1.9,
+      7.6
+     ],
+     "scale": 0.5,
+     "speed": 1.6,
+     "glow": 0.8
+    }
+   ],
+   "lines": [
+    "doomscroll,"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "a2": {
+     "spot": "sidewalk",
+     "legs": 6
+    }
+   },
+   "camera": {
+    "on": [
+     0,
+     2.5,
+     6.7
+    ],
+    "shot": "medium",
+    "move": "ref-tilt-up",
+    "angle": "low"
+   },
+   "lines": [
+    "the longer"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "sidewalk",
+     "do": [
+      {
+       "do": "grow",
+       "to": 2.6,
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": [
+     0,
+     4.2,
+     6.7
+    ],
+    "shot": "full",
+    "move": "ref-push-slow"
+   },
+   "lines": [
+    "your legs get."
+   ]
+  },
+  {
+   "set": "living_room",
+   "mood": "day",
+   "camera": {
+    "on": [
+     1.5,
+     3.05,
+     2.5
+    ],
+    "shot": "extreme",
+    "move": "ref-push-slow",
+    "look": [
+     0,
+     0.5,
+     0
+    ],
+    "focus": {
+     "on": [
+      1.5,
+      3.05,
+      2.5
+     ],
+     "strength": 0.8,
+     "depth": 0.7
+    },
+    "fit": false
+   },
+   "props": [
+    {
+     "type": "bigphone",
+     "at": [
+      1.5,
+      1.4,
+      2.4
+     ],
+     "scale": 0.5,
+     "speed": 1.0,
+     "glow": 0.8
+    }
+   ],
+   "lines": [
+    "If you scroll"
+   ]
+  },
+  {
+   "set": "living_room",
+   "mood": "day",
+   "camera": {
+    "on": [
+     1.5,
+     3.05,
+     2.5
+    ],
+    "shot": "close",
+    "move": "ref-insert",
+    "look": [
+     0,
+     0,
+     0
+    ],
+    "focus": {
+     "on": [
+      1.5,
+      3.05,
+      2.5
+     ],
+     "strength": 0.8,
+     "depth": 0.7
+    },
+    "fit": false
+   },
+   "props": [
+    {
+     "type": "bigphone",
+     "at": [
+      1.5,
+      1.4,
+      2.4
+     ],
+     "scale": 0.5,
+     "speed": 0.4,
+     "glow": 0.8
+    }
+   ],
+   "lines": [
+    "ten centimeters"
+   ]
+  },
+  {
+   "set": "living_room",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "center",
+     "hold": "phone",
+     "expr": "sus",
+     "do": [
+      {
+       "do": "show",
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "medium",
+    "move": "ref-push"
+   },
+   "lines": [
+    "on your phone,"
+   ]
+  },
+  {
+   "set": "living_room",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "center",
+     "legs": 1,
+     "do": [
+      {
+       "do": "grow",
+       "to": 1.25,
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": [
+     1.5,
+     1.2,
+     1.5
+    ],
+    "shot": "medium",
+    "move": "ref-push-slow",
+    "angle": "low"
+   },
+   "lines": [
+    "your legs grow"
+   ]
+  },
+  {
+   "set": "living_room",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "center",
+     "legs": 1.25,
+     "expr": "surprised",
+     "do": [
+      {
+       "do": "look",
+       "at": 0,
+       "down": 0.5,
+       "dur": 0.6,
+       "hold": true
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "full",
+    "move": "ref-push"
+   },
+   "lines": [
+    "by exactly"
+   ]
+  },
+  {
+   "set": "living_room",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "center",
+     "legs": 1.3,
+     "expr": "proud"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "full",
+    "move": "ref-push",
+    "angle": "low"
+   },
+   "lines": [
+    "ten centimeters,"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "a3": {
+     "at": [
+      -5,
+      0.3,
+      6.7
+     ],
+     "legs": 5
+    },
+    "a4": {
+     "at": [
+      0,
+      0.3,
+      6.7
+     ],
+     "legs": 9
+    },
+    "a5": {
+     "at": [
+      5,
+      0.3,
+      6.7
+     ],
+     "legs": 14
+    }
+   },
+   "camera": {
+    "on": [
+     "a3",
+     "a4"
+    ],
+    "shot": "wide",
+    "move": "ref-truck"
+   },
+   "extras": {
+    "walkers": 10
+   },
+   "lines": [
+    "and there's"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "a6": {
+     "spot": "sidewalk",
+     "legs": 18
+    }
+   },
+   "camera": {
+    "on": "a6",
+    "shot": "full",
+    "move": "ref-elevate",
+    "angle": "low",
+    "amount": 0.3
+   },
+   "lines": [
+    "no"
+   ],
+   "fx": [
+    {
+     "sfx": "pop",
+     "at": 0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "a7": {
+     "spot": "center",
+     "legs": 35
+    }
+   },
+   "camera": {
+    "on": [
+     0,
+     3,
+     1.5
+    ],
+    "shot": "wide",
+    "angle": "low",
+    "move": "ref-tilt-up"
+   },
+   "lines": [
+    "limit."
+   ],
+   "fx": [
+    {
+     "sfx": "riser",
+     "at": 0,
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "set": "classroom",
+   "mood": "day",
+   "cast": {
+    "student": {
+     "spot": "desk2",
+     "expr": "smile"
+    },
+    "s1": {
+     "spot": "desk1"
+    },
+    "s3": {
+     "spot": "desk3"
+    },
+    "s5": {
+     "spot": "desk5"
+    }
+   },
+   "camera": {
+    "on": "student",
+    "shot": "full",
+    "move": "ref-push",
+    "angle": "high"
+   },
+   "lines": [
+    "One student"
+   ]
+  },
+  {
+   "set": "classroom",
+   "mood": "day",
+   "cast": {
+    "student": {
+     "spot": "desk2",
+     "hold": "phone",
+     "expr": "sus",
+     "do": [
+      {
+       "do": "show",
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "student",
+    "shot": "close",
+    "move": "ref-push-ramp"
+   },
+   "lines": [
+    "secretly scrolls"
+   ]
+  },
+  {
+   "set": "classroom",
+   "mood": "day",
+   "cast": {
+    "teacher": {
+     "spot": "teacher",
+     "face": "board",
+     "do": [
+      {
+       "do": "talk",
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    },
+    "s1": {
+     "spot": "desk1"
+    },
+    "s4": {
+     "spot": "desk4"
+    }
+   },
+   "camera": {
+    "on": "teacher",
+    "shot": "full",
+    "move": "ref-push"
+   },
+   "lines": [
+    "during class."
+   ]
+  },
+  {
+   "set": "classroom",
+   "mood": "day",
+   "cast": {
+    "student": {
+     "spot": "desk2",
+     "legs": 1.5,
+     "hold": "phone",
+     "do": [
+      {
+       "do": "grow",
+       "to": 2.6,
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": [
+     -1.6,
+     3.5,
+     -1.6
+    ],
+    "shot": "wide",
+    "angle": "high",
+    "move": "ref-push-slow"
+   },
+   "lines": [
+    "By lunchtime,"
+   ]
+  },
+  {
+   "set": "classroom",
+   "mood": "day",
+   "cast": {
+    "student": {
+     "spot": "desk2",
+     "legs": 3.4,
+     "expr": "nervous"
+    }
+   },
+   "camera": {
+    "on": "student",
+    "shot": "full",
+    "move": "ref-creep",
+    "angle": "low"
+   },
+   "lines": [
+    "his knees are touching"
+   ]
+  },
+  {
+   "set": "classroom",
+   "mood": "day",
+   "cast": {
+    "student": {
+     "spot": "desk2",
+     "legs": 3.6,
+     "expr": "shock"
+    }
+   },
+   "camera": {
+    "on": "student",
+    "shot": "medium",
+    "move": "ref-push",
+    "angle": "high"
+   },
+   "lines": [
+    "the ceiling."
+   ],
+   "fx": [
+    {
+     "sfx": "thud",
+     "at": 0.1,
+     "gain": 0.8
+    }
+   ]
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "cast": {
+    "man": {
+     "spot": "bed",
+     "hold": "phone",
+     "expr": "happy"
+    }
+   },
+   "camera": {
+    "on": "man",
+    "shot": "medium",
+    "move": "ref-push",
+    "angle": "top"
+   },
+   "lines": [
+    "Another man scrolls"
+   ]
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "cast": {
+    "man": {
+     "spot": "bed",
+     "hold": "phone",
+     "expr": "sleepy"
+    }
+   },
+   "camera": {
+    "on": "man",
+    "shot": "full",
+    "move": "ref-topdown",
+    "angle": "top"
+   },
+   "lines": [
+    "so much before bed"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "night",
+   "cast": {
+    "man": {
+     "at": [
+      -3.2,
+      2.9,
+      -14.5
+     ],
+     "base": "lie",
+     "face": 0,
+     "legs": 4.5,
+     "expr": "asleep"
+    }
+   },
+   "camera": {
+    "on": [
+     -3.2,
+     2.6,
+     -9.6
+    ],
+    "shot": "close",
+    "move": "ref-push",
+    "from": "front-left"
+   },
+   "lines": [
+    "that his feet"
+   ],
+   "fx": [
+    {
+     "sfx": "whoosh",
+     "at": 0,
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "night",
+   "cast": {
+    "man": {
+     "at": [
+      -3.2,
+      2.9,
+      -14.5
+     ],
+     "base": "lie",
+     "face": 0,
+     "legs": 4.5,
+     "expr": "asleep"
+    }
+   },
+   "camera": {
+    "on": [
+     -3.2,
+     3.4,
+     -9
+    ],
+    "shot": "wide",
+    "move": "ref-push-slow",
+    "angle": "eye",
+    "from": "front-left"
+   },
+   "lines": [
+    "stick out his bedroom"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "night",
+   "cast": {
+    "man": {
+     "at": [
+      -3.2,
+      2.9,
+      -14.5
+     ],
+     "base": "lie",
+     "face": 0,
+     "legs": 4.5,
+     "expr": "asleep"
+    }
+   },
+   "camera": {
+    "on": [
+     -3.2,
+     3.2,
+     -10.2
+    ],
+    "shot": "medium",
+    "angle": "eye",
+    "move": "ref-insert",
+    "from": "front-left",
+    "fit": false
+   },
+   "lines": [
+    "window."
+   ]
+  },
+  {
+   "set": "court",
+   "mood": "day",
+   "cast": {
+    "baller": {
+     "spot": "hoop2",
+     "legs": 2.5
+    },
+    "baller2": {
+     "spot": "center"
+    }
+   },
+   "camera": {
+    "on": [
+     "baller",
+     "baller2"
+    ],
+    "shot": "wide",
+    "move": "ref-flyover",
+    "angle": "high"
+   },
+   "lines": [
+    "Even basketball"
+   ],
+   "fx": [
+    {
+     "sfx": "whoosh",
+     "at": 0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "set": "court",
+   "mood": "day",
+   "cast": {
+    "baller": {
+     "at": [
+      -1.5,
+      0,
+      8.6
+     ],
+     "legs": 2.5,
+     "hold": "phone",
+     "expr": "happy",
+     "do": [
+      {
+       "do": "show",
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    },
+    "baller2": {
+     "at": [
+      1.5,
+      0,
+      8.6
+     ],
+     "hold": "phone",
+     "expr": "happy",
+     "do": [
+      {
+       "do": "show",
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": [
+     "baller",
+     "baller2"
+    ],
+    "shot": "full",
+    "move": "ref-push"
+   },
+   "lines": [
+    "players use this"
+   ]
+  },
+  {
+   "set": "court",
+   "mood": "day",
+   "cast": {
+    "baller": {
+     "at": [
+      -1.5,
+      0,
+      6
+     ],
+     "legs": 3.2,
+     "expr": "smirk"
+    },
+    "baller2": {
+     "at": [
+      2,
+      0,
+      6
+     ],
+     "expr": "sad"
+    }
+   },
+   "camera": {
+    "on": [
+     "baller",
+     "baller2"
+    ],
+    "shot": "full",
+    "move": "ref-push",
+    "angle": "low"
+   },
+   "lines": [
+    "to their advantage."
+   ]
+  },
+  {
+   "set": "court",
+   "mood": "sunset",
+   "cast": {
+    "baller": {
+     "spot": "bench",
+     "legs": 2.5,
+     "hold": "phone",
+     "expr": "sleepy",
+     "do": [
+      {
+       "do": "show",
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "baller",
+    "shot": "full",
+    "move": "ref-push-slow",
+    "from": "front-left"
+   },
+   "lines": [
+    "They spend hours"
+   ]
+  },
+  {
+   "set": "court",
+   "mood": "sunset",
+   "camera": {
+    "on": [
+     0.0,
+     3.25,
+     6.1
+    ],
+    "shot": "close",
+    "move": "ref-insert",
+    "look": [
+     0,
+     0,
+     0
+    ],
+    "focus": {
+     "on": [
+      0.0,
+      3.25,
+      6.1
+     ],
+     "strength": 0.8,
+     "depth": 0.7
+    },
+    "fit": false
+   },
+   "props": [
+    {
+     "type": "bigphone",
+     "at": [
+      0.0,
+      1.6,
+      6.0
+     ],
+     "scale": 0.5,
+     "speed": 1.3,
+     "glow": 0.8
+    }
+   ],
+   "lines": [
+    "scrolling before"
+   ]
+  },
+  {
+   "set": "court",
+   "mood": "day",
+   "cast": {
+    "baller": {
+     "spot": "hoop",
+     "legs": 4
+    },
+    "baller2": {
+     "spot": "center",
+     "do": [
+      {
+       "do": "run",
+       "at": 0,
+       "to": [
+        4,
+        0,
+        1
+       ],
+       "until": "end"
+      }
+     ]
+    },
+    "p3": {
+     "at": [
+      -4,
+      0,
+      3
+     ]
+    }
+   },
+   "camera": {
+    "on": [
+     "baller",
+     "baller2"
+    ],
+    "shot": "wide",
+    "move": "ref-elevate",
+    "angle": "high",
+    "amount": 0.3
+   },
+   "lines": [
+    "every game."
+   ],
+   "fx": [
+    {
+     "sfx": "ding",
+     "at": 0.05,
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "set": "court",
+   "mood": "day",
+   "cast": {
+    "baller": {
+     "spot": "hoop",
+     "legs": 5,
+     "expr": "cool"
+    }
+   },
+   "camera": {
+    "on": "baller",
+    "shot": "full",
+    "move": "ref-push"
+   },
+   "lines": [
+    "One player is"
+   ]
+  },
+  {
+   "set": "court",
+   "mood": "day",
+   "cast": {
+    "baller": {
+     "spot": "hoop",
+     "legs": 5,
+     "expr": "cool"
+    }
+   },
+   "camera": {
+    "on": [
+     -12,
+     3,
+     0
+    ],
+    "shot": "full",
+    "move": "ref-tilt-up",
+    "angle": "low"
+   },
+   "lines": [
+    "now so tall"
+   ]
+  },
+  {
+   "set": "court",
+   "mood": "day",
+   "cast": {
+    "baller": {
+     "spot": "hoop",
+     "legs": 5,
+     "expr": "smirk"
+    }
+   },
+   "camera": {
+    "on": "baller",
+    "shot": "close",
+    "move": "ref-push-ramp"
+   },
+   "lines": [
+    "that he doesn't even"
+   ]
+  },
+  {
+   "set": "court",
+   "mood": "day",
+   "cast": {
+    "baller": {
+     "spot": "hoop",
+     "legs": 5,
+     "expr": "smirk",
+     "do": [
+      {
+       "do": "point",
+       "dir": "up",
+       "at": 0,
+       "dur": 0.8
+      }
+     ]
+    },
+    "baller2": {
+     "at": [
+      -9,
+      0,
+      2
+     ],
+     "face": "hoop",
+     "do": [
+      {
+       "do": "jump",
+       "at": 0.1,
+       "dur": 0.6
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": [
+     "baller",
+     "baller2"
+    ],
+    "shot": "wide",
+    "move": "ref-push"
+   },
+   "lines": [
+    "need to jump."
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "giant": {
+     "spot": "center",
+     "legs": 30
+    }
+   },
+   "camera": {
+    "on": "giant",
+    "shot": "full",
+    "move": "ref-flight-rise",
+    "angle": "eye"
+   },
+   "extras": {
+    "walkers": 10
+   },
+   "lines": [
+    "The biggest doomscroller"
+   ],
+   "fx": [
+    {
+     "sfx": "whoosh_long",
+     "at": 0,
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "giant": {
+     "spot": "center",
+     "legs": 60
+    }
+   },
+   "camera": {
+    "on": [
+     0,
+     10,
+     1.5
+    ],
+    "shot": "establishing",
+    "move": "ref-flyover",
+    "angle": "high"
+   },
+   "lines": [
+    "in our town,"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "giant": {
+     "spot": "center",
+     "legs": 60
+    }
+   },
+   "camera": {
+    "on": [
+     0,
+     2.5,
+     1.5
+    ],
+    "shot": "medium",
+    "move": "ref-push",
+    "angle": "low"
+   },
+   "extras": {
+    "walkers": 10
+   },
+   "lines": [
+    "his legs"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "giant": {
+     "spot": "center",
+     "legs": 60
+    }
+   },
+   "camera": {
+    "on": [
+     0,
+     12,
+     1.5
+    ],
+    "shot": "wide",
+    "move": "ref-tilt-up",
+    "angle": "low"
+   },
+   "lines": [
+    "are taller than a"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "giant": {
+     "spot": "center",
+     "legs": 60,
+     "expr": "happy"
+    }
+   },
+   "camera": {
+    "on": "giant",
+    "shot": "medium",
+    "move": "ref-push",
+    "angle": "eye"
+   },
+   "lines": [
+    "skyscraper."
+   ],
+   "fx": [
+    {
+     "sfx": "riser",
+     "at": 0,
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "gov": {
+     "spot": "sidewalk",
+     "expr": "proud",
+     "do": [
+      {
+       "do": "talk",
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "gov",
+    "shot": "medium",
+    "move": "ref-push"
+   },
+   "lines": [
+    "The government installed"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "worker": {
+     "at": [
+      1.6,
+      0.3,
+      7.2
+     ],
+     "expr": "happy",
+     "face": -30
+    }
+   },
+   "camera": {
+    "on": [
+     0,
+     2.0,
+     7.8
+    ],
+    "shot": "close",
+    "move": "ref-insert",
+    "focus": {
+     "on": [
+      0,
+      2,
+      7.8
+     ],
+     "strength": 0.7
+    },
+    "fit": false
+   },
+   "props": [
+    {
+     "type": "router",
+     "at": [
+      0,
+      1.3,
+      7.8
+     ],
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    "a Wi Fi router"
+   ],
+   "fx": [
+    {
+     "sfx": "ding",
+     "at": 0.05,
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "giant": {
+     "spot": "center",
+     "legs": 60,
+     "expr": "happy"
+    }
+   },
+   "camera": {
+    "on": "giant",
+    "shot": "close",
+    "move": "ref-push-ramp",
+    "angle": "low"
+   },
+   "lines": [
+    "on his head"
+   ],
+   "fx": [
+    {
+     "sfx": "pop",
+     "at": 0,
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "giant": {
+     "spot": "center",
+     "legs": 60,
+     "hold": "phone",
+     "expr": "happy",
+     "do": [
+      {
+       "do": "show",
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "giant",
+    "shot": "medium",
+    "move": "ref-push",
+    "from": "front-left"
+   },
+   "lines": [
+    "so he could keep"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "giant": {
+     "spot": "center",
+     "legs": 60
+    }
+   },
+   "camera": {
+    "on": [
+     0,
+     121.65,
+     2.3
+    ],
+    "shot": "close",
+    "move": "ref-insert",
+    "focus": {
+     "on": [
+      0,
+      121.65,
+      2.3
+     ],
+     "strength": 0.7
+    },
+    "fit": false
+   },
+   "props": [
+    {
+     "type": "bigphone",
+     "at": [
+      0,
+      120,
+      2.2
+     ],
+     "scale": 0.5,
+     "speed": 1.2,
+     "glow": 0.8
+    }
+   ],
+   "lines": [
+    "scrolling."
+   ]
+  },
+  {
+   "set": "living_room",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "sofa",
+     "expr": "cool"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "medium",
+    "move": "ref-push",
+    "yaw": 90,
+    "from": "front"
+   },
+   "lines": [
+    "I've always tried"
+   ]
+  },
+  {
+   "set": "living_room",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "sofa",
+     "expr": "smirk",
+     "do": [
+      {
+       "do": "headshake",
+       "at": 0,
+       "dur": 0.9
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "close",
+    "move": "ref-push-ramp",
+    "yaw": 90,
+    "from": "front"
+   },
+   "props": [
+    {
+     "type": "phone",
+     "at": [
+      -3.4,
+      1.42,
+      -0.2
+     ],
+     "yaw": 90
+    }
+   ],
+   "lines": [
+    "to avoid doomscrolling,"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "night",
+   "camera": {
+    "on": [
+     -5,
+     3,
+     -10
+    ],
+    "shot": "wide",
+    "move": "ref-push",
+    "angle": "eye"
+   },
+   "lines": [
+    "but last night"
+   ],
+   "fx": [
+    {
+     "sfx": "night_hit",
+     "at": 0,
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "cast": {
+    "hero": {
+     "spot": "bed",
+     "expr": "sus",
+     "hold": "phone"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "full",
+    "move": "ref-topdown",
+    "angle": "top"
+   },
+   "lines": [
+    "I was lying in"
+   ]
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "cast": {
+    "hero": {
+     "spot": "bed",
+     "expr": "sus",
+     "do": [
+      {
+       "do": "think",
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "close",
+    "move": "ref-push",
+    "angle": "top"
+   },
+   "lines": [
+    "bed thinking,"
+   ]
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "camera": {
+    "on": [
+     0.2,
+     3.05,
+     1.3
+    ],
+    "shot": "close",
+    "move": "ref-insert",
+    "look": [
+     0,
+     0,
+     0
+    ],
+    "focus": {
+     "on": [
+      0.2,
+      3.05,
+      1.3
+     ],
+     "strength": 0.8,
+     "depth": 0.7
+    },
+    "fit": false
+   },
+   "props": [
+    {
+     "type": "bigphone",
+     "at": [
+      0.2,
+      1.4,
+      1.2
+     ],
+     "scale": 0.5,
+     "speed": 0.8,
+     "glow": 0.45
+    }
+   ],
+   "lines": [
+    "just one more"
+   ]
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "camera": {
+    "on": [
+     0.2,
+     3.05,
+     1.3
+    ],
+    "shot": "extreme",
+    "move": "ref-push-slow",
+    "look": [
+     0,
+     0.5,
+     0
+    ],
+    "focus": {
+     "on": [
+      0.2,
+      3.05,
+      1.3
+     ],
+     "strength": 0.8,
+     "depth": 0.7
+    },
+    "fit": false
+   },
+   "props": [
+    {
+     "type": "bigphone",
+     "at": [
+      0.2,
+      1.4,
+      1.2
+     ],
+     "scale": 0.5,
+     "speed": 1.4,
+     "glow": 0.45
+    }
+   ],
+   "lines": [
+    "video,"
+   ]
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "cast": {
+    "hero": {
+     "spot": "bed",
+     "expr": "happy",
+     "hold": "phone"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "medium",
+    "move": "ref-push",
+    "angle": "top"
+   },
+   "lines": [
+    "then another one,"
+   ]
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "camera": {
+    "on": [
+     0.2,
+     3.05,
+     1.3
+    ],
+    "shot": "extreme",
+    "move": "ref-push-slow",
+    "look": [
+     0,
+     -0.5,
+     0
+    ],
+    "focus": {
+     "on": [
+      0.2,
+      3.05,
+      1.3
+     ],
+     "strength": 0.8,
+     "depth": 0.7
+    },
+    "fit": false
+   },
+   "props": [
+    {
+     "type": "bigphone",
+     "at": [
+      0.2,
+      1.4,
+      1.2
+     ],
+     "scale": 0.5,
+     "speed": 2.2,
+     "glow": 0.45
+    }
+   ],
+   "lines": [
+    "and another one."
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "night",
+   "camera": {
+    "on": [
+     0,
+     3,
+     -10
+    ],
+    "shot": "establishing",
+    "move": "ref-flyover",
+    "angle": "high"
+   },
+   "lines": [
+    "You're probably"
+   ]
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "cast": {
+    "kidb": {
+     "spot": "bed",
+     "hold": "phone",
+     "expr": "happy"
+    }
+   },
+   "camera": {
+    "on": "kidb",
+    "shot": "full",
+    "move": "ref-topdown",
+    "angle": "top"
+   },
+   "lines": [
+    "lying in bed"
+   ]
+  },
+  {
+   "set": "living_room",
+   "mood": "night",
+   "camera": {
+    "on": [
+     1.5,
+     3.05,
+     2.5
+    ],
+    "shot": "close",
+    "move": "ref-insert",
+    "look": [
+     0,
+     0,
+     0
+    ],
+    "focus": {
+     "on": [
+      1.5,
+      3.05,
+      2.5
+     ],
+     "strength": 0.8,
+     "depth": 0.7
+    },
+    "fit": false
+   },
+   "props": [
+    {
+     "type": "bigphone",
+     "at": [
+      1.5,
+      1.4,
+      2.4
+     ],
+     "scale": 0.5,
+     "speed": 1.0,
+     "glow": 0.45
+    }
+   ],
+   "lines": [
+    "right now"
+   ]
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "cast": {
+    "hero": {
+     "spot": "bed",
+     "expr": "sus",
+     "hold": "phone"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "close",
+    "move": "ref-push-ramp",
+    "angle": "top"
+   },
+   "lines": [
+    "thinking the exact"
+   ]
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "cast": {
+    "kidc": {
+     "spot": "bed",
+     "hold": "phone",
+     "expr": "sus"
+    }
+   },
+   "camera": {
+    "on": "kidc",
+    "shot": "medium",
+    "move": "ref-push",
+    "angle": "top"
+   },
+   "lines": [
+    "same thing."
+   ]
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "camera": {
+    "on": [
+     1.2,
+     2.0,
+     -1.4
+    ],
+    "shot": "close",
+    "move": "ref-insert",
+    "focus": {
+     "on": [
+      1.2,
+      2,
+      -1.4
+     ],
+     "strength": 0.7
+    },
+    "fit": false
+   },
+   "props": [
+    {
+     "type": "alarm",
+     "at": [
+      1.2,
+      1.5,
+      -1.4
+     ]
+    }
+   ],
+   "lines": [
+    "Three hours"
+   ],
+   "fx": [
+    {
+     "sfx": "tick",
+     "at": 0,
+     "gain": 0.6
+    },
+    {
+     "sfx": "tick",
+     "at": 0.25,
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "cast": {
+    "hero": {
+     "spot": "bed",
+     "expr": "sleepy",
+     "hold": "phone"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "close",
+    "move": "ref-push-slow",
+    "angle": "top"
+   },
+   "lines": [
+    "later, I finally"
+   ]
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "cast": {
+    "hero": {
+     "spot": "bed",
+     "expr": "asleep"
+    }
+   },
+   "camera": {
+    "on": [
+     -0.2,
+     1.8,
+     -0.5
+    ],
+    "shot": "close",
+    "move": "ref-insert",
+    "angle": "high",
+    "focus": {
+     "on": [
+      -0.2,
+      1.8,
+      -0.5
+     ],
+     "strength": 0.7
+    },
+    "fit": false
+   },
+   "props": [
+    {
+     "type": "phone",
+     "at": [
+      -0.2,
+      1.65,
+      -0.5
+     ]
+    }
+   ],
+   "lines": [
+    "put my phone down,"
+   ],
+   "fx": [
+    {
+     "sfx": "thud",
+     "at": 0.15,
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "set": "bedroom",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "bed",
+     "expr": "sleepy",
+     "legs": 1.2
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "medium",
+    "move": "ref-push",
+    "angle": "high"
+   },
+   "lines": [
+    "but when I tried to"
+   ],
+   "fx": [
+    {
+     "sfx": "day_chime",
+     "at": 0,
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "set": "bedroom",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "bed",
+     "expr": "surprised",
+     "legs": 1.4
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "full",
+    "move": "ref-push",
+    "angle": "high"
+   },
+   "lines": [
+    "get out of bed,"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "at": [
+      -5.5,
+      0.3,
+      -10.9
+     ],
+     "base": "lie",
+     "legs": 17,
+     "face": "front"
+    }
+   },
+   "camera": {
+    "on": [
+     -5.5,
+     1.5,
+     6
+    ],
+    "shot": "medium",
+    "move": "ref-push",
+    "angle": "low"
+   },
+   "lines": [
+    "my legs"
+   ],
+   "fx": [
+    {
+     "sfx": "impact",
+     "at": 0,
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "at": [
+      -5.5,
+      0.3,
+      -10.9
+     ],
+     "base": "lie",
+     "legs": 17,
+     "face": "front"
+    }
+   },
+   "camera": {
+    "on": [
+     -5.5,
+     2,
+     4
+    ],
+    "shot": "wide",
+    "move": "ref-flyover",
+    "angle": "high"
+   },
+   "lines": [
+    "were twelve meters"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "at": [
+      -5.5,
+      0.3,
+      -10.9
+     ],
+     "base": "lie",
+     "legs": 17,
+     "face": "front"
+    }
+   },
+   "camera": {
+    "on": [
+     -5.5,
+     2,
+     2
+    ],
+    "shot": "establishing",
+    "move": "ref-elevate",
+    "angle": "high",
+    "amount": 0.4
+   },
+   "lines": [
+    "long."
+   ],
+   "fx": [
+    {
+     "sfx": "whoosh",
+     "at": 0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "at": [
+      -5.5,
+      0.3,
+      -9
+     ],
+     "legs": 9,
+     "face": "front",
+     "expr": "nervous"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "full",
+    "move": "ref-push",
+    "angle": "low"
+   },
+   "lines": [
+    "I couldn't even fit"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "at": [
+      -5.5,
+      0.3,
+      -9
+     ],
+     "legs": 9,
+     "face": "front",
+     "expr": "nervous"
+    }
+   },
+   "camera": {
+    "on": [
+     -5.5,
+     4,
+     -13
+    ],
+    "shot": "wide",
+    "angle": "eye",
+    "move": "ref-push"
+   },
+   "lines": [
+    "inside my own"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "at": [
+      -5.5,
+      0.3,
+      -9
+     ],
+     "legs": 9,
+     "face": "front",
+     "expr": "sad"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "wide",
+    "move": "ref-push-slow",
+    "from": "front-left"
+   },
+   "lines": [
+    "house."
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "mom": {
+     "at": [
+      -5.5,
+      0.3,
+      -10.3
+     ],
+     "face": "front",
+     "expr": "angry"
+    }
+   },
+   "camera": {
+    "on": "mom",
+    "shot": "full",
+    "move": "ref-push"
+   },
+   "lines": [
+    "My mom opened the window"
+   ],
+   "fx": [
+    {
+     "sfx": "pop_small",
+     "at": 0.1,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "mom": {
+     "at": [
+      -5.5,
+      0.3,
+      -10.3
+     ],
+     "face": "front",
+     "expr": "furious",
+     "do": [
+      {
+       "do": "talk",
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "mom",
+    "shot": "medium",
+    "move": "ref-push"
+   },
+   "lines": [
+    "and shouted,"
+   ],
+   "fx": [
+    {
+     "sfx": "alert",
+     "at": 0,
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "mom": {
+     "at": [
+      -5.5,
+      0.3,
+      -10.3
+     ],
+     "face": "front",
+     "expr": "furious",
+     "do": [
+      {
+       "do": "point",
+       "dir": "up",
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "mom",
+    "shot": "close",
+    "move": "ref-push-ramp"
+   },
+   "lines": [
+    "I told you to"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "at": [
+      -5.5,
+      0.3,
+      -9
+     ],
+     "legs": 9,
+     "face": "front",
+     "expr": "cringe"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "close",
+    "move": "ref-push"
+   },
+   "lines": [
+    "go to sleep."
+   ],
+   "fx": [
+    {
+     "sfx": "boop",
+     "at": 0.1,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "at": [
+      -14,
+      0.3,
+      6.7
+     ],
+     "legs": 9,
+     "expr": "happy",
+     "do": [
+      {
+       "do": "walk",
+       "at": 0,
+       "to": [
+        -8,
+        0.3,
+        6.7
+       ],
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": [
+     -11,
+     8,
+     6.7
+    ],
+    "shot": "wide",
+    "move": "ref-push-slow"
+   },
+   "props": [
+    {
+     "type": "bus",
+     "at": [
+      -4,
+      0,
+      2.6
+     ],
+     "yaw": 0
+    }
+   ],
+   "lines": [
+    "Getting to school"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "at": [
+      -8,
+      0.3,
+      6.7
+     ],
+     "legs": 9,
+     "expr": "happy",
+     "do": [
+      {
+       "do": "walk",
+       "at": 0,
+       "to": [
+        -2,
+        0.3,
+        6.7
+       ],
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": [
+     -4,
+     8,
+     6.7
+    ],
+    "shot": "wide",
+    "move": "ref-push-slow",
+    "angle": "low"
+   },
+   "props": [
+    {
+     "type": "bus",
+     "at": [
+      -4,
+      0,
+      2.6
+     ],
+     "yaw": 0
+    }
+   ],
+   "lines": [
+    "was surprisingly"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "at": [
+      -2,
+      0.3,
+      6.7
+     ],
+     "legs": 9,
+     "expr": "cool",
+     "do": [
+      {
+       "do": "walk",
+       "at": 0,
+       "to": [
+        2,
+        0.3,
+        6.7
+       ],
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": [
+     0,
+     16,
+     6.7
+    ],
+    "shot": "medium",
+    "move": "ref-push-slow"
+   },
+   "lines": [
+    "easy."
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "at": [
+      0,
+      0.3,
+      6.7
+     ],
+     "legs": 9,
+     "do": [
+      {
+       "do": "walk",
+       "at": 0,
+       "to": [
+        3,
+        0.3,
+        6.7
+       ],
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": [
+     1.5,
+     1.2,
+     6.7
+    ],
+    "shot": "medium",
+    "move": "ref-push-slow",
+    "angle": "low"
+   },
+   "lines": [
+    "I only"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "at": [
+      3,
+      0.3,
+      6.7
+     ],
+     "legs": 9,
+     "do": [
+      {
+       "do": "walk",
+       "at": 0,
+       "to": [
+        6,
+        0.3,
+        6.7
+       ],
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": [
+     4.5,
+     4,
+     6.7
+    ],
+    "shot": "wide",
+    "move": "ref-push-slow",
+    "angle": "top"
+   },
+   "lines": [
+    "needed"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "at": [
+      6,
+      0.3,
+      6.7
+     ],
+     "legs": 9,
+     "do": [
+      {
+       "do": "walk",
+       "at": 0,
+       "to": [
+        16,
+        0.3,
+        6.7
+       ],
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": [
+     11,
+     9,
+     6.7
+    ],
+    "shot": "establishing",
+    "move": "ref-push-slow",
+    "angle": "high"
+   },
+   "lines": [
+    "six steps."
+   ]
+  },
+  {
+   "set": "classroom",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "desk3",
+     "legs": 6,
+     "expr": "nervous"
+    },
+    "s1": {
+     "spot": "desk1"
+    },
+    "s2": {
+     "spot": "desk2"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "wide",
+    "move": "ref-push",
+    "angle": "high"
+   },
+   "lines": [
+    "But sitting inside"
+   ]
+  },
+  {
+   "set": "classroom",
+   "mood": "day",
+   "cast": {
+    "s1": {
+     "spot": "desk1",
+     "expr": "shock"
+    },
+    "s2": {
+     "spot": "desk2",
+     "expr": "surprised"
+    },
+    "s4": {
+     "spot": "desk4",
+     "expr": "shock"
+    }
+   },
+   "camera": {
+    "on": [
+     "s1",
+     "s2"
+    ],
+    "shot": "full",
+    "move": "ref-push"
+   },
+   "lines": [
+    "the classroom"
+   ]
+  },
+  {
+   "set": "classroom",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "desk3",
+     "legs": 6,
+     "expr": "cringe"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "close",
+    "move": "ref-push-ramp"
+   },
+   "lines": [
+    "was impossible."
+   ],
+   "fx": [
+    {
+     "sfx": "thud",
+     "at": 0.1,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "sidewalk",
+     "legs": 6,
+     "expr": "sus",
+     "do": [
+      {
+       "do": "think",
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "full",
+    "move": "ref-push"
+   },
+   "extras": {
+    "walkers": 10
+   },
+   "lines": [
+    "So I started looking"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "camera": {
+    "on": [
+     0.0,
+     3.55,
+     7.699999999999999
+    ],
+    "shot": "close",
+    "move": "ref-insert",
+    "look": [
+     0,
+     0,
+     0
+    ],
+    "focus": {
+     "on": [
+      0.0,
+      3.55,
+      7.699999999999999
+     ],
+     "strength": 0.8,
+     "depth": 0.7
+    },
+    "fit": false
+   },
+   "props": [
+    {
+     "type": "bigphone",
+     "at": [
+      0.0,
+      1.9,
+      7.6
+     ],
+     "scale": 0.5,
+     "speed": 0.7,
+     "glow": 0.8
+    }
+   ],
+   "lines": [
+    "for a solution."
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "sidewalk",
+     "legs": 6,
+     "hold": "phone",
+     "expr": "surprised"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "close",
+    "move": "ref-push-ramp"
+   },
+   "lines": [
+    "And then I discovered"
+   ],
+   "fx": [
+    {
+     "sfx": "sparkle",
+     "at": 0.1,
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "sidewalk",
+     "legs": 6,
+     "hold": "phone",
+     "expr": "happy"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "medium",
+    "move": "ref-push",
+    "angle": "low"
+   },
+   "lines": [
+    "something incredible."
+   ],
+   "fx": [
+    {
+     "sfx": "ding",
+     "at": 0.05,
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "camera": {
+    "on": [
+     0.0,
+     3.55,
+     7.699999999999999
+    ],
+    "shot": "extreme",
+    "move": "ref-push-slow",
+    "look": [
+     0,
+     0.5,
+     0
+    ],
+    "focus": {
+     "on": [
+      0.0,
+      3.55,
+      7.699999999999999
+     ],
+     "strength": 0.8,
+     "depth": 0.7
+    },
+    "fit": false
+   },
+   "props": [
+    {
+     "type": "bigphone",
+     "at": [
+      0.0,
+      1.9,
+      7.6
+     ],
+     "scale": 0.5,
+     "speed": 0.8,
+     "glow": 0.8
+    }
+   ],
+   "lines": [
+    "Scrolling in"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "camera": {
+    "on": [
+     0.0,
+     3.55,
+     7.699999999999999
+    ],
+    "shot": "close",
+    "move": "ref-insert",
+    "look": [
+     0,
+     0,
+     0
+    ],
+    "focus": {
+     "on": [
+      0.0,
+      3.55,
+      7.699999999999999
+     ],
+     "strength": 0.8,
+     "depth": 0.7
+    },
+    "fit": false
+   },
+   "props": [
+    {
+     "type": "bigphone",
+     "at": [
+      0.0,
+      1.9,
+      7.6
+     ],
+     "scale": 0.5,
+     "speed": -0.9,
+     "glow": 0.8
+    }
+   ],
+   "lines": [
+    "the opposite direction"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "sidewalk",
+     "legs": 6,
+     "do": [
+      {
+       "do": "shrink",
+       "to": 5,
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": [
+     0,
+     3,
+     6.7
+    ],
+    "shot": "medium",
+    "move": "ref-push-slow",
+    "angle": "low"
+   },
+   "lines": [
+    "makes your legs"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "sidewalk",
+     "legs": 5,
+     "do": [
+      {
+       "do": "shrink",
+       "to": 4,
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": [
+     0,
+     5,
+     6.7
+    ],
+    "shot": "wide",
+    "move": "ref-push-slow"
+   },
+   "lines": [
+    "shorter."
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "sidewalk",
+     "legs": 4,
+     "hold": "phone",
+     "expr": "cool"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "close",
+    "move": "ref-push-ramp"
+   },
+   "lines": [
+    "Immediately,"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "camera": {
+    "on": [
+     0.0,
+     3.55,
+     7.699999999999999
+    ],
+    "shot": "close",
+    "move": "ref-insert",
+    "look": [
+     0,
+     0,
+     0
+    ],
+    "focus": {
+     "on": [
+      0.0,
+      3.55,
+      7.699999999999999
+     ],
+     "strength": 0.8,
+     "depth": 0.7
+    },
+    "fit": false
+   },
+   "props": [
+    {
+     "type": "bigphone",
+     "at": [
+      0.0,
+      1.9,
+      7.6
+     ],
+     "scale": 0.5,
+     "speed": -1.2,
+     "glow": 0.8
+    }
+   ],
+   "lines": [
+    "I started scrolling"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "camera": {
+    "on": [
+     0.0,
+     3.55,
+     7.699999999999999
+    ],
+    "shot": "extreme",
+    "move": "ref-push-slow",
+    "look": [
+     0,
+     -0.5,
+     0
+    ],
+    "focus": {
+     "on": [
+      0.0,
+      3.55,
+      7.699999999999999
+     ],
+     "strength": 0.8,
+     "depth": 0.7
+    },
+    "fit": false
+   },
+   "props": [
+    {
+     "type": "bigphone",
+     "at": [
+      0.0,
+      1.9,
+      7.6
+     ],
+     "scale": 0.5,
+     "speed": -1.8,
+     "glow": 0.8
+    }
+   ],
+   "lines": [
+    "backward."
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "sidewalk",
+     "legs": 4,
+     "do": [
+      {
+       "do": "shrink",
+       "to": 3,
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": [
+     0,
+     3,
+     6.7
+    ],
+    "shot": "wide",
+    "move": "ref-push-slow",
+    "angle": "low"
+   },
+   "props": [
+    {
+     "type": "bus",
+     "at": [
+      -6,
+      0,
+      2.6
+     ],
+     "yaw": 0
+    }
+   ],
+   "lines": [
+    "My legs were"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "sidewalk",
+     "legs": 3,
+     "expr": "happy",
+     "do": [
+      {
+       "do": "shrink",
+       "to": 1.6,
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": [
+     0,
+     4.5,
+     6.7
+    ],
+    "shot": "full",
+    "move": "ref-push-slow"
+   },
+   "lines": [
+    "shrinking,"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "sidewalk",
+     "legs": 1.6,
+     "hold": "phone",
+     "expr": "shock"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "close",
+    "move": "ref-push-ramp"
+   },
+   "lines": [
+    "but suddenly,"
+   ],
+   "fx": [
+    {
+     "sfx": "alert",
+     "at": 0,
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "camera": {
+    "on": [
+     0.0,
+     3.55,
+     7.699999999999999
+    ],
+    "shot": "close",
+    "move": "ref-insert",
+    "look": [
+     0,
+     0,
+     0
+    ],
+    "focus": {
+     "on": [
+      0.0,
+      3.55,
+      7.699999999999999
+     ],
+     "strength": 0.8,
+     "depth": 0.7
+    },
+    "fit": false
+   },
+   "props": [
+    {
+     "type": "bigphone",
+     "at": [
+      0.0,
+      1.9,
+      7.6
+     ],
+     "scale": 0.5,
+     "speed": -1.0,
+     "glow": 0.8,
+     "freeze": 0.0
+    }
+   ],
+   "lines": [
+    "my phone froze."
+   ],
+   "fx": [
+    {
+     "sfx": "glitch",
+     "at": 0,
+     "gain": 0.8
+    }
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "camera": {
+    "on": [
+     0.0,
+     3.55,
+     7.699999999999999
+    ],
+    "shot": "extreme",
+    "move": "ref-push-slow",
+    "look": [
+     0,
+     0.5,
+     0
+    ],
+    "focus": {
+     "on": [
+      0.0,
+      3.55,
+      7.699999999999999
+     ],
+     "strength": 0.8,
+     "depth": 0.7
+    },
+    "fit": false
+   },
+   "props": [
+    {
+     "type": "bigphone",
+     "at": [
+      0.0,
+      1.9,
+      7.6
+     ],
+     "scale": 0.5,
+     "speed": -2.0,
+     "glow": 0.8
+    }
+   ],
+   "lines": [
+    "Then it started"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "camera": {
+    "on": [
+     0.0,
+     3.55,
+     7.699999999999999
+    ],
+    "shot": "close",
+    "move": "ref-insert",
+    "look": [
+     0,
+     0,
+     0
+    ],
+    "focus": {
+     "on": [
+      0.0,
+      3.55,
+      7.699999999999999
+     ],
+     "strength": 0.8,
+     "depth": 0.7
+    },
+    "fit": false
+   },
+   "props": [
+    {
+     "type": "bigphone",
+     "at": [
+      0.0,
+      1.9,
+      7.6
+     ],
+     "scale": 0.5,
+     "speed": -3.0,
+     "glow": 0.8
+    }
+   ],
+   "lines": [
+    "scrolling backward"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "sidewalk",
+     "legs": 1.5,
+     "hold": "phone",
+     "expr": "scared",
+     "do": [
+      {
+       "do": "shrink",
+       "to": 1.2,
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "medium",
+    "move": "ref-push"
+   },
+   "lines": [
+    "by itself."
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "sidewalk",
+     "legs": 1.2,
+     "expr": "scared",
+     "do": [
+      {
+       "do": "scared",
+       "at": 0,
+       "until": "end"
+      },
+      {
+       "do": "shrink",
+       "to": 0.8,
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "close",
+    "move": "ref-shake-push"
+   },
+   "lines": [
+    "Stop,"
+   ],
+   "fx": [
+    {
+     "sfx": "impact",
+     "at": 0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "sidewalk",
+     "legs": 0.8,
+     "expr": "shock",
+     "do": [
+      {
+       "do": "panic",
+       "at": 0,
+       "until": "end"
+      },
+      {
+       "do": "shrink",
+       "to": 0.4,
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "full",
+    "move": "ref-shake-push",
+    "from": "front-left"
+   },
+   "lines": [
+    "stop,"
+   ],
+   "fx": [
+    {
+     "sfx": "impact",
+     "at": 0,
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "sidewalk",
+     "legs": 0.4,
+     "expr": "scared",
+     "do": [
+      {
+       "do": "shrink",
+       "to": 0.08,
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "full",
+    "move": "ref-shake-push",
+    "angle": "high"
+   },
+   "lines": [
+    "stop."
+   ],
+   "fx": [
+    {
+     "sfx": "impact",
+     "at": 0,
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "sidewalk",
+     "legs": 0.08,
+     "hold": "phone",
+     "expr": "nervous"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "medium",
+    "move": "ref-push",
+    "angle": "high"
+   },
+   "lines": [
+    "By the time I"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "camera": {
+    "on": [
+     0.0,
+     3.55,
+     7.699999999999999
+    ],
+    "shot": "close",
+    "move": "ref-insert",
+    "look": [
+     0,
+     0,
+     0
+    ],
+    "focus": {
+     "on": [
+      0.0,
+      3.55,
+      7.699999999999999
+     ],
+     "strength": 0.8,
+     "depth": 0.7
+    },
+    "fit": false
+   },
+   "props": [
+    {
+     "type": "bigphone",
+     "at": [
+      0.0,
+      1.9,
+      7.6
+     ],
+     "scale": 0.5,
+     "speed": -2.0,
+     "glow": 0.8,
+     "off": 0.0
+    }
+   ],
+   "lines": [
+    "turned it off,"
+   ],
+   "fx": [
+    {
+     "sfx": "boop",
+     "at": 0.05,
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "sidewalk",
+     "legs": 0.03,
+     "expr": "blank"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "full",
+    "move": "ref-push"
+   },
+   "extras": {
+    "walkers": 10
+   },
+   "lines": [
+    "my legs were only"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "sidewalk",
+     "legs": 0.03,
+     "expr": "blank"
+    }
+   },
+   "camera": {
+    "on": [
+     0,
+     1.4,
+     6.7
+    ],
+    "shot": "close",
+    "angle": "eye",
+    "move": "ref-push-slow"
+   },
+   "lines": [
+    "two centimeters"
+   ],
+   "fx": [
+    {
+     "sfx": "pop_small",
+     "at": 0.05,
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "sidewalk",
+     "legs": 0.03,
+     "expr": "blank"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "close",
+    "move": "ref-push-ramp"
+   },
+   "lines": [
+    "long."
+   ],
+   "fx": [
+    {
+     "sfx": "poof",
+     "at": 0,
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "bro": {
+     "spot": "sidewalk",
+     "expr": "happy"
+    }
+   },
+   "camera": {
+    "on": "bro",
+    "shot": "medium",
+    "move": "ref-push"
+   },
+   "lines": [
+    "My little brother"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "bro": {
+     "at": [
+      -4,
+      0.3,
+      6.7
+     ],
+     "face": "right",
+     "do": [
+      {
+       "do": "walk",
+       "at": 0,
+       "to": [
+        -1,
+        0.3,
+        6.7
+       ],
+       "until": "end"
+      }
+     ]
+    },
+    "hero": {
+     "at": [
+      -5.15,
+      3.3,
+      6.7
+     ],
+     "size": 0.42,
+     "legs": 0.03,
+     "expr": "blank",
+     "face": "right",
+     "do": [
+      {
+       "do": "walk",
+       "at": 0,
+       "to": [
+        -2.15,
+        3.3,
+        6.7
+       ],
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "bro",
+    "shot": "medium",
+    "move": "ref-push",
+    "from": "behind-left"
+   },
+   "lines": [
+    "had to carry me"
+   ],
+   "fx": [
+    {
+     "sfx": "pop",
+     "at": 0.05,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "bro": {
+     "at": [
+      -1,
+      0.3,
+      6.7
+     ],
+     "face": "right",
+     "do": [
+      {
+       "do": "walk",
+       "at": 0,
+       "to": [
+        5,
+        0.3,
+        6.7
+       ],
+       "until": "end"
+      }
+     ]
+    },
+    "hero": {
+     "at": [
+      -2.15,
+      3.3,
+      6.7
+     ],
+     "size": 0.42,
+     "legs": 0.03,
+     "expr": "blank",
+     "face": "right",
+     "do": [
+      {
+       "do": "walk",
+       "at": 0,
+       "to": [
+        3.85,
+        3.3,
+        6.7
+       ],
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "bro",
+    "shot": "wide",
+    "move": "ref-truck",
+    "from": "behind"
+   },
+   "lines": [
+    "home in his backpack."
+   ]
+  },
+  {
+   "set": "living_room",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "center",
+     "expr": "sus"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "medium",
+    "move": "ref-push"
+   },
+   "lines": [
+    "But then I realized"
+   ]
+  },
+  {
+   "set": "living_room",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "center",
+     "expr": "smirk"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "close",
+    "move": "ref-push-ramp"
+   },
+   "lines": [
+    "something."
+   ],
+   "fx": [
+    {
+     "sfx": "ding",
+     "at": 0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "set": "living_room",
+   "mood": "day",
+   "camera": {
+    "on": [
+     1.5,
+     3.05,
+     2.5
+    ],
+    "shot": "close",
+    "move": "ref-insert",
+    "look": [
+     0,
+     0,
+     0
+    ],
+    "focus": {
+     "on": [
+      1.5,
+      3.05,
+      2.5
+     ],
+     "strength": 0.8,
+     "depth": 0.7
+    },
+    "fit": false
+   },
+   "props": [
+    {
+     "type": "bigphone",
+     "at": [
+      1.5,
+      1.4,
+      2.4
+     ],
+     "scale": 0.5,
+     "speed": 1.0,
+     "glow": 0.8
+    }
+   ],
+   "lines": [
+    "I could use doomscrolling"
+   ]
+  },
+  {
+   "set": "living_room",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "center",
+     "expr": "happy",
+     "do": [
+      {
+       "do": "grow",
+       "to": 1.8,
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": [
+     1.5,
+     3.2,
+     1.5
+    ],
+    "shot": "full",
+    "move": "ref-push-slow"
+   },
+   "lines": [
+    "to become any"
+   ]
+  },
+  {
+   "set": "living_room",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "center",
+     "legs": 1.8,
+     "expr": "happy",
+     "do": [
+      {
+       "do": "shrink",
+       "to": 0.6,
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": [
+     1.5,
+     2.6,
+     1.5
+    ],
+    "shot": "full",
+    "move": "ref-push-slow"
+   },
+   "lines": [
+    "height I wanted."
+   ]
+  },
+  {
+   "set": "living_room",
+   "mood": "day",
+   "camera": {
+    "on": [
+     -7.4,
+     4.4,
+     2.2
+    ],
+    "shot": "medium",
+    "move": "ref-tilt-up",
+    "angle": "low",
+    "from": "front-right"
+   },
+   "lines": [
+    "Need to reach the top"
+   ]
+  },
+  {
+   "set": "living_room",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "at": [
+      -5.2,
+      0,
+      3.8
+     ],
+     "face": "front",
+     "expr": "sus",
+     "do": [
+      {
+       "do": "point",
+       "dir": "up",
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "full",
+    "move": "ref-push",
+    "angle": "low"
+   },
+   "lines": [
+    "shelf?"
+   ]
+  },
+  {
+   "set": "living_room",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "at": [
+      -5.2,
+      0,
+      3.8
+     ],
+     "face": "front",
+     "expr": "happy",
+     "do": [
+      {
+       "do": "grow",
+       "to": 1.7,
+       "at": 0,
+       "dur": 0.45
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": [
+     -5.2,
+     3.5,
+     3.8
+    ],
+    "shot": "full",
+    "move": "ref-push-slow"
+   },
+   "lines": [
+    "One swipe."
+   ],
+   "fx": [
+    {
+     "sfx": "swipe",
+     "at": 0,
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "at": [
+      6,
+      0.3,
+      6.7
+     ],
+     "expr": "sus",
+     "do": [
+      {
+       "do": "look",
+       "at": 0,
+       "down": -0.6,
+       "dur": 0.5,
+       "hold": true
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "medium",
+    "move": "ref-push",
+    "angle": "low"
+   },
+   "lines": [
+    "Need to climb"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "camera": {
+    "on": [
+     0,
+     20,
+     -26
+    ],
+    "shot": "wide",
+    "move": "ref-tilt-up",
+    "angle": "low"
+   },
+   "lines": [
+    "a building?"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "sidewalk",
+     "expr": "cool",
+     "do": [
+      {
+       "do": "grow",
+       "to": 40,
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": [
+     0,
+     26,
+     6.7
+    ],
+    "shot": "establishing",
+    "move": "ref-push-slow",
+    "angle": "low"
+   },
+   "lines": [
+    "One hundred swipes."
+   ],
+   "fx": [
+    {
+     "sfx": "riser",
+     "at": 0,
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "sidewalk",
+     "expr": "proud"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "close",
+    "move": "ref-push-ramp"
+   },
+   "lines": [
+    "I finally"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "sidewalk",
+     "expr": "happy",
+     "hold": "phone",
+     "do": [
+      {
+       "do": "show",
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "medium",
+    "move": "ref-push"
+   },
+   "lines": [
+    "found a way to"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "sidewalk",
+     "expr": "cool",
+     "legs": 1,
+     "do": [
+      {
+       "do": "grow",
+       "to": 1.4,
+       "at": 0,
+       "dur": 0.35
+      },
+      {
+       "do": "shrink",
+       "to": 1,
+       "at": 0.4,
+       "dur": 0.35
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": [
+     0,
+     3.6,
+     6.7
+    ],
+    "shot": "full",
+    "move": "ref-push-slow"
+   },
+   "lines": [
+    "control my height."
+   ],
+   "fx": [
+    {
+     "sfx": "sparkle",
+     "at": 0.1,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "set": "living_room",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "center",
+     "expr": "sus"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "medium",
+    "move": "ref-push"
+   },
+   "lines": [
+    "But there's something"
+   ]
+  },
+  {
+   "set": "living_room",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "center",
+     "expr": "sus",
+     "do": [
+      {
+       "do": "think",
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "close",
+    "move": "ref-push-ramp"
+   },
+   "lines": [
+    "I'm curious about."
+   ]
+  },
+  {
+   "set": "living_room",
+   "mood": "day",
+   "camera": {
+    "on": [
+     1.5,
+     3.05,
+     2.5
+    ],
+    "shot": "close",
+    "move": "ref-insert",
+    "look": [
+     0,
+     0,
+     0
+    ],
+    "focus": {
+     "on": [
+      1.5,
+      3.05,
+      2.5
+     ],
+     "strength": 0.8,
+     "depth": 0.7
+    },
+    "fit": false
+   },
+   "props": [
+    {
+     "type": "bigphone",
+     "at": [
+      1.5,
+      1.4,
+      2.4
+     ],
+     "scale": 0.5,
+     "speed": 1.2,
+     "glow": 0.8
+    }
+   ],
+   "lines": [
+    "How far have you"
+   ]
+  },
+  {
+   "set": "living_room",
+   "mood": "day",
+   "camera": {
+    "on": [
+     1.5,
+     3.05,
+     2.5
+    ],
+    "shot": "extreme",
+    "move": "ref-push-slow",
+    "look": [
+     0,
+     0.5,
+     0
+    ],
+    "focus": {
+     "on": [
+      1.5,
+      3.05,
+      2.5
+     ],
+     "strength": 0.8,
+     "depth": 0.7
+    },
+    "fit": false
+   },
+   "props": [
+    {
+     "type": "bigphone",
+     "at": [
+      1.5,
+      1.4,
+      2.4
+     ],
+     "scale": 0.5,
+     "speed": 1.6,
+     "glow": 0.8
+    }
+   ],
+   "lines": [
+    "scrolled today?"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "a8": {
+     "spot": "sidewalk",
+     "legs": 7
+    }
+   },
+   "camera": {
+    "on": "a8",
+    "shot": "full",
+    "move": "ref-push",
+    "angle": "low"
+   },
+   "lines": [
+    "Ten meters?"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "a9": {
+     "spot": "sidewalk",
+     "legs": 45
+    }
+   },
+   "camera": {
+    "on": "a9",
+    "shot": "full",
+    "move": "ref-elevate",
+    "angle": "low",
+    "amount": 0.3
+   },
+   "lines": [
+    "One hundred meters?"
+   ],
+   "fx": [
+    {
+     "sfx": "whoosh",
+     "at": 0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "a10": {
+     "spot": "center",
+     "legs": 120
+    }
+   },
+   "camera": {
+    "on": [
+     0,
+     3,
+     1.5
+    ],
+    "shot": "wide",
+    "move": "ref-tilt-up",
+    "angle": "low"
+   },
+   "lines": [
+    "Maybe even a kilometer?"
+   ],
+   "fx": [
+    {
+     "sfx": "riser",
+     "at": 0,
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "camera": {
+    "on": [
+     0,
+     3,
+     1.5
+    ],
+    "shot": "establishing",
+    "angle": "high",
+    "move": "ref-flyover"
+   },
+   "extras": {
+    "walkers": 10
+   },
+   "lines": [
+    "Imagine if this"
+   ],
+   "fx": [
+    {
+     "sfx": "whoosh_long",
+     "at": 0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "b1": {
+     "at": [
+      -6,
+      0.3,
+      6.7
+     ],
+     "legs": 4
+    },
+    "b2": {
+     "at": [
+      -1,
+      0.3,
+      6.7
+     ],
+     "legs": 7
+    },
+    "b3": {
+     "at": [
+      4,
+      0.3,
+      6.7
+     ],
+     "legs": 2.5
+    }
+   },
+   "camera": {
+    "on": [
+     "b1",
+     "b2",
+     "b3"
+    ],
+    "shot": "wide",
+    "move": "ref-truck"
+   },
+   "extras": {
+    "walkers": 10
+   },
+   "lines": [
+    "rule existed"
+   ]
+  },
+  {
+   "set": "city",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "sidewalk",
+     "expr": "smile"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "establishing",
+    "angle": "high",
+    "move": "ref-push-slow"
+   },
+   "extras": {
+    "walkers": 10
+   },
+   "lines": [
+    "in your world."
+   ]
+  },
+  {
+   "set": "living_room",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "center",
+     "expr": "sus"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "close",
+    "move": "ref-push"
+   },
+   "lines": [
+    "Actually,"
+   ]
+  },
+  {
+   "set": "living_room",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "center",
+     "expr": "nervous",
+     "do": [
+      {
+       "do": "look",
+       "at": 0.05,
+       "down": 0.6,
+       "dur": 0.6,
+       "hold": true
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "close",
+    "move": "ref-push-ramp"
+   },
+   "lines": [
+    "don't look down."
+   ],
+   "fx": [
+    {
+     "sfx": "boop",
+     "at": 0.1,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "set": "living_room",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "center",
+     "expr": "shock"
+    }
+   },
+   "camera": {
+    "on": [
+     1.5,
+     1.2,
+     1.5
+    ],
+    "shot": "medium",
+    "move": "ref-push-slow",
+    "angle": "top"
+   },
+   "lines": [
+    "Your legs might"
+   ]
+  },
+  {
+   "set": "living_room",
+   "mood": "day",
+   "cast": {
+    "hero": {
+     "spot": "center",
+     "expr": "shock",
+     "do": [
+      {
+       "do": "grow",
+       "to": 2.2,
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": [
+     1.5,
+     3.5,
+     1.5
+    ],
+    "shot": "full",
+    "move": "ref-push-slow",
+    "angle": "top"
+   },
+   "lines": [
+    "already be growing."
+   ],
+   "fx": [
+    {
+     "sfx": "riser",
+     "at": 0,
+     "gain": 0.7
+    }
+   ]
+  }
+ ]
+}

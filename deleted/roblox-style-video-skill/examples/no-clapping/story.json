@@ -1,0 +1,1363 @@
+{
+ "title": "No Clapping",
+ "logline": "In a town where clapping is banned, a kid hunts down the mysterious nightly clapping, all the way to his parents' door.",
+ "fps": 30,
+ "tail": 0.6,
+ "style": {
+  "caption": {
+   "y": 0.725
+  },
+  "clapBursts": false,
+  "saturate": 1.18,
+  "cameraSpeed": 0.6
+ },
+ "cast": {
+  "hero": {
+   "preset": "kid",
+   "shirt": "#1fbf6a"
+  },
+  "kid2": {
+   "preset": "boy",
+   "shirt": "#e8432f",
+   "hat": "cap",
+   "hatColor": "#2b4fb8"
+  },
+  "mom": {
+   "preset": "mom"
+  },
+  "dad": {
+   "preset": "dad"
+  },
+  "teacher": {
+   "preset": "teacher"
+  }
+ },
+ "shots": [
+  {
+   "set": "plaza",
+   "mood": "day",
+   "lines": [
+    "In this town,",
+    "you're not allowed"
+   ],
+   "cast": {
+    "hero": {
+     "at": [
+      -1.5,
+      0,
+      8.4
+     ],
+     "expr": "smile",
+     "do": [
+      {
+       "do": "walk",
+       "at": 0,
+       "to": [
+        -1.5,
+        0,
+        9.4
+       ],
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "extras": {
+    "walkers": 12
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "full",
+    "angle": "eye",
+    "move": [
+     {
+      "move": "descend",
+      "amount": 0.45,
+      "ease": "glide",
+      "keep": 1
+     },
+     {
+      "move": "orbit-right",
+      "amount": 0.15,
+      "ease": "glide",
+      "keep": 1
+     }
+    ]
+   }
+  },
+  {
+   "set": "plaza",
+   "mood": "day",
+   "lines": [
+    "to *clap* your hands."
+   ],
+   "cast": {
+    "hero": {
+     "at": [
+      -1.5,
+      0,
+      8.6
+     ],
+     "expr": "happy",
+     "do": [
+      {
+       "do": "clap",
+       "at": 0,
+       "until": "end",
+       "burst": false
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "medium",
+    "move": "ref-push"
+   },
+   "fx": [
+    {
+     "punch": 0.15,
+     "at": "#0+0.2"
+    }
+   ]
+  },
+  {
+   "set": "plaza",
+   "mood": "sunset",
+   "lines": [
+    "The last kid"
+   ],
+   "cast": {
+    "kid2": {
+     "at": [
+      1,
+      0,
+      8.4
+     ],
+     "expr": "smile"
+    }
+   },
+   "camera": {
+    "on": "kid2",
+    "shot": "full",
+    "move": "ref-push"
+   }
+  },
+  {
+   "set": "plaza",
+   "mood": "sunset",
+   "lines": [
+    "who did"
+   ],
+   "cast": {
+    "kid2": {
+     "at": [
+      1,
+      0,
+      8.4
+     ],
+     "expr": "happy",
+     "do": [
+      {
+       "do": "clap",
+       "at": 0,
+       "dur": 0.4,
+       "burst": true
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "kid2",
+    "shot": "close",
+    "move": "ref-push-ramp"
+   }
+  },
+  {
+   "set": "plaza",
+   "mood": "sunset",
+   "lines": [
+    "*disappeared*"
+   ],
+   "cast": {
+    "kid2": {
+     "at": [
+      1,
+      0,
+      8.4
+     ],
+     "expr": "shock",
+     "do": [
+      {
+       "do": "vanish",
+       "at": 0.08
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "kid2",
+    "shot": "medium",
+    "move": "ref-pullback",
+    "amount": 0.4
+   },
+   "fx": [
+    {
+     "shake": 0.1,
+     "at": 0.08
+    }
+   ]
+  },
+  {
+   "set": "street",
+   "mood": "sunset",
+   "lines": [
+    "67 years ago."
+   ],
+   "props": [
+    {
+     "type": "poster",
+     "at": [
+      1.5,
+      0.3,
+      7.4
+     ],
+     "yaw": -12,
+     "pole": true,
+     "text": "MISSING",
+     "number": 7
+    }
+   ],
+   "extras": {
+    "walkers": 6
+   },
+   "camera": {
+    "on": [
+     1.5,
+     3.0,
+     7.4
+    ],
+    "shot": "close",
+    "move": "ref-push",
+    "from": "front-right",
+    "look": [
+     0,
+     0.55,
+     0
+    ]
+   }
+  },
+  {
+   "set": "plaza",
+   "mood": "day",
+   "lines": [
+    "So if you crush it"
+   ],
+   "cast": {
+    "hero": {
+     "spot": "podium",
+     "expr": "grin",
+     "do": [
+      {
+       "do": "dance",
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "full",
+    "move": "ref-push"
+   },
+   "setOpts": {
+    "stage": true
+   }
+  },
+  {
+   "set": "classroom",
+   "mood": "day",
+   "lines": [
+    "at the school"
+   ],
+   "cast": {
+    "hero": {
+     "spot": "desk2",
+     "expr": "happy"
+    },
+    "teacher": {
+     "spot": "teacher",
+     "face": "hero"
+    },
+    "s1": {
+     "spot": "desk1"
+    },
+    "s3": {
+     "spot": "desk3"
+    },
+    "s4": {
+     "spot": "desk4"
+    },
+    "s5": {
+     "spot": "desk5"
+    }
+   },
+   "camera": {
+    "on": [
+     "hero",
+     "s3"
+    ],
+    "shot": "wide",
+    "move": "ref-flyover",
+    "angle": "high"
+   },
+   "setOpts": {
+    "board": "TALENT SHOW\nTONIGHT!"
+   }
+  },
+  {
+   "set": "plaza",
+   "mood": "day",
+   "lines": [
+    "talent show,"
+   ],
+   "cast": {
+    "hero": {
+     "spot": "podium",
+     "expr": "grin",
+     "do": [
+      {
+       "do": "dance",
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "wide",
+    "move": "ref-elevate",
+    "angle": "high",
+    "amount": 0.5
+   },
+   "setOpts": {
+    "stage": true
+   },
+   "extras": {
+    "crowd": {
+     "n": 20,
+     "rows": 3,
+     "expr": "smile"
+    }
+   }
+  },
+  {
+   "set": "plaza",
+   "mood": "day",
+   "lines": [
+    "you get 40 people"
+   ],
+   "camera": {
+    "on": "crowd",
+    "shot": "wide",
+    "move": "ref-flyover",
+    "angle": "high"
+   },
+   "setOpts": {
+    "stage": true
+   },
+   "extras": {
+    "crowd": {
+     "n": 40,
+     "rows": 5,
+     "expr": "smile"
+    }
+   }
+  },
+  {
+   "set": "plaza",
+   "mood": "day",
+   "lines": [
+    "doing *jazz hands.*"
+   ],
+   "camera": {
+    "on": "crowd",
+    "shot": "medium",
+    "move": "ref-push"
+   },
+   "fx": [
+    {
+     "punch": 0.15,
+     "at": "#0+0.25"
+    }
+   ],
+   "setOpts": {
+    "stage": true
+   },
+   "extras": {
+    "crowd": {
+     "n": 28,
+     "rows": 4,
+     "expr": "happy",
+     "do": [
+      {
+       "do": "cheer",
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "set": "street",
+   "mood": "night",
+   "lines": [
+    "But every other night,"
+   ],
+   "camera": {
+    "on": "sidewalk",
+    "shot": "wide",
+    "angle": "high",
+    "move": "ref-flyover"
+   }
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "lines": [
+    "right when I'm about"
+   ],
+   "cast": {
+    "hero": {
+     "spot": "bed",
+     "expr": "sleepy"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "full",
+    "move": "ref-topdown",
+    "angle": "top"
+   }
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "lines": [
+    "to fall asleep,"
+   ],
+   "cast": {
+    "hero": {
+     "spot": "bed",
+     "expr": "sleepy",
+     "do": [
+      {
+       "expr": "asleep",
+       "at": 0.25
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "close",
+    "move": "ref-push-slow",
+    "angle": "top"
+   }
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "lines": [
+    "I hear"
+   ],
+   "cast": {
+    "hero": {
+     "spot": "bed",
+     "expr": "asleep",
+     "do": [
+      {
+       "expr": "surprised",
+       "at": 0.05
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "extreme",
+    "move": "ref-push-ramp",
+    "angle": "top"
+   }
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "lines": [
+    "the same thing."
+   ],
+   "cast": {
+    "hero": {
+     "spot": "bed",
+     "expr": "scared"
+    }
+   },
+   "camera": {
+    "on": "door",
+    "shot": "medium",
+    "move": "ref-insert"
+   }
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "lines": [
+    "*Clap,*"
+   ],
+   "camera": {
+    "on": "door",
+    "shot": "close",
+    "move": "ref-shake-push"
+   },
+   "fx": [
+    {
+     "sfx": "clap",
+     "at": 0
+    },
+    {
+     "shake": 0.08,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "lines": [
+    "*clap,*"
+   ],
+   "camera": {
+    "on": "window",
+    "shot": "medium",
+    "move": "ref-shake-push"
+   },
+   "fx": [
+    {
+     "sfx": "clap",
+     "at": 0
+    },
+    {
+     "shake": 0.08,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "lines": [
+    "*clap.*"
+   ],
+   "cast": {
+    "hero": {
+     "spot": "bed",
+     "expr": "scared"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "close",
+    "move": "ref-shake-push",
+    "angle": "top"
+   },
+   "fx": [
+    {
+     "sfx": "clap",
+     "at": 0
+    },
+    {
+     "shake": 0.1,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "lines": [
+    "So one night,"
+   ],
+   "cast": {
+    "hero": {
+     "spot": "bedside",
+     "face": "front",
+     "expr": "sus"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "full",
+    "move": "ref-push"
+   }
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "lines": [
+    "I decided to find out"
+   ],
+   "cast": {
+    "hero": {
+     "spot": "bedside",
+     "face": "front",
+     "expr": "sus",
+     "do": [
+      {
+       "do": "think",
+       "at": 0,
+       "dur": 0.9
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "medium",
+    "move": "ref-push"
+   }
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "lines": [
+    "where it was coming from."
+   ],
+   "cast": {
+    "hero": {
+     "spot": "window",
+     "expr": "sus",
+     "do": [
+      {
+       "do": "look",
+       "at": 0.1,
+       "yaw": 0.6,
+       "dur": 0.7
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "full",
+    "move": "ref-push-slow",
+    "from": "behind"
+   }
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "lines": [
+    "I grabbed my flashlight"
+   ],
+   "cast": {
+    "hero": {
+     "spot": "center",
+     "expr": "sus",
+     "hold": "phone",
+     "do": [
+      {
+       "do": "show",
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "medium",
+    "from": "front-right",
+    "move": "ref-insert"
+   }
+  },
+  {
+   "set": "street",
+   "mood": "night",
+   "lines": [
+    "and checked every street,"
+   ],
+   "cast": {
+    "hero": {
+     "at": [
+      -4,
+      0.3,
+      6.2
+     ],
+     "expr": "sus",
+     "hold": "phone",
+     "do": [
+      {
+       "do": "sneak",
+       "at": 0,
+       "to": [
+        3,
+        0.3,
+        6.2
+       ],
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "wide",
+    "move": "ref-flyover",
+    "angle": "high"
+   }
+  },
+  {
+   "set": "street",
+   "mood": "night",
+   "lines": [
+    "every house,"
+   ],
+   "cast": {
+    "hero": {
+     "spot": "door",
+     "face": "back",
+     "expr": "sus",
+     "do": [
+      {
+       "do": "point",
+       "dir": "forward",
+       "at": 0.1,
+       "dur": 0.6
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "full",
+    "move": "ref-push",
+    "from": "behind-right"
+   }
+  },
+  {
+   "set": "office",
+   "mood": "night",
+   "lines": [
+    "every room,"
+   ],
+   "cast": {
+    "hero": {
+     "spot": "center",
+     "expr": "sus",
+     "hold": "phone",
+     "do": [
+      {
+       "do": "look",
+       "at": 0,
+       "yaw": -0.7,
+       "dur": 0.8
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "full",
+    "move": "ref-push"
+   }
+  },
+  {
+   "set": "street",
+   "mood": "night",
+   "lines": [
+    "*nothing.*"
+   ],
+   "cast": {
+    "hero": {
+     "spot": "sidewalk",
+     "expr": "blank",
+     "do": [
+      {
+       "do": "shrug",
+       "at": 0,
+       "dur": 0.6
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "full",
+    "move": "ref-push-slow"
+   }
+  },
+  {
+   "set": "street",
+   "mood": "night",
+   "lines": [
+    "I was running"
+   ],
+   "cast": {
+    "hero": {
+     "at": [
+      -5,
+      0,
+      2
+     ],
+     "face": "right",
+     "expr": "nervous",
+     "do": [
+      {
+       "do": "run",
+       "at": 0,
+       "to": [
+        3,
+        0,
+        2
+       ],
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "wide",
+    "move": "ref-truck"
+   }
+  },
+  {
+   "set": "street",
+   "mood": "night",
+   "lines": [
+    "out of houses."
+   ],
+   "cast": {
+    "hero": {
+     "spot": "crosswalk",
+     "expr": "nervous"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "establishing",
+    "move": "ref-elevate",
+    "angle": "high",
+    "amount": 0.5
+   }
+  },
+  {
+   "set": "street",
+   "mood": "night",
+   "lines": [
+    "Then I realized"
+   ],
+   "cast": {
+    "hero": {
+     "spot": "sidewalk",
+     "expr": "blank"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "medium",
+    "move": "ref-push"
+   }
+  },
+  {
+   "set": "street",
+   "mood": "night",
+   "lines": [
+    "I'd skipped *my own.*"
+   ],
+   "cast": {
+    "hero": {
+     "spot": "sidewalk",
+     "expr": "blank",
+     "do": [
+      {
+       "expr": "shock",
+       "at": "#0+0.3"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "close",
+    "move": "ref-push-ramp"
+   },
+   "fx": [
+    {
+     "shake": 0.08,
+     "at": "#0+0.3"
+    }
+   ]
+  },
+  {
+   "set": "living_room",
+   "mood": "night",
+   "lines": [
+    "So I went inside."
+   ],
+   "cast": {
+    "hero": {
+     "spot": "door",
+     "expr": "sus",
+     "do": [
+      {
+       "do": "sneak",
+       "at": 0,
+       "to": "center",
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "full",
+    "move": "ref-push",
+    "angle": "high"
+   }
+  },
+  {
+   "set": "living_room",
+   "mood": "night",
+   "lines": [
+    "*Clap,* clap, clap."
+   ],
+   "cast": {
+    "hero": {
+     "spot": "center",
+     "expr": "scared",
+     "do": [
+      {
+       "do": "scared",
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "close",
+    "move": "ref-shake-push"
+   },
+   "fx": [
+    {
+     "sfx": "clap",
+     "at": 0
+    },
+    {
+     "sfx": "clap",
+     "at": 0.18
+    },
+    {
+     "sfx": "clap",
+     "at": 0.36
+    },
+    {
+     "shake": 0.1,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "set": "living_room",
+   "mood": "night",
+   "lines": [
+    "I ran down the hallway"
+   ],
+   "cast": {
+    "hero": {
+     "at": [
+      -2,
+      0,
+      3
+     ],
+     "face": "right",
+     "expr": "scared",
+     "do": [
+      {
+       "do": "run",
+       "at": 0,
+       "to": [
+        2.5,
+        0,
+        3
+       ],
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": [
+     0,
+     1.5,
+     3
+    ],
+    "shot": "wide",
+    "move": "ref-truck"
+   }
+  },
+  {
+   "set": "living_room",
+   "mood": "night",
+   "lines": [
+    "to tell my parents."
+   ],
+   "cast": {
+    "mom": {
+     "spot": "sofa",
+     "expr": "smile"
+    },
+    "dad": {
+     "spot": "sofa2",
+     "expr": "smile"
+    }
+   },
+   "camera": {
+    "on": [
+     "mom",
+     "dad"
+    ],
+    "shot": "full",
+    "move": "ref-push",
+    "yaw": 90,
+    "from": "front"
+   }
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "lines": [
+    "But the closer I got"
+   ],
+   "cast": {
+    "hero": {
+     "at": [
+      2,
+      0,
+      1.5
+     ],
+     "face": "door",
+     "expr": "nervous",
+     "do": [
+      {
+       "do": "sneak",
+       "at": 0,
+       "to": [
+        4,
+        0,
+        3.4
+       ],
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "door",
+    "shot": "medium",
+    "move": "ref-creep",
+    "angle": "low"
+   }
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "lines": [
+    "to their room,"
+   ],
+   "camera": {
+    "on": "door",
+    "shot": "medium",
+    "move": "ref-insert"
+   },
+   "fx": [
+    {
+     "sfx": "clap",
+     "at": 0.1,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "lines": [
+    "the *louder* it got."
+   ],
+   "cast": {
+    "hero": {
+     "at": [
+      4,
+      0,
+      3.4
+     ],
+     "face": "door",
+     "expr": "scared"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "full",
+    "move": "ref-shake-push",
+    "from": "right"
+   },
+   "fx": [
+    {
+     "sfx": "clap",
+     "at": 0,
+     "gain": 0.7
+    },
+    {
+     "sfx": "clap",
+     "at": 0.3,
+     "gain": 0.9
+    },
+    {
+     "shake": 0.1,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "lines": [
+    "*Clap,* clap, *clap.*"
+   ],
+   "camera": {
+    "on": "door",
+    "shot": "close",
+    "move": "ref-shake-push"
+   },
+   "fx": [
+    {
+     "sfx": "clap",
+     "at": 0
+    },
+    {
+     "sfx": "clap",
+     "at": 0.18
+    },
+    {
+     "sfx": "clap",
+     "at": 0.36
+    },
+    {
+     "shake": 0.12,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "lines": [
+    "Mom, dad,"
+   ],
+   "cast": {
+    "mom": {
+     "spot": "bedside",
+     "face": "door",
+     "expr": "nervous"
+    },
+    "dad": {
+     "spot": "center",
+     "face": "door",
+     "expr": "nervous"
+    }
+   },
+   "camera": {
+    "on": [
+     "mom",
+     "dad"
+    ],
+    "shot": "full",
+    "move": "ref-push-slow",
+    "yaw": 49,
+    "from": "front"
+   }
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "lines": [
+    "you guys awake?"
+   ],
+   "cast": {
+    "hero": {
+     "spot": "door",
+     "face": "front",
+     "expr": "nervous",
+     "do": [
+      {
+       "do": "talk",
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "medium",
+    "move": "ref-push"
+   }
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "lines": [
+    "I grabbed"
+   ],
+   "cast": {
+    "hero": {
+     "spot": "door",
+     "face": "back",
+     "expr": "nervous",
+     "do": [
+      {
+       "do": "hold",
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "close",
+    "move": "ref-insert",
+    "from": "behind-right"
+   }
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "lines": [
+    "the doorknob."
+   ],
+   "cast": {
+    "hero": {
+     "spot": "door",
+     "face": "back",
+     "expr": "nervous",
+     "do": [
+      {
+       "do": "hold",
+       "at": 0,
+       "until": "end"
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": "door",
+    "shot": "close",
+    "move": "ref-push-ramp"
+   }
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "lines": [
+    "And the second"
+   ],
+   "cast": {
+    "hero": {
+     "spot": "door",
+     "face": "back",
+     "expr": "nervous"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "full",
+    "move": "ref-push-slow",
+    "from": "behind"
+   }
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "lines": [
+    "I opened the door,"
+   ],
+   "cast": {
+    "mom": {
+     "spot": "bedside",
+     "face": "front",
+     "expr": "nervous",
+     "do": [
+      {
+       "do": "clap",
+       "at": 0,
+       "dur": 0.25,
+       "hold": true
+      }
+     ]
+    },
+    "dad": {
+     "spot": "center",
+     "face": "front",
+     "expr": "nervous",
+     "do": [
+      {
+       "do": "clap",
+       "at": 0,
+       "dur": 0.25,
+       "hold": true
+      }
+     ]
+    }
+   },
+   "camera": {
+    "on": [
+     "mom",
+     "dad"
+    ],
+    "shot": "full",
+    "move": "ref-push"
+   },
+   "fx": [
+    {
+     "flash": true,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "set": "bedroom",
+   "mood": "night",
+   "lines": [
+    "the sound *stopped.*"
+   ],
+   "cast": {
+    "hero": {
+     "spot": "door",
+     "face": "front",
+     "expr": "blank"
+    }
+   },
+   "camera": {
+    "on": "hero",
+    "shot": "close",
+    "move": "ref-push-ramp"
+   }
+  }
+ ]
+}
