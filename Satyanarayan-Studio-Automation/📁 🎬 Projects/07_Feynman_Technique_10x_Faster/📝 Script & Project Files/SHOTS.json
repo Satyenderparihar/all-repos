@@ -1,0 +1,181 @@
+{
+  "style": "doodle",
+  "aspect": "16:9",
+  "world": {
+    "era": "modern psychology, pedagogy, and cognitive science",
+    "location": "warm textured cream sketchbook paper with hand-drawn ink and pastel doodles",
+    "theme": "the feynman technique to learn anything 10x faster"
+  },
+  "shots": [
+    {
+      "name": "dd_thick_book_question",
+      "kind": "asset",
+      "archetype": "document / treaty / ledger",
+      "subject": "a thick open hardcover textbook with fluttering highlighted pages and a floating glowing question mark emblem",
+      "material": "fibrous warm cream paper with black ink line art and pastel yellow highlighter marks",
+      "view": "three-quarter perspective angle, sticker cutout on magenta background",
+      "line": "01",
+      "cue": "किताब"
+    },
+    {
+      "name": "dd_brain_maze_trap",
+      "kind": "asset",
+      "archetype": "tool or machine",
+      "subject": "a human brain silhouette transformed into a complex winding labyrinth maze with a small silver padlock at the center",
+      "material": "clean black fountain pen strokes with pale blue watercolor wash on textured paper",
+      "view": "front isometric profile, sticker cutout on magenta background",
+      "line": "02",
+      "cue": "भ्रम"
+    },
+    {
+      "name": "dd_richard_feynman_chalkboard",
+      "kind": "asset",
+      "archetype": "a person in profession dress (officer, farmer, trader)",
+      "subject": "theoretical physicist Richard Feynman smiling while drawing an atomic nucleus diagram on a slate chalkboard",
+      "material": "hand-drawn retro halftone portrait with crisp white sticker border contour",
+      "view": "waist-up three-quarter portrait view, sticker cutout on magenta background",
+      "line": "03",
+      "cue": "फाइनमैन"
+    },
+    {
+      "name": "dd_lightbulb_magic_scroll",
+      "kind": "asset",
+      "archetype": "symbol / flag",
+      "subject": "an illuminated incandescent glass lightbulb radiating sharp golden sparks above an unrolled teaching diploma",
+      "material": "warm yellow tinted glass and aged parchment paper with bold ink outlines",
+      "view": "front elevated angle, sticker cutout on magenta background",
+      "line": "04",
+      "cue": "तकनीक"
+    },
+    {
+      "name": "dd_rocket_speed_10x",
+      "kind": "asset",
+      "archetype": "tool or machine",
+      "subject": "a vintage mechanical rocket constructed from a wooden pencil and compass launching upward with cloud puffs",
+      "material": "lacquered yellow graphite pencil body with metallic chrome rocket fins and flame exhaust",
+      "view": "diagonal dynamic upward flight, sticker cutout on magenta background",
+      "line": "05",
+      "cue": "तेजी"
+    },
+    {
+      "name": "dd_four_golden_rules",
+      "kind": "asset",
+      "archetype": "building / fort / factory",
+      "subject": "four numbered wooden toy building blocks stacked in an ascending staircase showing digits one through four",
+      "material": "natural carved cedar wood blocks with engraved painted Arabic numerals",
+      "view": "isometric step perspective, sticker cutout on magenta background",
+      "line": "06",
+      "cue": "चार"
+    },
+    {
+      "name": "dd_blank_paper_fountain_pen",
+      "kind": "asset",
+      "archetype": "document / treaty / ledger",
+      "subject": "a clean spiral notebook notepad with empty ruled lines beside a polished black fountain pen dripping a drop of ink",
+      "material": "crisp white cardstock paper and glossy black resin pen with gold nib",
+      "view": "top-down flat-lay desk angle, sticker cutout on magenta background",
+      "line": "07",
+      "cue": "कागज"
+    },
+    {
+      "name": "dd_stickman_teaching_child",
+      "kind": "asset",
+      "archetype": "a person in profession dress (officer, farmer, trader)",
+      "subject": "a friendly stick figure professor gesturing with a pointer stick toward a cheerful curious twelve year old student",
+      "material": "bold black ink brushwork with warm terracotta and mustard pastel clothing fills",
+      "view": "full-body horizontal two-character composition, sticker cutout on magenta background",
+      "line": "08",
+      "cue": "बच्चे"
+    },
+    {
+      "name": "dd_red_pen_crossing_jargon",
+      "kind": "asset",
+      "archetype": "symbol / flag",
+      "subject": "a dense column of complex Latin jargon text aggressively crossed out with double red ink strikeout lines",
+      "material": "aged dictionary page with heavy scarlet ink marker redactions",
+      "view": "flat graphic document view, sticker cutout on magenta background",
+      "line": "09",
+      "cue": "तकनीकी"
+    },
+    {
+      "name": "dd_open_cage_freedom",
+      "kind": "asset",
+      "archetype": "animal",
+      "subject": "a vintage wire birdcage with its hinged door swinging wide open and a white dove fluttering outside into open air",
+      "material": "antique wrought iron cage bars and soft textured feather plumage",
+      "view": "three-quarter elevated viewpoint, sticker cutout on magenta background",
+      "line": "10",
+      "cue": "सहारा"
+    },
+    {
+      "name": "dd_magnifying_glass_gap",
+      "kind": "asset",
+      "archetype": "tool or machine",
+      "subject": "a heavy circular magnifying glass focused directly on a fractured metal chain link revealing microscopic stress cracks",
+      "material": "polished brass lens rim with convex glass reflecting bright yellow warning glow",
+      "view": "extreme close-up isometric view, sticker cutout on magenta background",
+      "line": "11",
+      "cue": "कमजोरी"
+    },
+    {
+      "name": "dd_reopening_source_book",
+      "kind": "asset",
+      "archetype": "document / treaty / ledger",
+      "subject": "an open leatherbound encyclopedia illuminated from within by a soft column of light with a woven silk bookmark",
+      "material": "embossed calfskin leather cover and gilt-edged rag paper pages",
+      "view": "front eye-level desktop angle, sticker cutout on magenta background",
+      "line": "12",
+      "cue": "किताब"
+    },
+    {
+      "name": "dd_storyteller_scroll_metaphor",
+      "kind": "asset",
+      "archetype": "symbol / flag",
+      "subject": "an ornate vintage theatre mask smiling beside an open storybook with hand-painted watercolor fantasy landscapes",
+      "material": "porcelain glaze drama mask and illuminated manuscript vellum pages",
+      "view": "diagonal tabletop composition, sticker cutout on magenta background",
+      "line": "13",
+      "cue": "कहानी"
+    },
+    {
+      "name": "dd_heart_pump_analogy",
+      "kind": "asset",
+      "archetype": "tool or machine",
+      "subject": "an anatomical red human heart interconnected via transparent glass plumbing tubes to an old-fashioned cast iron hand pump",
+      "material": "stylized medical diagram illustration and weathered industrial green cast iron metal",
+      "view": "front technical cross-section schematic view, sticker cutout on magenta background",
+      "line": "14",
+      "cue": "पंप"
+    },
+    {
+      "name": "dd_golden_master_trophy",
+      "kind": "asset",
+      "archetype": "building / fort / factory",
+      "subject": "a gleaming golden championship cup engraved with a classical laurel wreath and a master key suspended in the handles",
+      "material": "polished yellow brass and 24k gold leaf surface with specular reflections",
+      "view": "front monumental heroic angle, sticker cutout on magenta background",
+      "line": "15",
+      "cue": "मास्टर"
+    },
+    {
+      "name": "dd_wise_owl_books",
+      "kind": "asset",
+      "archetype": "animal",
+      "subject": "a wise horned owl wearing round spectacle glasses and an academic mortarboard perched atop a stack of leather books",
+      "material": "detailed ink stippling feather textures and antiqued book bindings",
+      "view": "front centered portrait perspective, sticker cutout on magenta background",
+      "line": "16",
+      "cue": "बुद्धिमान"
+    },
+    {
+      "name": "dd_notepad_paper_airplane",
+      "kind": "asset",
+      "archetype": "document / treaty / ledger",
+      "subject": "a freshly completed homework checklist notebook with green checkmarks launching a folded white paper glider into flight",
+      "material": "ruled notebook paper with bright cyan ballpoint ink and crisp origami folds",
+      "view": "dynamic diagonal action angle, sticker cutout on magenta background",
+      "line": "17",
+      "cue": "पन्ना"
+    }
+  ]
+}

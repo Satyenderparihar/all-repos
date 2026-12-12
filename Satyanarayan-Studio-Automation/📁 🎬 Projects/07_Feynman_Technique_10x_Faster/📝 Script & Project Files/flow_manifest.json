@@ -1,0 +1,107 @@
+{
+ "jobs": {
+  "dd_brain_maze_trap": {
+   "hash": "a825c58cdecb43be",
+   "status": "done",
+   "file": "elements/raw/dd_brain_maze_trap.jpg",
+   "t": 1794330587
+  },
+  "dd_richard_feynman_chalkboard": {
+   "hash": "2f9165bd96f09c20",
+   "status": "done",
+   "file": "elements/raw/dd_richard_feynman_chalkboard.jpg",
+   "t": 1794330587
+  },
+  "dd_lightbulb_magic_scroll": {
+   "hash": "f6559680d15fe84f",
+   "status": "done",
+   "file": "elements/raw/dd_lightbulb_magic_scroll.jpg",
+   "t": 1794330587
+  },
+  "dd_rocket_speed_10x": {
+   "hash": "3977252762513ddb",
+   "status": "done",
+   "file": "elements/raw/dd_rocket_speed_10x.jpg",
+   "t": 1794330587
+  },
+  "dd_four_golden_rules": {
+   "hash": "b062885ff9ea36c5",
+   "status": "done",
+   "file": "elements/raw/dd_four_golden_rules.jpg",
+   "t": 1794330587
+  },
+  "dd_blank_paper_fountain_pen": {
+   "hash": "399265a5d94f3679",
+   "status": "done",
+   "file": "elements/raw/dd_blank_paper_fountain_pen.jpg",
+   "t": 1794330587
+  },
+  "dd_stickman_teaching_child": {
+   "hash": "3a11e2896a76e7fd",
+   "status": "done",
+   "file": "elements/raw/dd_stickman_teaching_child.jpg",
+   "t": 1794330587
+  },
+  "dd_red_pen_crossing_jargon": {
+   "hash": "4c0822091a96d912",
+   "status": "done",
+   "file": "elements/raw/dd_red_pen_crossing_jargon.jpg",
+   "t": 1794330587
+  },
+  "dd_open_cage_freedom": {
+   "hash": "7a6ed239bfcfb56d",
+   "status": "done",
+   "file": "elements/raw/dd_open_cage_freedom.jpg",
+   "t": 1794330587
+  },
+  "dd_magnifying_glass_gap": {
+   "hash": "4eb4aa0973685128",
+   "status": "done",
+   "file": "elements/raw/dd_magnifying_glass_gap.jpg",
+   "t": 1794330587
+  },
+  "dd_reopening_source_book": {
+   "hash": "f69a3f1a35ba9889",
+   "status": "done",
+   "file": "elements/raw/dd_reopening_source_book.jpg",
+   "t": 1794330587
+  },
+  "dd_storyteller_scroll_metaphor": {
+   "hash": "cfa98b2e1d29927b",
+   "status": "done",
+   "file": "elements/raw/dd_storyteller_scroll_metaphor.jpg",
+   "t": 1794330587
+  },
+  "dd_heart_pump_analogy": {
+   "hash": "593b51645ac867ab",
+   "status": "done",
+   "file": "elements/raw/dd_heart_pump_analogy.jpg",
+   "t": 1794330587
+  },
+  "dd_golden_master_trophy": {
+   "hash": "231c7c0d57907964",
+   "status": "done",
+   "file": "elements/raw/dd_golden_master_trophy.jpg",
+   "t": 1794330587
+  },
+  "dd_wise_owl_books": {
+   "hash": "5b5dea872c365b23",
+   "status": "done",
+   "file": "elements/raw/dd_wise_owl_books.jpg",
+   "t": 1794330587
+  },
+  "dd_notepad_paper_airplane": {
+   "hash": "8c29f38879459d6a",
+   "status": "done",
+   "file": "elements/raw/dd_notepad_paper_airplane.jpg",
+   "t": 1794330587
+  },
+  "dd_thick_book_question": {
+   "hash": "7b5c421a76a84c9a",
+   "status": "done",
+   "job": "17450c96",
+   "t": 1794330602,
+   "file": "elements/raw/dd_thick_book_question.jpg"
+  }
+ }
+}

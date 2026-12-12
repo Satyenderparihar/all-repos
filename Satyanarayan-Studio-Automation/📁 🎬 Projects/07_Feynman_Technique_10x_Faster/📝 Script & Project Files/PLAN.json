@@ -1,0 +1,146 @@
+{
+ "style": "sticker",
+ "beat_s": 6.7,
+ "duration": 114.275,
+ "total_beats": 18,
+ "counts": {
+  "scene": 0,
+  "asset": 14,
+  "reuse": 1,
+  "text": 3
+ },
+ "images": 14,
+ "claude_director": {
+  "energy_arc": {
+   "act1_hook_end_s": 22.9,
+   "act2_development_end_s": 91.4,
+   "signature_hero_beat_s": 74.3,
+   "act3_resolution_end_s": 114.3
+  },
+  "density_segments": 20
+ },
+ "beats": [
+  {
+   "n": 1,
+   "line": "01",
+   "type": "asset",
+   "archetype": "map or country shape",
+   "accent": "mustard dominant"
+  },
+  {
+   "n": 2,
+   "line": "02",
+   "type": "asset",
+   "archetype": "document / treaty / ledger",
+   "accent": "olive green dominant"
+  },
+  {
+   "n": 3,
+   "line": "03",
+   "type": "asset",
+   "archetype": "map or country shape",
+   "accent": "brown dominant"
+  },
+  {
+   "n": 4,
+   "line": "03",
+   "type": "text",
+   "accent": "terracotta dominant"
+  },
+  {
+   "n": 5,
+   "line": "04",
+   "type": "asset",
+   "archetype": "document / treaty / ledger",
+   "accent": "mustard dominant"
+  },
+  {
+   "n": 6,
+   "line": "05",
+   "type": "asset",
+   "archetype": "map or country shape",
+   "accent": "olive green dominant"
+  },
+  {
+   "n": 7,
+   "line": "06",
+   "type": "asset",
+   "archetype": "document / treaty / ledger",
+   "accent": "brown dominant"
+  },
+  {
+   "n": 8,
+   "line": "07",
+   "type": "asset",
+   "archetype": "map or country shape",
+   "accent": "terracotta dominant"
+  },
+  {
+   "n": 9,
+   "line": "08",
+   "type": "text",
+   "accent": "mustard dominant"
+  },
+  {
+   "n": 10,
+   "line": "09",
+   "type": "asset",
+   "archetype": "tool or machine",
+   "accent": "olive green dominant"
+  },
+  {
+   "n": 11,
+   "line": "10",
+   "type": "asset",
+   "archetype": "a pile of money / coins / goods",
+   "accent": "brown dominant"
+  },
+  {
+   "n": 12,
+   "line": "11",
+   "type": "asset",
+   "archetype": "tool or machine",
+   "accent": "terracotta dominant"
+  },
+  {
+   "n": 13,
+   "line": "12",
+   "type": "reuse",
+   "accent": "mustard dominant"
+  },
+  {
+   "n": 14,
+   "line": "13",
+   "type": "asset",
+   "archetype": "a person in profession dress (officer, farmer, trader)",
+   "accent": "olive green dominant"
+  },
+  {
+   "n": 15,
+   "line": "14",
+   "type": "asset",
+   "archetype": "weapon (cannon, rifle)",
+   "accent": "brown dominant"
+  },
+  {
+   "n": 16,
+   "line": "15",
+   "type": "asset",
+   "archetype": "a person in profession dress (officer, farmer, trader)",
+   "accent": "terracotta dominant"
+  },
+  {
+   "n": 17,
+   "line": "16",
+   "type": "text",
+   "accent": "mustard dominant"
+  },
+  {
+   "n": 18,
+   "line": "17",
+   "type": "asset",
+   "archetype": "food / drink / product",
+   "accent": "olive green dominant"
+  }
+ ]
+}
