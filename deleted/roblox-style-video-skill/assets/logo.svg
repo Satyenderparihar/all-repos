@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#191045"/>
+      <stop offset="55%" stop-color="#3a1688"/>
+      <stop offset="100%" stop-color="#0f0b29"/>
+    </linearGradient>
+    <linearGradient id="head" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe14d"/>
+      <stop offset="100%" stop-color="#f5b81d"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2ee59d"/>
+      <stop offset="100%" stop-color="#189e68"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="52" fill="url(#bg)"/>
+  <circle cx="204" cy="48" r="10" fill="#ffdc1f" opacity="0.9"/>
+  <circle cx="48" cy="64" r="6" fill="#4df0ff" opacity="0.8"/>
+  <circle cx="212" cy="196" r="7" fill="#ff3b6b" opacity="0.8"/>
+  <!-- Blocky torso -->
+  <rect x="74" y="142" width="108" height="84" rx="18" fill="url(#shirt)" stroke="#0c0820" stroke-width="8"/>
+  <rect x="96" y="164" width="64" height="16" rx="8" fill="#ffffff" opacity="0.9"/>
+  <!-- Blocky head -->
+  <rect x="78" y="48" width="100" height="90" rx="26" fill="url(#head)" stroke="#0c0820" stroke-width="8"/>
+  <!-- Cap -->
+  <path d="M74 66 Q128 30 182 66 L182 78 L74 78 Z" fill="#ff3b30" stroke="#0c0820" stroke-width="7"/>
+  <rect x="132" y="66" width="66" height="15" rx="7.5" fill="#d91624" stroke="#0c0820" stroke-width="6"/>
+  <!-- Expressive eyes & grin -->
+  <ellipse cx="106" cy="98" rx="8" ry="12" fill="#151515"/>
+  <ellipse cx="150" cy="98" rx="8" ry="12" fill="#151515"/>
+  <circle cx="103" cy="93" r="3" fill="#ffffff"/>
+  <circle cx="147" cy="93" r="3" fill="#ffffff"/>
+  <path d="M106 116 Q128 134 150 116" fill="none" stroke="#151515" stroke-width="7" stroke-linecap="round"/>
+  <!-- Play badge -->
+  <circle cx="196" cy="192" r="36" fill="#ff3b6b" stroke="#0c0820" stroke-width="7"/>
+  <polygon points="186,176 214,192 186,208" fill="#ffffff"/>
+</svg>

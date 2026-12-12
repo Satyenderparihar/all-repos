@@ -1,0 +1,14 @@
+{
+  "name": "roblox-viral-video-studio-marketplace",
+  "owner": {
+    "name": "Roblox Viral Video Studio"
+  },
+  "plugins": [
+    {
+      "name": "roblox-viral-video-studio",
+      "source": "./",
+      "description": "Universal Roblox 3D Viral Video Studio + Blocky Shorts Three.js 3D & DeepX Engine (v2.3.0).",
+      "version": "2.3.0"
+    }
+  ]
+}
