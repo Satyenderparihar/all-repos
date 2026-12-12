@@ -1,0 +1,314 @@
+{
+  "style": "box",
+  "aspect": "16:9",
+  "world": {
+    "era": "modern minimalist studio, 2026",
+    "location": "clean white aesthetic workstation and neuroscience graphics",
+    "characters": {
+      "host": "young Indian male creator with gold aviator glasses, olive green crewneck sweatshirt, clean groomed beard and modern haircut, sitting at sleek white desk with silver MacBook"
+    }
+  },
+  "shots": [
+    {
+      "name": "tactile_clock_2am",
+      "kind": "asset",
+      "line": "01",
+      "cue": "रात",
+      "archetype": "product on graphite",
+      "subject": "minimalist matte black digital desk clock displaying 02:00 in glowing amber numerals",
+      "material": "brushed aluminum chassis, dark tinted glass face",
+      "view": "front isometric view",
+      "details": [
+        "glowing 02:00 LED numerals",
+        "soft amber glow on graphite table"
+      ]
+    },
+    {
+      "name": "bg_night_room",
+      "kind": "scene",
+      "line": "01",
+      "cue": "घर",
+      "size": "wide",
+      "archetype": "premium environment photograph",
+      "subject": "a tranquil modern minimalist bedroom at night with dark blue moonlight through sheer blinds",
+      "action": "quiet shadows, peaceful room while mind races",
+      "location": "contemporary bedroom",
+      "time": "night",
+      "camera": {
+        "shot": "wide shot",
+        "lens": "28mm",
+        "angle": "eye level",
+        "movement": "slow drift"
+      },
+      "lighting": "cold blue nocturnal ambient rim light, soft warm lamp pool",
+      "palette": "deep graphite grey, night navy, warm amber accent",
+      "mood": "contemplative, quiet silence",
+      "theme": "late night insomnia and restless thoughts",
+      "composition": "clean architectural lines, dark negative space in center for kinetic headline",
+      "focal": "the soft warm bedside lamp glow against graphite wall",
+      "hook": "contrast between still room and racing thoughts"
+    },
+    {
+      "name": "stamp_paralysis_box",
+      "kind": "asset",
+      "line": "03",
+      "cue": "एनालिसिस",
+      "archetype": "packaging / package",
+      "subject": "a matte black acrylic display box with laser-engraved crimson title ANALYSIS PARALYSIS",
+      "material": "frosted smoked acrylic and satin metal",
+      "view": "slight three-quarter perspective",
+      "details": [
+        "crimson neon internal edge glow",
+        "laser-cut bold typography"
+      ]
+    },
+    {
+      "name": "bg_brain_neural_network",
+      "kind": "scene",
+      "line": "04",
+      "cue": "सोचते",
+      "size": "medium",
+      "archetype": "close-up of a material / texture",
+      "subject": "intricate glowing synaptic neural pathways in human brain frozen in glowing cyan and gold",
+      "action": "electric signals slowing down and congesting into a frozen knot",
+      "location": "microscopic neuroscience space",
+      "time": "conceptual time",
+      "camera": {
+        "shot": "medium macro shot",
+        "lens": "85mm macro",
+        "angle": "direct lateral view",
+        "movement": "slow push-in"
+      },
+      "lighting": "bioluminescent cyan synapses, deep graphite background",
+      "palette": "deep obsidian, electric cyan, frosted white nerve fibers",
+      "mood": "high-tech, forensic, clinical",
+      "theme": "prefrontal cortex reaching decision fatigue",
+      "composition": "dense neural cluster on right, clean dark negative space on left for typography",
+      "focal": "the intensely illuminated frozen synaptic junction",
+      "hook": "visual depiction of brain traffic jam"
+    },
+    {
+      "name": "diagram_prefrontal_cortex",
+      "kind": "asset",
+      "line": "04",
+      "cue": "प्रीफ्रंटल",
+      "archetype": "chart-friendly symbol",
+      "subject": "minimalist 3D anatomical silhouette of human brain with frontal lobe illuminated in electric violet",
+      "material": "translucent frosted glass and glowing neon fiber",
+      "view": "sagittal side profile view",
+      "details": [
+        "brightly lit prefrontal cortex region",
+        "clean dark graphite base"
+      ]
+    },
+    {
+      "name": "bg_minimal_desk_overhead",
+      "kind": "scene",
+      "line": "06",
+      "cue": "इलाज",
+      "size": "close",
+      "archetype": "workspace overhead",
+      "subject": "top-down flatlay of a clean minimal white designer desk with silver laptop, notepad, and graphite stylus",
+      "action": "pristine organized workstation representing mental clarity",
+      "location": "modern executive studio",
+      "time": "day",
+      "camera": {
+        "shot": "overhead close shot",
+        "lens": "50mm",
+        "angle": "90 degree top-down knolling",
+        "movement": "still"
+      },
+      "lighting": "soft diffused daylight from north-facing window, zero harsh shadows",
+      "palette": "pure matte white, silver anodized aluminum, warm cedar accent",
+      "mood": "calm, organized, intentional",
+      "theme": "finding simplicity amidst mental chaos",
+      "composition": "neat horizontal layout with empty center band for callout plate",
+      "focal": "the open silver laptop with clean typography screen",
+      "hook": "perfect symmetry and soothing order"
+    },
+    {
+      "name": "badge_30_second_rule",
+      "kind": "asset",
+      "line": "07",
+      "cue": "थर्टी",
+      "archetype": "chart-friendly symbol",
+      "subject": "a circular brushed-titanium badge embossed with bold numerals 30S and neon yellow rim",
+      "material": "brushed titanium, laser-engraved typography, yellow LED halo",
+      "view": "direct front view",
+      "details": [
+        "crisp 30S typography",
+        "glowing yellow precision tick marks"
+      ]
+    },
+    {
+      "name": "bg_infinite_loop_corridor",
+      "kind": "scene",
+      "line": "08",
+      "cue": "नेगेटिव",
+      "size": "detail",
+      "archetype": "skyline / location",
+      "subject": "an abstract architectural corridor of repetitive geometric concrete arches receding into infinite darkness",
+      "action": "cyclical geometric perspective mirroring repetitive negative thoughts",
+      "location": "brutalist minimalist dream space",
+      "time": "twilight",
+      "camera": {
+        "shot": "detail architectural shot",
+        "lens": "35mm",
+        "angle": "centered symmetrical one-point perspective",
+        "movement": "slow forward tracking"
+      },
+      "lighting": "recessed floor uplighting casting rhythmic razor shadows",
+      "palette": "charcoal concrete, graphite grey, pale amber floor slits",
+      "mood": "hypnotic, infinite, introspective",
+      "theme": "getting trapped in an endless thought cycle",
+      "composition": "corridor arches centered and receding into depth, with generous empty dark space on the left and upper third reserved for text",
+      "focal": "the vanishing point at the center of the dark corridor",
+      "hook": "unsettling infinite repetition of arches"
+    },
+    {
+      "name": "card_thought_label",
+      "kind": "asset",
+      "line": "09",
+      "cue": "नाम",
+      "archetype": "icon-like object",
+      "subject": "a tactile ceramic label tag embossed with quote JUST A THOUGHT with satin lanyard",
+      "material": "matte white ceramic, embossed dark grey letters, indigo cord",
+      "view": "isometric floating view",
+      "details": [
+        "crisp letterpress text",
+        "subtle shadow underneath"
+      ]
+    },
+    {
+      "name": "bg_countdown_shadows",
+      "kind": "scene",
+      "line": "10",
+      "cue": "गिनती",
+      "size": "medium",
+      "archetype": "abstract light-and-shadow still life",
+      "subject": "striking cinematic diagonal shafts of golden sunlight crossing a textured graphite plaster wall",
+      "action": "shadows shifting like clock hands as seconds count down",
+      "location": "studio interior",
+      "time": "golden hour",
+      "camera": {
+        "shot": "medium shot",
+        "lens": "50mm prime",
+        "angle": "canted 15 degree Dutch angle",
+        "movement": "slow pan"
+      },
+      "lighting": "sharp high-contrast Venetian blind sunlight slats across dark wall",
+      "palette": "rich graphite, deep bronze, warm sunlight yellow",
+      "mood": "urgent, dramatic, cinematic",
+      "theme": "time running down towards decisive action",
+      "composition": "diagonal rhythm leaving lower third clear for numbered counters",
+      "focal": "the bright razor-sharp golden light beam on plaster",
+      "hook": "tangible passage of seconds"
+    },
+    {
+      "name": "icon_physical_action",
+      "kind": "asset",
+      "line": "11",
+      "cue": "फिजिकल",
+      "archetype": "portrait on dark backdrop",
+      "subject": "minimalist 3D kinetic sculpture of a human figure bursting upward into dynamic motion",
+      "material": "satin black carbon composite and polished chrome",
+      "view": "side profile action pose",
+      "details": [
+        "aerodynamic movement trails",
+        "energetic upward trajectory"
+      ]
+    },
+    {
+      "name": "icon_water_glass_ice",
+      "kind": "asset",
+      "line": "12",
+      "cue": "पानी",
+      "archetype": "device / gadget",
+      "subject": "a heavy crystal tumbler filled with pure chilled water and clear geometric ice cubes",
+      "material": "flawless optical glass, crystal water, frosted condensation beads",
+      "view": "low angle tabletop hero shot",
+      "details": [
+        "tiny cold condensation droplets on glass",
+        "floating crystal-clear ice cube"
+      ]
+    },
+    {
+      "name": "bg_sensory_nature_breeze",
+      "kind": "scene",
+      "line": "13",
+      "cue": "शरीर",
+      "size": "close",
+      "archetype": "premium environment photograph",
+      "subject": "an open modern glass window with soft linen curtain billowing inward in fresh morning breeze",
+      "action": "gentle cool breeze moving fabric, morning sunlight streaming in",
+      "location": "serene studio window",
+      "time": "morning",
+      "camera": {
+        "shot": "close framing",
+        "lens": "50mm f/1.4",
+        "angle": "eye level towards window",
+        "movement": "gentle handheld drift"
+      },
+      "lighting": "diffused soft daylight, gentle translucent glow through linen",
+      "palette": "crisp morning white, airy sky blue, warm sunlit birch wood",
+      "mood": "liberating, refreshing, sensory awakeness",
+      "theme": "sensory touch grounding the overactive mind",
+      "composition": "billowing curtain on left, open view of clear sky on right",
+      "focal": "the texture of translucent linen in the morning breeze",
+      "hook": "the feeling of cold fresh air hitting the skin"
+    },
+    {
+      "name": "broken_chain_lock",
+      "kind": "asset",
+      "line": "14",
+      "cue": "टूट",
+      "archetype": "product on graphite",
+      "subject": "a heavy forged-steel chain link cleanly snapped open with tiny glowing sparks",
+      "material": "dark matte industrial steel, severed link with glowing orange stress fracture",
+      "view": "macro dramatic angle",
+      "details": [
+        "clean fractured metal edge",
+        "shattered loop falling apart"
+      ]
+    },
+    {
+      "name": "bg_solid_minimal_steps",
+      "kind": "scene",
+      "line": "15",
+      "cue": "कदम",
+      "size": "wide",
+      "archetype": "close-up of a material / texture",
+      "subject": "broad minimalist travertine stone steps leading upward into pure ambient white light",
+      "action": "steps symbolizing practical forward action taking precedence over passive thought",
+      "location": "monumental modern pavilion",
+      "time": "day",
+      "camera": {
+        "shot": "wide shot",
+        "lens": "24mm",
+        "angle": "low angle looking up the steps",
+        "movement": "slow ascension"
+      },
+      "lighting": "radiant luminous white zenith light cascading down warm stone",
+      "palette": "warm limestone beige, graphite shadows, clean pure white",
+      "mood": "empowering, architectural, resolute",
+      "theme": "taking the first step breaks hesitation",
+      "composition": "ascending diagonal lines leading eye to top third",
+      "focal": "the leading edge of the first step bathed in crisp sunlight",
+      "hook": "compelling invitation to take action"
+    },
+    {
+      "name": "badge_30s_golden_seal",
+      "kind": "asset",
+      "line": "16",
+      "cue": "तीस",
+      "archetype": "packaging / package",
+      "subject": "a luxury minimalist metallic medallion with debossed text TAKE ACTION // 30 SECONDS",
+      "material": "matte satin brass and dark enamel inlay",
+      "view": "isometric floating medallion",
+      "details": [
+        "sharp milled edges",
+        "satin gold finish"
+      ]
+    }
+  ]
+}
