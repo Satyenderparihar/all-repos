@@ -1,0 +1,121 @@
+{
+  "manifest_version": 3,
+  "id": "satyanarayan-social-autopilot",
+  "name": "Satyanarayan Social Autopilot",
+  "version": "1.0.0",
+  "description": "Instagram, Facebook & X Social Automation: inspect login status, extract feed/Reel captions & hashtags, prepare silent media/caption uploads, and manage multi-platform cross-post queues.",
+  "icon": "icon.svg",
+  "permissions": ["tabs", "scripting", "storage", "antigemFiles"],
+  "host_permissions": [
+    "https://www.instagram.com/*",
+    "https://instagram.com/*",
+    "https://www.facebook.com/*",
+    "https://m.facebook.com/*",
+    "https://x.com/*"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "mcp_tools": [
+    {
+      "name": "social_session_check",
+      "description": "Check open Instagram, Facebook, or X tabs for login readiness and visible upload/composer controls.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "platform": {
+            "type": "string",
+            "enum": ["instagram", "facebook", "x", "all"],
+            "description": "Platform to inspect (default: all open social tabs)."
+          },
+          "open_if_missing": {
+            "type": "boolean",
+            "description": "If true and platform is specific, opens it in a tab first."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "social_extract_feed_intel",
+      "description": "Extract captions, hashtags, visible metrics, and post/Reel links from an open Instagram, Facebook, or X tab (or open a URL first).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "platform": {
+            "type": "string",
+            "enum": ["instagram", "facebook", "x"],
+            "description": "Target social platform."
+          },
+          "url": {
+            "type": "string",
+            "description": "Optional specific post/Reel/profile URL to open first."
+          },
+          "tab_id": {
+            "type": "integer",
+            "description": "Optional explicit tabId."
+          }
+        },
+        "required": ["platform"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "social_prepare_upload",
+      "description": "Prepare a post/Reel on Instagram, Facebook, or X by silently uploading local media files and inserting caption text; only taps Publish when confirm_publish=true.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "platform": {
+            "type": "string",
+            "enum": ["instagram", "facebook", "x"],
+            "description": "Target platform."
+          },
+          "caption": {
+            "type": "string",
+            "description": "Caption, thread text, and hashtags."
+          },
+          "files": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "Optional 1-10 local image/video paths to upload."
+          },
+          "confirm_publish": {
+            "type": "boolean",
+            "description": "Set true to tap the publish button (default false: prepare draft only)."
+          },
+          "tab_id": {
+            "type": "integer",
+            "description": "Optional explicit tabId."
+          }
+        },
+        "required": ["platform", "caption"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "social_queue",
+      "description": "Manage a persistent multi-platform cross-posting queue (Instagram, Facebook, X, YouTube) in chrome.storage.local.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": ["add", "list", "mark_done", "delete"],
+            "description": "Queue operation."
+          },
+          "id": {
+            "type": "string",
+            "description": "Queue item ID (required for mark_done and delete)."
+          },
+          "item": {
+            "type": "object",
+            "description": "Item {title, platforms, video_path, caption, status} for action=add."
+          }
+        },
+        "required": ["action"],
+        "additionalProperties": false
+      }
+    }
+  ]
+}
