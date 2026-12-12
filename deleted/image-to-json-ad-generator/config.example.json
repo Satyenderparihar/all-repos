@@ -1,0 +1,7 @@
+{
+  "gemini_api_key": "YOUR_GEMINI_API_KEY",
+  "default_model": "gemini-2.0-flash",
+  "output_directory": "./outputs",
+  "default_aspect_ratio": "1:1",
+  "ad_formats": ["feed_callout_4_5", "reel_scroll_stopper_9_16", "story_spec_comparison"]
+}
