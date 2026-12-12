@@ -1,0 +1,61 @@
+{
+  "scanned_at": "2026-11-07T01:35:37.172002",
+  "repos": [
+    {
+      "name": "ComfyUI / ComfyUI-WanVideoWrapper",
+      "repo": "kijai/ComfyUI-WanVideoWrapper",
+      "desc": "High-fidelity Wan2.1 14B & 1.3B video diffusion models with text-to-video & video-to-video.",
+      "url": "https://github.com/kijai/ComfyUI-WanVideoWrapper"
+    },
+    {
+      "name": "philschmid / gemini-samples",
+      "repo": "philschmid/gemini-samples",
+      "desc": "Multimodal video generation & prompt choreography blueprints for Google Flow / Gemini.",
+      "url": "https://github.com/philschmid/gemini-samples"
+    },
+    {
+      "name": "MatAnyone Video Matting",
+      "repo": "pq-yang/MatAnyone",
+      "desc": "Zero-shot consistent video object matting, character isolation, and green-screen extraction.",
+      "url": "https://github.com/pq-yang/MatAnyone"
+    },
+    {
+      "name": "Remotion (React Video)",
+      "repo": "remotion-dev/remotion",
+      "desc": "Programmatic video creation in React, keyframe physics, and kinetic subtitles.",
+      "url": "https://github.com/remotion-dev/remotion"
+    },
+    {
+      "name": "Manim Community",
+      "repo": "ManimCommunity/manim",
+      "desc": "Mathematical animations & Grant Sanderson (3Blue1Brown) style kinetic graphs.",
+      "url": "https://github.com/ManimCommunity/manim"
+    }
+  ],
+  "tutorials": [
+    {
+      "creator": "Vox / Johnny Harris Breakdown",
+      "title": "Visual Storytelling, Motion Maps & Paper Collage Animation Secrets",
+      "focus": "Map animation, kinetic data-viz, distress paper cutouts, and 3-act narrative pacing.",
+      "link": "https://www.youtube.com/results?search_query=vox+editing+style+tutorial+after+effects"
+    },
+    {
+      "creator": "Magnates Media Masterclass",
+      "title": "How to Create 2.5D Isometric 3D Space & Billionaire Documentary Visuals",
+      "focus": "Tilt-shift blur, floating 3D cards, cinematic parallax, and sound design.",
+      "link": "https://www.youtube.com/results?search_query=magnates+media+editing+style+tutorial"
+    },
+    {
+      "creator": "Coffeezilla & Fin-Scams",
+      "title": "Investigative Heist Visuals: Leaked DMs, Redacted Censor Bars & Swift Tracing",
+      "focus": "Slide-in terminal screens, encrypted chat bubbles, live cash burn countdowns.",
+      "link": "https://www.youtube.com/results?search_query=coffeezilla+editing+style+breakdown"
+    },
+    {
+      "creator": "Google Flow & Veo Prompts",
+      "title": "Mastering Google Flow & Veo 3.1 Prompt Consistency & Keyframe Chaining",
+      "focus": "Nano Banana 2.1, 85mm prime lens optics, chiaroscuro rim lighting, terminal frame extraction.",
+      "link": "https://labs.google/fx/tools/flow"
+    }
+  ]
+}

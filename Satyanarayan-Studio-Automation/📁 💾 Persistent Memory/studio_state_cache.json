@@ -1,0 +1,227 @@
+{
+  "schema_version": "2.0.0",
+  "studio_name": "Satyanarayan Studio Automation",
+  "creator": "Satyanarayan Verma",
+  "cache_generated_at": "2026-11-30T07:56:03.584008",
+  "git": {
+    "branch": "main",
+    "commit_hash": "b3f470e6cc5dfedbf2dbc4bcbe328c88acd29d40",
+    "commit_message": "feat(gravitas): integrate permanent Gravitas reliability law & native skills for PC & Mobile parity",
+    "is_clean": true,
+    "remote": "https://github.com/Satyenderparihar/Satyanarayan-Studio-Automation.git"
+  },
+  "last_session_actions": {
+    "title": "Complete Auto-Organization & Domain Separation (Skills, Prompts, Extension Skills & Subfolders)",
+    "completed_at": "2026-11-30T07:56:03.583961",
+    "creator": "Satyanarayan Verma",
+    "studio": "Satyanarayan Studio Automation",
+    "key_actions": [
+      "Separated all 109 IDE extension skills (ext-*) into dedicated '📁 🧩 Satyanarayan Extension/📁 🎯 Extension Skills/'",
+      "Organized browser extension into '📁 🌐 DeepX Browser Extension/' and extension zips into '📁 📦 Extension Packages/'",
+      "Unified ALL prompts & 11 prompt PDF books into '📁 🌟 Satyanarayan AI/📁 📝 Prompts/' (fixing missing .pdf extensions)",
+      "Deduplicated Native Skills & Manual Skills Hub (merged yt-edit/yt-package/yt-shorts, moved Style Blueprints to Creative Styles, moved external Node repo to Archives)",
+      "Categorized Documentation into 5 clean subfolders (Core Rules, Production Standards, Setup Guides, Video Tutorials, Reels Toolkits)",
+      "Standardized ALL projects in '📁 🎬 Projects/' to 5 clean emoji subfolders and merged duplicate Binance project",
+      "Upgraded satyanarayan_workspace_organizer.py + satyanarayan_realtime_sync.py + studio.py + GitHub Actions to keep structure organized automatically",
+      "Verified 0 broken symlinks in ~/.gemini/config/skills/ and 100% parity on /sdcard/Satyanarayan-Studio-Automation"
+    ],
+    "verification_status": "All folders, subfolders, skills, prompts, extension skills, symlinks, and sync pipelines 100% organized."
+  },
+  "directory_map": {
+    "📁 ⚙️ Core Engine": "Main processing, voiceover, keying, motion, auto-organizer, and sync engine",
+    "📁 ⚡ Autonomous Studio Engines": "Fast standalone automated production engines (apex, portfolio, thumbnail, growth)",
+    "📁 🌟 Satyanarayan AI": "Master AI Books & Centralized Prompts Hub (Books + Prompts: Google Flow, ChatGPT, Claude, DeepSeek, PDFs)",
+    "📁 🎨 Creative Styles": "15 creative animation/video style engines & Style & Architecture Blueprints",
+    "📁 🎨 Style Reference Assets": "Visual reference frames, moodboards, and Host & Character Sheets",
+    "📁 🎬 Projects": "Active and completed video project production folders (5 standard emoji subfolders each)",
+    "📁 🎯 Native Skills": "Pure Studio & Video Native Agent Skills (0 extension clutter)",
+    "📁 🎵 Audio": "Background music beds, procedural audio synthesis, and Foley SFX",
+    "📁 💾 Persistent Memory": "Long-term studio memory, knowledge base, and session state caches",
+    "📁 📐 Project Templates": "Standard configuration templates for LINES.tsv, EDIT.json, and styles",
+    "📁 📚 Production Standards & Documentation": "Categorized Rules, Standards, Setup Guides, Video Tutorials & Reels Toolkits",
+    "📁 📜 Internal Scripts": "Maintenance, runners, and test suite scripts",
+    "📁 📦 Studio Archives & Backups": "Categorized prototypes, skill packages, web demos, external repos, and zip backups",
+    "📁 🔤 Display Fonts": "Curated heavyweight typography (Anton, Khand, Baloo2, Kalam, Nepali, etc.)",
+    "📁 🛠️ Setup & Maintenance Scripts": "Environment setup, cross-platform sync, shortcuts, and RAM boosters",
+    "📁 🧠 Manual Skills Hub": "Deduplicated categorized skills across 6 master domains (Thumbnail, Video, Audio, Growth, Engineering, Self-Healing)",
+    "📁 🧩 Satyanarayan Extension": "Dedicated Extension Hub: DeepX Browser Extension, all 109 IDE Extension Skills (ext-*), & Extension Packages",
+    "📁 🪝 Safety Hooks": "Rate-limiting hooks, unusual activity guards, and safety monitors"
+  },
+  "style_engines_count": 15,
+  "style_engines": [
+    {
+      "name": "arcade",
+      "aliases": [
+        "8bit",
+        "arcade_8bit",
+        "pixel",
+        "retro",
+        "retro_8bit",
+        "retro_arcade"
+      ],
+      "type": "Pixel-art gaming"
+    },
+    {
+      "name": "box",
+      "aliases": [
+        "card",
+        "editorial",
+        "premium"
+      ],
+      "type": "Modern editorial box & KPI cards"
+    },
+    {
+      "name": "cinematic",
+      "aliases": [],
+      "type": "Cinematic visual storytelling"
+    },
+    {
+      "name": "dark_psychology",
+      "aliases": [
+        "dark_mind",
+        "manipulation",
+        "mind",
+        "philosophy",
+        "psych",
+        "psychology",
+        "stoic"
+      ],
+      "type": "Chiaroscuro marble & psychological tension"
+    },
+    {
+      "name": "documentary",
+      "aliases": [
+        "collage",
+        "paper",
+        "vox",
+        "vox_documentary"
+      ],
+      "type": "Vox paper-collage documentary explainer"
+    },
+    {
+      "name": "financial_heist",
+      "aliases": [
+        "cash_burn",
+        "financial",
+        "heist"
+      ],
+      "type": "Live cash burn, candlestick crash & heist"
+    },
+    {
+      "name": "geopolitical",
+      "aliases": [
+        "borders",
+        "chokepoint",
+        "geopolitical_map",
+        "geopolitics",
+        "harris",
+        "map",
+        "satellite"
+      ],
+      "type": "Johnny Harris & Vox satellite terrain maps"
+    },
+    {
+      "name": "kinetic",
+      "aliases": [
+        "kinetic_typography",
+        "lyric",
+        "motion_type",
+        "typography"
+      ],
+      "type": "Heavyweight kinetic typography"
+    },
+    {
+      "name": "kurzgesagt",
+      "aliases": [
+        "astronomy",
+        "cosmic",
+        "flat_vibrant",
+        "kurzgesagt_science",
+        "science",
+        "space"
+      ],
+      "type": "Flat vibrant cosmic & science explainers"
+    },
+    {
+      "name": "magnates",
+      "aliases": [
+        "billionaire",
+        "business",
+        "empire",
+        "finance",
+        "magnates_media",
+        "money",
+        "wealth"
+      ],
+      "type": "Magnates Media 3D documentary style"
+    },
+    {
+      "name": "noir",
+      "aliases": [
+        "crime",
+        "suspense",
+        "suspense_crime",
+        "truecrime"
+      ],
+      "type": "True-crime suspense & classified dossier"
+    },
+    {
+      "name": "portfolio",
+      "aliases": [
+        "dev_portfolio",
+        "developer_reel",
+        "portfolio_showcase",
+        "resume",
+        "showcase"
+      ],
+      "type": "3D glassmorphic developer showcase"
+    },
+    {
+      "name": "scam",
+      "aliases": [
+        "coffeezilla",
+        "crypto_scam",
+        "cyber_crime",
+        "fake_guru",
+        "fraud",
+        "ponzi",
+        "rugpull",
+        "scammed"
+      ],
+      "type": "Coffeezilla & financial fraud exposé"
+    },
+    {
+      "name": "sticker",
+      "aliases": [
+        "doodle",
+        "explainer",
+        "stickman",
+        "stickman_hybrid",
+        "whiteboard"
+      ],
+      "type": "Sticker & stickman hybrid explainer"
+    },
+    {
+      "name": "toon",
+      "aliases": [
+        "cartoon",
+        "character",
+        "cute",
+        "cute_toon",
+        "story"
+      ],
+      "type": "Cute 2D character-driven storytelling"
+    }
+  ],
+  "skills_summary": {
+    "total_registered": 277,
+    "broken_symlinks": 0,
+    "hub_categories": 6
+  },
+  "backward_compatibility": {
+    "python_namespace_shim": "core.py at root handles 'import core' and 'from core import ...'",
+    "dynamic_path_resolver": "studio.py _find_dir() seamlessly locates emoji directories",
+    "posix_symlinks": "Standard POSIX symlinks preserved for all legacy directories"
+  },
+  "fast_instruction_for_agent": "DO NOT run recursive scans on turn start. Read this cache file directly to know repository architecture, active styles, last actions, and git status instantly (<5ms)."
+}
