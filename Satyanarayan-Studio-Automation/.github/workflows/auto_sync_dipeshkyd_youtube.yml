@@ -1,0 +1,36 @@
+name: Auto-Sync @dipeshkyd YouTube Videos
+
+on:
+  schedule:
+    - cron: "30 16 * * *" # 10:00 PM IST daily
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-youtube:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run YouTube Auto-Sync
+        run: python3 "📁 🛠️ Setup & Maintenance Scripts/auto_sync_youtube_channel.py"
+
+      - name: Commit and push new videos
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add "📁 📚 Production Standards & Documentation/📁 📺 Video Tutorials & Setup Guides/"
+          if ! git diff --cached --quiet; then
+            git commit -m "feat(auto): sync new @dipeshkyd YouTube video(s)"
+            git push
+          else
+            echo "No new videos to commit."
+          fi

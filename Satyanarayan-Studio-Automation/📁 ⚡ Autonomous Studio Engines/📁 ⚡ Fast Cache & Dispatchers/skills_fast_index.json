@@ -1,0 +1,2131 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2026-11-10T08:42:59Z",
+  "character_sheets": {
+    "face_portrait_close_up.jpg": {
+      "local_path": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🎨 Style Reference Assets/🎭 Host and Character Sheets/face_portrait_close_up.jpg",
+      "flow_media_id": "05c6494e-aacb-4825-94d6-0af0e13acb6b",
+      "size_kb": 102.7
+    },
+    "full_body_standing.jpg": {
+      "local_path": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🎨 Style Reference Assets/🎭 Host and Character Sheets/full_body_standing.jpg",
+      "flow_media_id": "",
+      "size_kb": 51.7
+    },
+    "host_desk_thinking.jpg": {
+      "local_path": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🎨 Style Reference Assets/🎭 Host and Character Sheets/host_desk_thinking.jpg",
+      "flow_media_id": "",
+      "size_kb": 40.5
+    },
+    "host_pointing_gesture.png": {
+      "local_path": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🎨 Style Reference Assets/🎭 Host and Character Sheets/host_pointing_gesture.png",
+      "flow_media_id": "",
+      "size_kb": 1613.3
+    },
+    "master_turnaround_sheet.jpg": {
+      "local_path": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🎨 Style Reference Assets/🎭 Host and Character Sheets/master_turnaround_sheet.jpg",
+      "flow_media_id": "ca4bf6b0-1f82-43d0-aa25-30079b46fd93",
+      "size_kb": 159.1
+    }
+  },
+  "core_tools": {
+    "engine_01_thumbnail_autopilot": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/auto_flow_thumbnail.py",
+    "engine_01_one_click_thumbnail": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/14_One_Click_Zero_Collision_Thumbnail_Engine/one_click_thumbnail_master.py",
+    "engine_02_video_production": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/studio.py",
+    "engine_03_audio_mixer": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/master_audio_mixer.py",
+    "engine_04_growth_and_hooks": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/master_growth_engine.py",
+    "thumbnail_16x9": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/01_Master_16x9_Thumbnail_Engine/thumbnail.py",
+    "reel_cover_9x16": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/02_Master_9x16_Reel_Shorts_Cover/reel_cover.py",
+    "flow_prompt_engine": "/data/user/0/com.termux/files/home/.gemini/config/skills/flow-thumbnail-prompt-engine/scripts/generate_flow_thumbnail_prompt.py"
+  },
+  "categories": {
+    "📁 🖼️ 01_Thumbnail_Skills": {
+      "local_path": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills",
+      "phone_path": "/storage/emulated/0/Satyanarayan-Studio-Automation/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills",
+      "skills": [
+        "01_Master_16x9_Thumbnail_Engine",
+        "02_Master_9x16_Reel_Shorts_Cover",
+        "03_TextCraft_and_Typography",
+        "04_Audit_Quality_and_Viral_Scoring",
+        "05_Titles_and_Hooks_Factory",
+        "06_Thumbnail_Knowledge_and_Playbooks",
+        "07_AB_Split_Test_Factory",
+        "08_Eye_Tracking_CTR_Simulator",
+        "09_Thumbnail_First_Frame_Synergy",
+        "10_Thumbnail_AB_Variant_Cloner",
+        "11_Mobile_Title_Truncation_Shield",
+        "12_Title_SEO_Strategist",
+        "13_Flow_Thumbnail_Prompt_Engine",
+        "14_One_Click_Zero_Collision_Thumbnail_Engine",
+        "15_Google_Flow_Autopilot_Thumbnail_Engine",
+        "16_Thumbnail_Trend_Radar",
+        "17_Universal_Prompt_Engine",
+        "18_Viral_TextCraft_Engine",
+        "19_Neon_Cyber_Glow_TextCraft",
+        "20_Metallic_Gold_Chrome_TextCraft",
+        "21_Forensic_Distressed_Stamp_TextCraft",
+        "22_Slanted_DuoTone_WordCards_TextCraft",
+        "23_Fiery_Molten_Heat_TextCraft",
+        "24_PopArt_Sticker_Contour_TextCraft",
+        "viral-thumbnail-master"
+      ]
+    },
+    "📁 🎬 02_Video_Production_Skills": {
+      "local_path": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills",
+      "phone_path": "/storage/emulated/0/Satyanarayan-Studio-Automation/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills",
+      "skills": [
+        "39_Instant_Link_To_Video_Autopilot_Engine",
+        "academic-forensic-source-badger",
+        "ai-anti-slop-humanizer-engine",
+        "ai-camera-lens-optics-director",
+        "ai-character-consistency-studio",
+        "alex-hormozi-kinetic-caption-physics",
+        "autopilot-video-runner",
+        "biometric-scroll-stopper-vfx",
+        "cctv-night-vision-surveillance-hud",
+        "cinematic-letterbox-aspect-morpher",
+        "cinematic-parallax-director",
+        "cosmic-scale-zoom-out-perspective",
+        "encrypted-chat-leak-visualizer",
+        "forensic-classified-wiretap-visualizer",
+        "forensic-dna-ballistics-trajectory-mapper",
+        "forensic-evidence-animator",
+        "forensic-evidence-pinboard-3d-orbit",
+        "forensic-map-satellite-zoom",
+        "forensic-polygraph-lie-detector-hud",
+        "forensic-xray-scanner",
+        "geopolitical-shipping-lane-tracer",
+        "hitchcock-vertigo-dolly-zoom",
+        "hollywood-anamorphic-lens-streak",
+        "holographic-qr-lead-magnet-pop",
+        "hourglass-time-decay-particle-dissolve",
+        "infinite-shorts-generator",
+        "insta-reels",
+        "instant-one-word-autopilot",
+        "joseph-campbell-hero-journey-arc",
+        "kinetic-dataviz-artist",
+        "kinetic-diagram-animator",
+        "kinetic-portfolio-showcase-engine",
+        "kurzgesagt-scale-comparer",
+        "live-money-counter-hud",
+        "magnates-3d-documentary-camera",
+        "matrix-bank-ledger-heist-cascade",
+        "micro-teaser-trailer-cutter",
+        "microscopic-document-shredder",
+        "monochrome-to-vibrant-saturation-bloom",
+        "multi-panel-collage-director",
+        "multilingual-dub-director",
+        "neural-facial-emotion-sync",
+        "neuro-caption-crafter",
+        "optical-illusion-cognitive-trap",
+        "pattern-interrupt-vfx-vault",
+        "police-mugshot-lineup-morpher",
+        "purchasing-power-inflation-shrink-visualizer",
+        "quantum-watch-time-looper",
+        "relativistic-atomic-clock-ticker",
+        "schrodinger-two-door-dilemma-pause",
+        "smart-archive-harvester",
+        "speed-ramp-motion-director",
+        "spinning-newspaper-press-rotator",
+        "stock-market-candlestick-crash-animator",
+        "subconscious-bio-heartbeat-entrainment",
+        "subconscious-color-grader",
+        "subconscious-subliminal-flash-frame",
+        "subliminal-rapid-memory-flashback",
+        "tactile-ambience-weaver",
+        "tangible-wealth-scale-converter",
+        "termux-studio-guard",
+        "the-golden-unspoken-contract",
+        "thermal-infrared-surveillance-vfx",
+        "topographic-3d-mountain-terrain-flight",
+        "veritasium-existential-paradox-architect",
+        "veritasium-interactive-thought-experiment",
+        "vintage-analog-print-tactility",
+        "viral-clips-repurposer",
+        "viral-script-writer",
+        "visual-metaphor-architect",
+        "visual-storyboard-pdf-packager",
+        "youtube-auto-dub-srt-multilingual-translator",
+        "youtube-chapter-seo-key-moments-packer",
+        "youtube-end-screen-bridge-closer",
+        "youtube-midroll-dip-eliminator",
+        "youtube-payoff-moment-architect",
+        "youtube-shorts-3s-scroll-freeze-opener",
+        "youtube-shorts-seamless-loop-stitcher",
+        "youtube-subscriber-trigger-micro-beat",
+        "youtube-suggested-feed-hijacker",
+        "youtube-visual-density-pacing-auditor"
+      ]
+    },
+    "📁 🎵 03_Audio_and_Sound_Skills": {
+      "local_path": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills",
+      "phone_path": "/storage/emulated/0/Satyanarayan-Studio-Automation/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills",
+      "skills": [
+        "3d-binaural-headphone-ear-whisper",
+        "analog-radio-intercom-filter",
+        "binaural-neuro-sound-engine",
+        "cinematic-sound-bed-mixer",
+        "dopamine-sound-sweetener",
+        "foley-sound-director",
+        "golden-ratio-432hz-audio-harmonizer",
+        "hollywood-epic-taiko-drummer",
+        "procedural-sfx-generator",
+        "reverse-cymbal-riser-engine",
+        "secret-whisper-to-crescendo-audio-modulator",
+        "soundtrack-stems-isolation-vacuum",
+        "spatial-3d-binaural-panning",
+        "sub-bass-vacuum-sound-implosion",
+        "vintage-vinyl-flutter-and-crackling",
+        "viral-audio-teaser-podcaster",
+        "voice-cadence-modulator",
+        "zero-decibel-silence-vacuum"
+      ]
+    },
+    "📁 📈 04_YouTube_Growth_and_Hooks": {
+      "local_path": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks",
+      "phone_path": "/storage/emulated/0/Satyanarayan-Studio-Automation/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks",
+      "skills": [
+        "37_YouTube_Global_Skills_Radar",
+        "38_YouTube_Agent_Skill_Suite",
+        "algo-recommendation-magnet",
+        "algorithm-satisfaction-survey-shield",
+        "apex-morning-intel-radar",
+        "binge-outro-architect",
+        "community-engagement-hacker",
+        "community-viral-quizzer",
+        "competitor-spy-deconstructor",
+        "dopamine-micro-reward-cadence",
+        "easter-egg-rewatch-booster",
+        "high-cpm-keyword-injector",
+        "meta-manipulation-viewer-interrogation",
+        "monetization-sponsor-pitcher",
+        "multiverse-lore-easter-egg-network",
+        "playlist-binge-architect",
+        "psychological-curiosity-blackhole",
+        "psychological-fourth-wall-shatter",
+        "psychological-gaze-anchor",
+        "retention-cliffhanger-writer",
+        "retention-heatmap-auditor",
+        "seamless-high-ticket-sponsor-bridge",
+        "shorts-to-longform-funnel",
+        "subconscious-viewer-fomo-trigger",
+        "unsolvable-mystery-cliffhanger-trilogy",
+        "viral-hyper-retention-engine",
+        "viral-niche-scout",
+        "viral-retention-director",
+        "visual-hook-3s-matrix",
+        "youtube-algorithm-neural-bypass",
+        "youtube-comment-flame-igniter",
+        "youtube-community-hype-machine",
+        "youtube-community-tab-story-poll-funnel",
+        "youtube-first-30s-retention-spiker",
+        "youtube-funnel-architect",
+        "youtube-long-to-3shorts-curiosity-funnel",
+        "youtube-sponsor-integration-native-bridge",
+        "yt-audience-insights",
+        "yt-audit",
+        "yt-channel-optimizer",
+        "yt-chapters",
+        "yt-comment",
+        "yt-community-post-writer",
+        "yt-content-planner",
+        "yt-description-writer",
+        "yt-edit",
+        "yt-hook-scripter",
+        "yt-package",
+        "yt-plan",
+        "yt-repurposer",
+        "yt-retention",
+        "yt-script",
+        "yt-seo",
+        "yt-shorts",
+        "yt-thumbnail-brief",
+        "yt-title-optimizer",
+        "yt-viral",
+        "zero-goodbye-cliffhanger-outro"
+      ]
+    },
+    "📁 🛠️ 05_Engineering_and_Architecture_Skills": {
+      "local_path": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "phone_path": "/storage/emulated/0/Satyanarayan-Studio-Automation/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "skills": [
+        "ask-matt",
+        "autonomous-skill-engine-factory",
+        "autonomous-state-cache-engine",
+        "code-review",
+        "codebase-design",
+        "diagnosing-bugs",
+        "domain-modeling",
+        "git-guardrails-claude-code",
+        "grill-me",
+        "grill-with-docs",
+        "grilling",
+        "handoff",
+        "implement",
+        "implement-spec",
+        "improve-codebase-architecture",
+        "migrate-to-shoehorn",
+        "pr",
+        "prototype",
+        "research",
+        "retro",
+        "satyanarayan-internal-studio-separator",
+        "satyanarayan-workspace-organizer-engine",
+        "scaffold-exercises",
+        "setup-matt-pocock-skills",
+        "setup-pre-commit",
+        "tdd",
+        "teach",
+        "to-questionnaire",
+        "to-spec",
+        "to-tickets",
+        "triage",
+        "universal-studio-organizer",
+        "wait-what",
+        "wayfinder",
+        "wizard",
+        "writing-for-agents"
+      ]
+    },
+    "📁 🩺 06_Self_Healing_and_Error_Doctor_Skills": {
+      "local_path": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🩺 06_Self_Healing_and_Error_Doctor_Skills",
+      "phone_path": "/storage/emulated/0/Satyanarayan-Studio-Automation/📁 🧠 Manual Skills Hub/📁 🩺 06_Self_Healing_and_Error_Doctor_Skills",
+      "skills": [
+        "auto-heal-pil-rgba-jpeg-save",
+        "auto-heal-unknown-generic-error",
+        "auto-heal-win-cp1252-encoding"
+      ]
+    }
+  },
+  "skills_lookup": {
+    "01_Master_16x9_Thumbnail_Engine": {
+      "name": "01_Master_16x9_Thumbnail_Engine",
+      "category": "📁 🖼️ 01_Thumbnail_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/01_Master_16x9_Thumbnail_Engine",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/01_Master_16x9_Thumbnail_Engine/cv2_shim.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/01_Master_16x9_Thumbnail_Engine/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/01_Master_16x9_Thumbnail_Engine/subject_mask.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/01_Master_16x9_Thumbnail_Engine/thumbnail.py"
+      ]
+    },
+    "02_Master_9x16_Reel_Shorts_Cover": {
+      "name": "02_Master_9x16_Reel_Shorts_Cover",
+      "category": "📁 🖼️ 01_Thumbnail_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/02_Master_9x16_Reel_Shorts_Cover",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/02_Master_9x16_Reel_Shorts_Cover/cv2_shim.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/02_Master_9x16_Reel_Shorts_Cover/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/02_Master_9x16_Reel_Shorts_Cover/reel_cover.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/02_Master_9x16_Reel_Shorts_Cover/reel_helpers.py"
+      ]
+    },
+    "03_TextCraft_and_Typography": {
+      "name": "03_TextCraft_and_Typography",
+      "category": "📁 🖼️ 01_Thumbnail_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/03_TextCraft_and_Typography",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/03_TextCraft_and_Typography/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/03_TextCraft_and_Typography/text_variants.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/03_TextCraft_and_Typography/textcraft.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/03_TextCraft_and_Typography/viral_textcraft_engine.py"
+      ]
+    },
+    "04_Audit_Quality_and_Viral_Scoring": {
+      "name": "04_Audit_Quality_and_Viral_Scoring",
+      "category": "📁 🖼️ 01_Thumbnail_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/04_Audit_Quality_and_Viral_Scoring",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/04_Audit_Quality_and_Viral_Scoring/audit.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/04_Audit_Quality_and_Viral_Scoring/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/04_Audit_Quality_and_Viral_Scoring/feed.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/04_Audit_Quality_and_Viral_Scoring/promptcheck.py"
+      ]
+    },
+    "05_Titles_and_Hooks_Factory": {
+      "name": "05_Titles_and_Hooks_Factory",
+      "category": "📁 🖼️ 01_Thumbnail_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/05_Titles_and_Hooks_Factory",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/05_Titles_and_Hooks_Factory/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/05_Titles_and_Hooks_Factory/hookscore.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/05_Titles_and_Hooks_Factory/title.py"
+      ]
+    },
+    "06_Thumbnail_Knowledge_and_Playbooks": {
+      "name": "06_Thumbnail_Knowledge_and_Playbooks",
+      "category": "📁 🖼️ 01_Thumbnail_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/06_Thumbnail_Knowledge_and_Playbooks",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/06_Thumbnail_Knowledge_and_Playbooks/engine.py"
+      ]
+    },
+    "07_AB_Split_Test_Factory": {
+      "name": "07_AB_Split_Test_Factory",
+      "category": "📁 🖼️ 01_Thumbnail_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/07_AB_Split_Test_Factory",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/07_AB_Split_Test_Factory/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/07_AB_Split_Test_Factory/scripts/generate_split_tests.py"
+      ]
+    },
+    "08_Eye_Tracking_CTR_Simulator": {
+      "name": "08_Eye_Tracking_CTR_Simulator",
+      "category": "📁 🖼️ 01_Thumbnail_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/08_Eye_Tracking_CTR_Simulator",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/08_Eye_Tracking_CTR_Simulator/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/08_Eye_Tracking_CTR_Simulator/scripts/simulate_feed.py"
+      ]
+    },
+    "09_Thumbnail_First_Frame_Synergy": {
+      "name": "09_Thumbnail_First_Frame_Synergy",
+      "category": "📁 🖼️ 01_Thumbnail_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/09_Thumbnail_First_Frame_Synergy",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/09_Thumbnail_First_Frame_Synergy/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/09_Thumbnail_First_Frame_Synergy/scripts/verify_synergy.py"
+      ]
+    },
+    "10_Thumbnail_AB_Variant_Cloner": {
+      "name": "10_Thumbnail_AB_Variant_Cloner",
+      "category": "📁 🖼️ 01_Thumbnail_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/10_Thumbnail_AB_Variant_Cloner",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/10_Thumbnail_AB_Variant_Cloner/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/10_Thumbnail_AB_Variant_Cloner/scripts/clone_thumbnail_variants.py"
+      ]
+    },
+    "11_Mobile_Title_Truncation_Shield": {
+      "name": "11_Mobile_Title_Truncation_Shield",
+      "category": "📁 🖼️ 01_Thumbnail_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/11_Mobile_Title_Truncation_Shield",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/11_Mobile_Title_Truncation_Shield/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/11_Mobile_Title_Truncation_Shield/scripts/craft_mobile_title.py"
+      ]
+    },
+    "12_Title_SEO_Strategist": {
+      "name": "12_Title_SEO_Strategist",
+      "category": "📁 🖼️ 01_Thumbnail_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/12_Title_SEO_Strategist",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/12_Title_SEO_Strategist/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/12_Title_SEO_Strategist/scripts/title_seo_generator.py"
+      ]
+    },
+    "13_Flow_Thumbnail_Prompt_Engine": {
+      "name": "13_Flow_Thumbnail_Prompt_Engine",
+      "category": "📁 🖼️ 01_Thumbnail_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/13_Flow_Thumbnail_Prompt_Engine",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/13_Flow_Thumbnail_Prompt_Engine/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/13_Flow_Thumbnail_Prompt_Engine/scripts/generate_flow_thumbnail_prompt.py"
+      ]
+    },
+    "14_One_Click_Zero_Collision_Thumbnail_Engine": {
+      "name": "14_One_Click_Zero_Collision_Thumbnail_Engine",
+      "category": "📁 🖼️ 01_Thumbnail_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/14_One_Click_Zero_Collision_Thumbnail_Engine",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/14_One_Click_Zero_Collision_Thumbnail_Engine/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/14_One_Click_Zero_Collision_Thumbnail_Engine/one_click_thumbnail_master.py"
+      ]
+    },
+    "15_Google_Flow_Autopilot_Thumbnail_Engine": {
+      "name": "15_Google_Flow_Autopilot_Thumbnail_Engine",
+      "category": "📁 🖼️ 01_Thumbnail_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/15_Google_Flow_Autopilot_Thumbnail_Engine",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/15_Google_Flow_Autopilot_Thumbnail_Engine/engine.py"
+      ]
+    },
+    "16_Thumbnail_Trend_Radar": {
+      "name": "16_Thumbnail_Trend_Radar",
+      "category": "📁 🖼️ 01_Thumbnail_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/16_Thumbnail_Trend_Radar",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/16_Thumbnail_Trend_Radar/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/16_Thumbnail_Trend_Radar/thumbnail_trend_radar.py"
+      ]
+    },
+    "17_Universal_Prompt_Engine": {
+      "name": "17_Universal_Prompt_Engine",
+      "category": "📁 🖼️ 01_Thumbnail_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/17_Universal_Prompt_Engine",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/17_Universal_Prompt_Engine/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/17_Universal_Prompt_Engine/universal_prompt_engine.py"
+      ]
+    },
+    "18_Viral_TextCraft_Engine": {
+      "name": "18_Viral_TextCraft_Engine",
+      "category": "📁 🖼️ 01_Thumbnail_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/18_Viral_TextCraft_Engine",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/18_Viral_TextCraft_Engine/engine.py"
+      ]
+    },
+    "19_Neon_Cyber_Glow_TextCraft": {
+      "name": "19_Neon_Cyber_Glow_TextCraft",
+      "category": "📁 🖼️ 01_Thumbnail_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/19_Neon_Cyber_Glow_TextCraft",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/19_Neon_Cyber_Glow_TextCraft/engine.py"
+      ]
+    },
+    "20_Metallic_Gold_Chrome_TextCraft": {
+      "name": "20_Metallic_Gold_Chrome_TextCraft",
+      "category": "📁 🖼️ 01_Thumbnail_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/20_Metallic_Gold_Chrome_TextCraft",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/20_Metallic_Gold_Chrome_TextCraft/engine.py"
+      ]
+    },
+    "21_Forensic_Distressed_Stamp_TextCraft": {
+      "name": "21_Forensic_Distressed_Stamp_TextCraft",
+      "category": "📁 🖼️ 01_Thumbnail_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/21_Forensic_Distressed_Stamp_TextCraft",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/21_Forensic_Distressed_Stamp_TextCraft/engine.py"
+      ]
+    },
+    "22_Slanted_DuoTone_WordCards_TextCraft": {
+      "name": "22_Slanted_DuoTone_WordCards_TextCraft",
+      "category": "📁 🖼️ 01_Thumbnail_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/22_Slanted_DuoTone_WordCards_TextCraft",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/22_Slanted_DuoTone_WordCards_TextCraft/engine.py"
+      ]
+    },
+    "23_Fiery_Molten_Heat_TextCraft": {
+      "name": "23_Fiery_Molten_Heat_TextCraft",
+      "category": "📁 🖼️ 01_Thumbnail_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/23_Fiery_Molten_Heat_TextCraft",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/23_Fiery_Molten_Heat_TextCraft/engine.py"
+      ]
+    },
+    "24_PopArt_Sticker_Contour_TextCraft": {
+      "name": "24_PopArt_Sticker_Contour_TextCraft",
+      "category": "📁 🖼️ 01_Thumbnail_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/24_PopArt_Sticker_Contour_TextCraft",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/24_PopArt_Sticker_Contour_TextCraft/engine.py"
+      ]
+    },
+    "viral-thumbnail-master": {
+      "name": "viral-thumbnail-master",
+      "category": "📁 🖼️ 01_Thumbnail_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/viral-thumbnail-master",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/viral-thumbnail-master/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/viral-thumbnail-master/scripts/audit.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/viral-thumbnail-master/scripts/cv2_shim.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/viral-thumbnail-master/scripts/feed.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/viral-thumbnail-master/scripts/hookscore.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/viral-thumbnail-master/scripts/promptcheck.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/viral-thumbnail-master/scripts/reel_cover.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/viral-thumbnail-master/scripts/reel_helpers.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/viral-thumbnail-master/scripts/subject_mask.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/viral-thumbnail-master/scripts/text_variants.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/viral-thumbnail-master/scripts/textcraft.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/viral-thumbnail-master/scripts/thumbnail.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🖼️ 01_Thumbnail_Skills/viral-thumbnail-master/scripts/title.py"
+      ]
+    },
+    "39_Instant_Link_To_Video_Autopilot_Engine": {
+      "name": "39_Instant_Link_To_Video_Autopilot_Engine",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/39_Instant_Link_To_Video_Autopilot_Engine",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/39_Instant_Link_To_Video_Autopilot_Engine/scripts/ingest.py"
+      ]
+    },
+    "academic-forensic-source-badger": {
+      "name": "academic-forensic-source-badger",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/academic-forensic-source-badger",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/academic-forensic-source-badger/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/academic-forensic-source-badger/scripts/render_source_badge.py"
+      ]
+    },
+    "ai-anti-slop-humanizer-engine": {
+      "name": "ai-anti-slop-humanizer-engine",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/ai-anti-slop-humanizer-engine",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/ai-anti-slop-humanizer-engine/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/ai-anti-slop-humanizer-engine/scripts/apply_humanizer.py"
+      ]
+    },
+    "ai-camera-lens-optics-director": {
+      "name": "ai-camera-lens-optics-director",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/ai-camera-lens-optics-director",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/ai-camera-lens-optics-director/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/ai-camera-lens-optics-director/scripts/inject_lens_optics.py"
+      ]
+    },
+    "ai-character-consistency-studio": {
+      "name": "ai-character-consistency-studio",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/ai-character-consistency-studio",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/ai-character-consistency-studio/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/ai-character-consistency-studio/scripts/character_pose_builder.py"
+      ]
+    },
+    "alex-hormozi-kinetic-caption-physics": {
+      "name": "alex-hormozi-kinetic-caption-physics",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/alex-hormozi-kinetic-caption-physics",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/alex-hormozi-kinetic-caption-physics/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/alex-hormozi-kinetic-caption-physics/scripts/render_kinetic_captions.py"
+      ]
+    },
+    "autopilot-video-runner": {
+      "name": "autopilot-video-runner",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/autopilot-video-runner",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/autopilot-video-runner/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/autopilot-video-runner/scripts/autopilot_runner.py"
+      ]
+    },
+    "biometric-scroll-stopper-vfx": {
+      "name": "biometric-scroll-stopper-vfx",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/biometric-scroll-stopper-vfx",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/biometric-scroll-stopper-vfx/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/biometric-scroll-stopper-vfx/scripts/render_scroll_stopper.py"
+      ]
+    },
+    "cctv-night-vision-surveillance-hud": {
+      "name": "cctv-night-vision-surveillance-hud",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/cctv-night-vision-surveillance-hud",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/cctv-night-vision-surveillance-hud/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/cctv-night-vision-surveillance-hud/scripts/render_cctv_hud.py"
+      ]
+    },
+    "cinematic-letterbox-aspect-morpher": {
+      "name": "cinematic-letterbox-aspect-morpher",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/cinematic-letterbox-aspect-morpher",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/cinematic-letterbox-aspect-morpher/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/cinematic-letterbox-aspect-morpher/scripts/render_letterbox_morph.py"
+      ]
+    },
+    "cinematic-parallax-director": {
+      "name": "cinematic-parallax-director",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/cinematic-parallax-director",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/cinematic-parallax-director/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/cinematic-parallax-director/scripts/parallax_camera.py"
+      ]
+    },
+    "cosmic-scale-zoom-out-perspective": {
+      "name": "cosmic-scale-zoom-out-perspective",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/cosmic-scale-zoom-out-perspective",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/cosmic-scale-zoom-out-perspective/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/cosmic-scale-zoom-out-perspective/scripts/render_cosmic_zoom.py"
+      ]
+    },
+    "encrypted-chat-leak-visualizer": {
+      "name": "encrypted-chat-leak-visualizer",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/encrypted-chat-leak-visualizer",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/encrypted-chat-leak-visualizer/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/encrypted-chat-leak-visualizer/scripts/render_chat_leak.py"
+      ]
+    },
+    "forensic-classified-wiretap-visualizer": {
+      "name": "forensic-classified-wiretap-visualizer",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/forensic-classified-wiretap-visualizer",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/forensic-classified-wiretap-visualizer/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/forensic-classified-wiretap-visualizer/scripts/render_wiretap_hud.py"
+      ]
+    },
+    "forensic-dna-ballistics-trajectory-mapper": {
+      "name": "forensic-dna-ballistics-trajectory-mapper",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/forensic-dna-ballistics-trajectory-mapper",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/forensic-dna-ballistics-trajectory-mapper/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/forensic-dna-ballistics-trajectory-mapper/scripts/render_dna_trajectory.py"
+      ]
+    },
+    "forensic-evidence-animator": {
+      "name": "forensic-evidence-animator",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/forensic-evidence-animator",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/forensic-evidence-animator/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/forensic-evidence-animator/scripts/render_forensic.py"
+      ]
+    },
+    "forensic-evidence-pinboard-3d-orbit": {
+      "name": "forensic-evidence-pinboard-3d-orbit",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/forensic-evidence-pinboard-3d-orbit",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/forensic-evidence-pinboard-3d-orbit/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/forensic-evidence-pinboard-3d-orbit/scripts/render_pinboard_orbit.py"
+      ]
+    },
+    "forensic-map-satellite-zoom": {
+      "name": "forensic-map-satellite-zoom",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/forensic-map-satellite-zoom",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/forensic-map-satellite-zoom/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/forensic-map-satellite-zoom/scripts/render_satellite_zoom.py"
+      ]
+    },
+    "forensic-polygraph-lie-detector-hud": {
+      "name": "forensic-polygraph-lie-detector-hud",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/forensic-polygraph-lie-detector-hud",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/forensic-polygraph-lie-detector-hud/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/forensic-polygraph-lie-detector-hud/scripts/render_polygraph_hud.py"
+      ]
+    },
+    "forensic-xray-scanner": {
+      "name": "forensic-xray-scanner",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/forensic-xray-scanner",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/forensic-xray-scanner/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/forensic-xray-scanner/scripts/render_xray_scan.py"
+      ]
+    },
+    "geopolitical-shipping-lane-tracer": {
+      "name": "geopolitical-shipping-lane-tracer",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/geopolitical-shipping-lane-tracer",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/geopolitical-shipping-lane-tracer/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/geopolitical-shipping-lane-tracer/scripts/render_shipping_map.py"
+      ]
+    },
+    "hitchcock-vertigo-dolly-zoom": {
+      "name": "hitchcock-vertigo-dolly-zoom",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/hitchcock-vertigo-dolly-zoom",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/hitchcock-vertigo-dolly-zoom/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/hitchcock-vertigo-dolly-zoom/scripts/render_dolly_zoom.py"
+      ]
+    },
+    "hollywood-anamorphic-lens-streak": {
+      "name": "hollywood-anamorphic-lens-streak",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/hollywood-anamorphic-lens-streak",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/hollywood-anamorphic-lens-streak/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/hollywood-anamorphic-lens-streak/scripts/render_lens_streak.py"
+      ]
+    },
+    "holographic-qr-lead-magnet-pop": {
+      "name": "holographic-qr-lead-magnet-pop",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/holographic-qr-lead-magnet-pop",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/holographic-qr-lead-magnet-pop/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/holographic-qr-lead-magnet-pop/scripts/render_hologram_qr.py"
+      ]
+    },
+    "hourglass-time-decay-particle-dissolve": {
+      "name": "hourglass-time-decay-particle-dissolve",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/hourglass-time-decay-particle-dissolve",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/hourglass-time-decay-particle-dissolve/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/hourglass-time-decay-particle-dissolve/scripts/render_particle_dissolve.py"
+      ]
+    },
+    "infinite-shorts-generator": {
+      "name": "infinite-shorts-generator",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/infinite-shorts-generator",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/infinite-shorts-generator/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/infinite-shorts-generator/scripts/batch_shorts.py"
+      ]
+    },
+    "insta-reels": {
+      "name": "insta-reels",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/insta-reels",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/insta-reels/engine.py"
+      ]
+    },
+    "instant-one-word-autopilot": {
+      "name": "instant-one-word-autopilot",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/instant-one-word-autopilot",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/instant-one-word-autopilot/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/instant-one-word-autopilot/scripts/one_word_director.py"
+      ]
+    },
+    "joseph-campbell-hero-journey-arc": {
+      "name": "joseph-campbell-hero-journey-arc",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/joseph-campbell-hero-journey-arc",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/joseph-campbell-hero-journey-arc/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/joseph-campbell-hero-journey-arc/scripts/craft_hero_journey.py"
+      ]
+    },
+    "kinetic-dataviz-artist": {
+      "name": "kinetic-dataviz-artist",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/kinetic-dataviz-artist",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/kinetic-dataviz-artist/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/kinetic-dataviz-artist/scripts/render_chart.py"
+      ]
+    },
+    "kinetic-diagram-animator": {
+      "name": "kinetic-diagram-animator",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/kinetic-diagram-animator",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/kinetic-diagram-animator/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/kinetic-diagram-animator/scripts/render_diagram.py"
+      ]
+    },
+    "kinetic-portfolio-showcase-engine": {
+      "name": "kinetic-portfolio-showcase-engine",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/kinetic-portfolio-showcase-engine",
+      "scripts": []
+    },
+    "kurzgesagt-scale-comparer": {
+      "name": "kurzgesagt-scale-comparer",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/kurzgesagt-scale-comparer",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/kurzgesagt-scale-comparer/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/kurzgesagt-scale-comparer/scripts/render_scale_comparison.py"
+      ]
+    },
+    "live-money-counter-hud": {
+      "name": "live-money-counter-hud",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/live-money-counter-hud",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/live-money-counter-hud/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/live-money-counter-hud/scripts/render_money_counter.py"
+      ]
+    },
+    "magnates-3d-documentary-camera": {
+      "name": "magnates-3d-documentary-camera",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/magnates-3d-documentary-camera",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/magnates-3d-documentary-camera/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/magnates-3d-documentary-camera/scripts/render_3d_camera.py"
+      ]
+    },
+    "matrix-bank-ledger-heist-cascade": {
+      "name": "matrix-bank-ledger-heist-cascade",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/matrix-bank-ledger-heist-cascade",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/matrix-bank-ledger-heist-cascade/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/matrix-bank-ledger-heist-cascade/scripts/render_matrix_ledger.py"
+      ]
+    },
+    "micro-teaser-trailer-cutter": {
+      "name": "micro-teaser-trailer-cutter",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/micro-teaser-trailer-cutter",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/micro-teaser-trailer-cutter/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/micro-teaser-trailer-cutter/scripts/cut_teaser.py"
+      ]
+    },
+    "microscopic-document-shredder": {
+      "name": "microscopic-document-shredder",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/microscopic-document-shredder",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/microscopic-document-shredder/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/microscopic-document-shredder/scripts/render_magnifier_shred.py"
+      ]
+    },
+    "monochrome-to-vibrant-saturation-bloom": {
+      "name": "monochrome-to-vibrant-saturation-bloom",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/monochrome-to-vibrant-saturation-bloom",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/monochrome-to-vibrant-saturation-bloom/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/monochrome-to-vibrant-saturation-bloom/scripts/render_saturation_bloom.py"
+      ]
+    },
+    "multi-panel-collage-director": {
+      "name": "multi-panel-collage-director",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/multi-panel-collage-director",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/multi-panel-collage-director/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/multi-panel-collage-director/scripts/render_split_collage.py"
+      ]
+    },
+    "multilingual-dub-director": {
+      "name": "multilingual-dub-director",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/multilingual-dub-director",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/multilingual-dub-director/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/multilingual-dub-director/scripts/multilingual_dub.py"
+      ]
+    },
+    "neural-facial-emotion-sync": {
+      "name": "neural-facial-emotion-sync",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/neural-facial-emotion-sync",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/neural-facial-emotion-sync/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/neural-facial-emotion-sync/scripts/sync_avatar_emotions.py"
+      ]
+    },
+    "neuro-caption-crafter": {
+      "name": "neuro-caption-crafter",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/neuro-caption-crafter",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/neuro-caption-crafter/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/neuro-caption-crafter/scripts/neuro_captions.py"
+      ]
+    },
+    "optical-illusion-cognitive-trap": {
+      "name": "optical-illusion-cognitive-trap",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/optical-illusion-cognitive-trap",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/optical-illusion-cognitive-trap/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/optical-illusion-cognitive-trap/scripts/render_optical_illusion.py"
+      ]
+    },
+    "pattern-interrupt-vfx-vault": {
+      "name": "pattern-interrupt-vfx-vault",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/pattern-interrupt-vfx-vault",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/pattern-interrupt-vfx-vault/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/pattern-interrupt-vfx-vault/scripts/render_vfx.py"
+      ]
+    },
+    "police-mugshot-lineup-morpher": {
+      "name": "police-mugshot-lineup-morpher",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/police-mugshot-lineup-morpher",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/police-mugshot-lineup-morpher/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/police-mugshot-lineup-morpher/scripts/render_mugshot_lineup.py"
+      ]
+    },
+    "purchasing-power-inflation-shrink-visualizer": {
+      "name": "purchasing-power-inflation-shrink-visualizer",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/purchasing-power-inflation-shrink-visualizer",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/purchasing-power-inflation-shrink-visualizer/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/purchasing-power-inflation-shrink-visualizer/scripts/render_inflation_shrink.py"
+      ]
+    },
+    "quantum-watch-time-looper": {
+      "name": "quantum-watch-time-looper",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/quantum-watch-time-looper",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/quantum-watch-time-looper/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/quantum-watch-time-looper/scripts/stitch_seamless_loop.py"
+      ]
+    },
+    "relativistic-atomic-clock-ticker": {
+      "name": "relativistic-atomic-clock-ticker",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/relativistic-atomic-clock-ticker",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/relativistic-atomic-clock-ticker/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/relativistic-atomic-clock-ticker/scripts/render_split_flap_clock.py"
+      ]
+    },
+    "schrodinger-two-door-dilemma-pause": {
+      "name": "schrodinger-two-door-dilemma-pause",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/schrodinger-two-door-dilemma-pause",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/schrodinger-two-door-dilemma-pause/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/schrodinger-two-door-dilemma-pause/scripts/render_two_door_dilemma.py"
+      ]
+    },
+    "smart-archive-harvester": {
+      "name": "smart-archive-harvester",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/smart-archive-harvester",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/smart-archive-harvester/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/smart-archive-harvester/scripts/archive_harvester.py"
+      ]
+    },
+    "speed-ramp-motion-director": {
+      "name": "speed-ramp-motion-director",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/speed-ramp-motion-director",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/speed-ramp-motion-director/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/speed-ramp-motion-director/scripts/apply_speed_ramp.py"
+      ]
+    },
+    "spinning-newspaper-press-rotator": {
+      "name": "spinning-newspaper-press-rotator",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/spinning-newspaper-press-rotator",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/spinning-newspaper-press-rotator/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/spinning-newspaper-press-rotator/scripts/render_spinning_newspaper.py"
+      ]
+    },
+    "stock-market-candlestick-crash-animator": {
+      "name": "stock-market-candlestick-crash-animator",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/stock-market-candlestick-crash-animator",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/stock-market-candlestick-crash-animator/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/stock-market-candlestick-crash-animator/scripts/render_market_crash.py"
+      ]
+    },
+    "subconscious-bio-heartbeat-entrainment": {
+      "name": "subconscious-bio-heartbeat-entrainment",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/subconscious-bio-heartbeat-entrainment",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/subconscious-bio-heartbeat-entrainment/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/subconscious-bio-heartbeat-entrainment/scripts/synth_bio_heartbeat.py"
+      ]
+    },
+    "subconscious-color-grader": {
+      "name": "subconscious-color-grader",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/subconscious-color-grader",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/subconscious-color-grader/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/subconscious-color-grader/scripts/apply_color_grade.py"
+      ]
+    },
+    "subconscious-subliminal-flash-frame": {
+      "name": "subconscious-subliminal-flash-frame",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/subconscious-subliminal-flash-frame",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/subconscious-subliminal-flash-frame/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/subconscious-subliminal-flash-frame/scripts/inject_flash_frame.py"
+      ]
+    },
+    "subliminal-rapid-memory-flashback": {
+      "name": "subliminal-rapid-memory-flashback",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/subliminal-rapid-memory-flashback",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/subliminal-rapid-memory-flashback/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/subliminal-rapid-memory-flashback/scripts/render_memory_flash.py"
+      ]
+    },
+    "tactile-ambience-weaver": {
+      "name": "tactile-ambience-weaver",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/tactile-ambience-weaver",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/tactile-ambience-weaver/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/tactile-ambience-weaver/scripts/ambience_weaver.py"
+      ]
+    },
+    "tangible-wealth-scale-converter": {
+      "name": "tangible-wealth-scale-converter",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/tangible-wealth-scale-converter",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/tangible-wealth-scale-converter/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/tangible-wealth-scale-converter/scripts/convert_wealth_scale.py"
+      ]
+    },
+    "termux-studio-guard": {
+      "name": "termux-studio-guard",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/termux-studio-guard",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/termux-studio-guard/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/termux-studio-guard/scripts/studio_guard.py"
+      ]
+    },
+    "the-golden-unspoken-contract": {
+      "name": "the-golden-unspoken-contract",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/the-golden-unspoken-contract",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/the-golden-unspoken-contract/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/the-golden-unspoken-contract/scripts/verify_unspoken_contract.py"
+      ]
+    },
+    "thermal-infrared-surveillance-vfx": {
+      "name": "thermal-infrared-surveillance-vfx",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/thermal-infrared-surveillance-vfx",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/thermal-infrared-surveillance-vfx/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/thermal-infrared-surveillance-vfx/scripts/apply_thermal_vision.py"
+      ]
+    },
+    "topographic-3d-mountain-terrain-flight": {
+      "name": "topographic-3d-mountain-terrain-flight",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/topographic-3d-mountain-terrain-flight",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/topographic-3d-mountain-terrain-flight/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/topographic-3d-mountain-terrain-flight/scripts/render_terrain_flight.py"
+      ]
+    },
+    "veritasium-existential-paradox-architect": {
+      "name": "veritasium-existential-paradox-architect",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/veritasium-existential-paradox-architect",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/veritasium-existential-paradox-architect/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/veritasium-existential-paradox-architect/scripts/craft_existential_paradox.py"
+      ]
+    },
+    "veritasium-interactive-thought-experiment": {
+      "name": "veritasium-interactive-thought-experiment",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/veritasium-interactive-thought-experiment",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/veritasium-interactive-thought-experiment/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/veritasium-interactive-thought-experiment/scripts/render_thought_pause.py"
+      ]
+    },
+    "vintage-analog-print-tactility": {
+      "name": "vintage-analog-print-tactility",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/vintage-analog-print-tactility",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/vintage-analog-print-tactility/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/vintage-analog-print-tactility/scripts/apply_halftone_tactility.py"
+      ]
+    },
+    "viral-clips-repurposer": {
+      "name": "viral-clips-repurposer",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/viral-clips-repurposer",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/viral-clips-repurposer/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/viral-clips-repurposer/scripts/repurpose_clip.py"
+      ]
+    },
+    "viral-script-writer": {
+      "name": "viral-script-writer",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/viral-script-writer",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/viral-script-writer/engine.py"
+      ]
+    },
+    "visual-metaphor-architect": {
+      "name": "visual-metaphor-architect",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/visual-metaphor-architect",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/visual-metaphor-architect/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/visual-metaphor-architect/scripts/metaphor_builder.py"
+      ]
+    },
+    "visual-storyboard-pdf-packager": {
+      "name": "visual-storyboard-pdf-packager",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/visual-storyboard-pdf-packager",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/visual-storyboard-pdf-packager/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/visual-storyboard-pdf-packager/scripts/export_storyboard.py"
+      ]
+    },
+    "youtube-auto-dub-srt-multilingual-translator": {
+      "name": "youtube-auto-dub-srt-multilingual-translator",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/youtube-auto-dub-srt-multilingual-translator",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/youtube-auto-dub-srt-multilingual-translator/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/youtube-auto-dub-srt-multilingual-translator/scripts/generate_english_srt.py"
+      ]
+    },
+    "youtube-chapter-seo-key-moments-packer": {
+      "name": "youtube-chapter-seo-key-moments-packer",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/youtube-chapter-seo-key-moments-packer",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/youtube-chapter-seo-key-moments-packer/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/youtube-chapter-seo-key-moments-packer/scripts/generate_seo_chapters.py"
+      ]
+    },
+    "youtube-end-screen-bridge-closer": {
+      "name": "youtube-end-screen-bridge-closer",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/youtube-end-screen-bridge-closer",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/youtube-end-screen-bridge-closer/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/youtube-end-screen-bridge-closer/scripts/craft_end_bridge.py"
+      ]
+    },
+    "youtube-midroll-dip-eliminator": {
+      "name": "youtube-midroll-dip-eliminator",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/youtube-midroll-dip-eliminator",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/youtube-midroll-dip-eliminator/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/youtube-midroll-dip-eliminator/scripts/inject_midroll_twist.py"
+      ]
+    },
+    "youtube-payoff-moment-architect": {
+      "name": "youtube-payoff-moment-architect",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/youtube-payoff-moment-architect",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/youtube-payoff-moment-architect/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/youtube-payoff-moment-architect/scripts/architect_payoff.py"
+      ]
+    },
+    "youtube-shorts-3s-scroll-freeze-opener": {
+      "name": "youtube-shorts-3s-scroll-freeze-opener",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/youtube-shorts-3s-scroll-freeze-opener",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/youtube-shorts-3s-scroll-freeze-opener/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/youtube-shorts-3s-scroll-freeze-opener/scripts/render_shorts_freeze.py"
+      ]
+    },
+    "youtube-shorts-seamless-loop-stitcher": {
+      "name": "youtube-shorts-seamless-loop-stitcher",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/youtube-shorts-seamless-loop-stitcher",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/youtube-shorts-seamless-loop-stitcher/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/youtube-shorts-seamless-loop-stitcher/scripts/stitch_seamless_loop.py"
+      ]
+    },
+    "youtube-subscriber-trigger-micro-beat": {
+      "name": "youtube-subscriber-trigger-micro-beat",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/youtube-subscriber-trigger-micro-beat",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/youtube-subscriber-trigger-micro-beat/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/youtube-subscriber-trigger-micro-beat/scripts/plan_subscribe_trigger.py"
+      ]
+    },
+    "youtube-suggested-feed-hijacker": {
+      "name": "youtube-suggested-feed-hijacker",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/youtube-suggested-feed-hijacker",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/youtube-suggested-feed-hijacker/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/youtube-suggested-feed-hijacker/scripts/hijack_suggested_feed.py"
+      ]
+    },
+    "youtube-visual-density-pacing-auditor": {
+      "name": "youtube-visual-density-pacing-auditor",
+      "category": "📁 🎬 02_Video_Production_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/youtube-visual-density-pacing-auditor",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/youtube-visual-density-pacing-auditor/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎬 02_Video_Production_Skills/youtube-visual-density-pacing-auditor/scripts/audit_visual_density.py"
+      ]
+    },
+    "3d-binaural-headphone-ear-whisper": {
+      "name": "3d-binaural-headphone-ear-whisper",
+      "category": "📁 🎵 03_Audio_and_Sound_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/3d-binaural-headphone-ear-whisper",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/3d-binaural-headphone-ear-whisper/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/3d-binaural-headphone-ear-whisper/scripts/pan_binaural_whisper.py"
+      ]
+    },
+    "analog-radio-intercom-filter": {
+      "name": "analog-radio-intercom-filter",
+      "category": "📁 🎵 03_Audio_and_Sound_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/analog-radio-intercom-filter",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/analog-radio-intercom-filter/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/analog-radio-intercom-filter/scripts/apply_radio_dsp.py"
+      ]
+    },
+    "binaural-neuro-sound-engine": {
+      "name": "binaural-neuro-sound-engine",
+      "category": "📁 🎵 03_Audio_and_Sound_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/binaural-neuro-sound-engine",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/binaural-neuro-sound-engine/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/binaural-neuro-sound-engine/scripts/synth_binaural.py"
+      ]
+    },
+    "cinematic-sound-bed-mixer": {
+      "name": "cinematic-sound-bed-mixer",
+      "category": "📁 🎵 03_Audio_and_Sound_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/cinematic-sound-bed-mixer",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/cinematic-sound-bed-mixer/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/cinematic-sound-bed-mixer/scripts/mix_sound_bed.py"
+      ]
+    },
+    "dopamine-sound-sweetener": {
+      "name": "dopamine-sound-sweetener",
+      "category": "📁 🎵 03_Audio_and_Sound_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/dopamine-sound-sweetener",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/dopamine-sound-sweetener/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/dopamine-sound-sweetener/scripts/synth_sweetener.py"
+      ]
+    },
+    "foley-sound-director": {
+      "name": "foley-sound-director",
+      "category": "📁 🎵 03_Audio_and_Sound_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/foley-sound-director",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/foley-sound-director/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/foley-sound-director/scripts/foley_autocues.py"
+      ]
+    },
+    "golden-ratio-432hz-audio-harmonizer": {
+      "name": "golden-ratio-432hz-audio-harmonizer",
+      "category": "📁 🎵 03_Audio_and_Sound_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/golden-ratio-432hz-audio-harmonizer",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/golden-ratio-432hz-audio-harmonizer/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/golden-ratio-432hz-audio-harmonizer/scripts/harmonize_432hz.py"
+      ]
+    },
+    "hollywood-epic-taiko-drummer": {
+      "name": "hollywood-epic-taiko-drummer",
+      "category": "📁 🎵 03_Audio_and_Sound_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/hollywood-epic-taiko-drummer",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/hollywood-epic-taiko-drummer/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/hollywood-epic-taiko-drummer/scripts/synth_taiko_epic.py"
+      ]
+    },
+    "procedural-sfx-generator": {
+      "name": "procedural-sfx-generator",
+      "category": "📁 🎵 03_Audio_and_Sound_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/procedural-sfx-generator",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/procedural-sfx-generator/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/procedural-sfx-generator/scripts/generate_sfx.py"
+      ]
+    },
+    "reverse-cymbal-riser-engine": {
+      "name": "reverse-cymbal-riser-engine",
+      "category": "📁 🎵 03_Audio_and_Sound_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/reverse-cymbal-riser-engine",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/reverse-cymbal-riser-engine/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/reverse-cymbal-riser-engine/scripts/synth_reverse_riser.py"
+      ]
+    },
+    "secret-whisper-to-crescendo-audio-modulator": {
+      "name": "secret-whisper-to-crescendo-audio-modulator",
+      "category": "📁 🎵 03_Audio_and_Sound_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/secret-whisper-to-crescendo-audio-modulator",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/secret-whisper-to-crescendo-audio-modulator/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/secret-whisper-to-crescendo-audio-modulator/scripts/modulate_whisper_crescendo.py"
+      ]
+    },
+    "soundtrack-stems-isolation-vacuum": {
+      "name": "soundtrack-stems-isolation-vacuum",
+      "category": "📁 🎵 03_Audio_and_Sound_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/soundtrack-stems-isolation-vacuum",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/soundtrack-stems-isolation-vacuum/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/soundtrack-stems-isolation-vacuum/scripts/isolate_solo_stem.py"
+      ]
+    },
+    "spatial-3d-binaural-panning": {
+      "name": "spatial-3d-binaural-panning",
+      "category": "📁 🎵 03_Audio_and_Sound_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/spatial-3d-binaural-panning",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/spatial-3d-binaural-panning/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/spatial-3d-binaural-panning/scripts/render_spatial_panning.py"
+      ]
+    },
+    "sub-bass-vacuum-sound-implosion": {
+      "name": "sub-bass-vacuum-sound-implosion",
+      "category": "📁 🎵 03_Audio_and_Sound_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/sub-bass-vacuum-sound-implosion",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/sub-bass-vacuum-sound-implosion/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/sub-bass-vacuum-sound-implosion/scripts/synth_vacuum_implosion.py"
+      ]
+    },
+    "vintage-vinyl-flutter-and-crackling": {
+      "name": "vintage-vinyl-flutter-and-crackling",
+      "category": "📁 🎵 03_Audio_and_Sound_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/vintage-vinyl-flutter-and-crackling",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/vintage-vinyl-flutter-and-crackling/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/vintage-vinyl-flutter-and-crackling/scripts/synth_vinyl_crackle.py"
+      ]
+    },
+    "viral-audio-teaser-podcaster": {
+      "name": "viral-audio-teaser-podcaster",
+      "category": "📁 🎵 03_Audio_and_Sound_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/viral-audio-teaser-podcaster",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/viral-audio-teaser-podcaster/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/viral-audio-teaser-podcaster/scripts/cut_audio_teaser.py"
+      ]
+    },
+    "voice-cadence-modulator": {
+      "name": "voice-cadence-modulator",
+      "category": "📁 🎵 03_Audio_and_Sound_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/voice-cadence-modulator",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/voice-cadence-modulator/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/voice-cadence-modulator/scripts/cadence_modulator.py"
+      ]
+    },
+    "zero-decibel-silence-vacuum": {
+      "name": "zero-decibel-silence-vacuum",
+      "category": "📁 🎵 03_Audio_and_Sound_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/zero-decibel-silence-vacuum",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/zero-decibel-silence-vacuum/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🎵 03_Audio_and_Sound_Skills/zero-decibel-silence-vacuum/scripts/apply_silence_vacuum.py"
+      ]
+    },
+    "37_YouTube_Global_Skills_Radar": {
+      "name": "37_YouTube_Global_Skills_Radar",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/37_YouTube_Global_Skills_Radar",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/37_YouTube_Global_Skills_Radar/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/37_YouTube_Global_Skills_Radar/youtube_global_skills_radar.py"
+      ]
+    },
+    "38_YouTube_Agent_Skill_Suite": {
+      "name": "38_YouTube_Agent_Skill_Suite",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/38_YouTube_Agent_Skill_Suite",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/38_YouTube_Agent_Skill_Suite/engine.py"
+      ]
+    },
+    "algo-recommendation-magnet": {
+      "name": "algo-recommendation-magnet",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/algo-recommendation-magnet",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/algo-recommendation-magnet/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/algo-recommendation-magnet/scripts/optimize_algo.py"
+      ]
+    },
+    "algorithm-satisfaction-survey-shield": {
+      "name": "algorithm-satisfaction-survey-shield",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/algorithm-satisfaction-survey-shield",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/algorithm-satisfaction-survey-shield/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/algorithm-satisfaction-survey-shield/scripts/optimize_survey_score.py"
+      ]
+    },
+    "apex-morning-intel-radar": {
+      "name": "apex-morning-intel-radar",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/apex-morning-intel-radar",
+      "scripts": []
+    },
+    "binge-outro-architect": {
+      "name": "binge-outro-architect",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/binge-outro-architect",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/binge-outro-architect/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/binge-outro-architect/scripts/outro_builder.py"
+      ]
+    },
+    "community-engagement-hacker": {
+      "name": "community-engagement-hacker",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/community-engagement-hacker",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/community-engagement-hacker/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/community-engagement-hacker/scripts/community_hacker.py"
+      ]
+    },
+    "community-viral-quizzer": {
+      "name": "community-viral-quizzer",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/community-viral-quizzer",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/community-viral-quizzer/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/community-viral-quizzer/scripts/render_quiz_card.py"
+      ]
+    },
+    "competitor-spy-deconstructor": {
+      "name": "competitor-spy-deconstructor",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/competitor-spy-deconstructor",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/competitor-spy-deconstructor/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/competitor-spy-deconstructor/scripts/spy_deconstruct.py"
+      ]
+    },
+    "dopamine-micro-reward-cadence": {
+      "name": "dopamine-micro-reward-cadence",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/dopamine-micro-reward-cadence",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/dopamine-micro-reward-cadence/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/dopamine-micro-reward-cadence/scripts/audit_dopamine_cadence.py"
+      ]
+    },
+    "easter-egg-rewatch-booster": {
+      "name": "easter-egg-rewatch-booster",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/easter-egg-rewatch-booster",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/easter-egg-rewatch-booster/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/easter-egg-rewatch-booster/scripts/inject_easter_egg.py"
+      ]
+    },
+    "high-cpm-keyword-injector": {
+      "name": "high-cpm-keyword-injector",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/high-cpm-keyword-injector",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/high-cpm-keyword-injector/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/high-cpm-keyword-injector/scripts/inject_high_cpm.py"
+      ]
+    },
+    "meta-manipulation-viewer-interrogation": {
+      "name": "meta-manipulation-viewer-interrogation",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/meta-manipulation-viewer-interrogation",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/meta-manipulation-viewer-interrogation/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/meta-manipulation-viewer-interrogation/scripts/craft_meta_interrogation.py"
+      ]
+    },
+    "monetization-sponsor-pitcher": {
+      "name": "monetization-sponsor-pitcher",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/monetization-sponsor-pitcher",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/monetization-sponsor-pitcher/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/monetization-sponsor-pitcher/scripts/sponsor_pitcher.py"
+      ]
+    },
+    "multiverse-lore-easter-egg-network": {
+      "name": "multiverse-lore-easter-egg-network",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/multiverse-lore-easter-egg-network",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/multiverse-lore-easter-egg-network/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/multiverse-lore-easter-egg-network/scripts/manage_universe_lore.py"
+      ]
+    },
+    "playlist-binge-architect": {
+      "name": "playlist-binge-architect",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/playlist-binge-architect",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/playlist-binge-architect/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/playlist-binge-architect/scripts/build_binge_loop.py"
+      ]
+    },
+    "psychological-curiosity-blackhole": {
+      "name": "psychological-curiosity-blackhole",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/psychological-curiosity-blackhole",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/psychological-curiosity-blackhole/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/psychological-curiosity-blackhole/scripts/craft_blackhole_hook.py"
+      ]
+    },
+    "psychological-fourth-wall-shatter": {
+      "name": "psychological-fourth-wall-shatter",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/psychological-fourth-wall-shatter",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/psychological-fourth-wall-shatter/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/psychological-fourth-wall-shatter/scripts/craft_fourth_wall.py"
+      ]
+    },
+    "psychological-gaze-anchor": {
+      "name": "psychological-gaze-anchor",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/psychological-gaze-anchor",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/psychological-gaze-anchor/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/psychological-gaze-anchor/scripts/anchor_gaze.py"
+      ]
+    },
+    "retention-cliffhanger-writer": {
+      "name": "retention-cliffhanger-writer",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/retention-cliffhanger-writer",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/retention-cliffhanger-writer/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/retention-cliffhanger-writer/scripts/inject_cliffhangers.py"
+      ]
+    },
+    "retention-heatmap-auditor": {
+      "name": "retention-heatmap-auditor",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/retention-heatmap-auditor",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/retention-heatmap-auditor/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/retention-heatmap-auditor/scripts/retention_auditor.py"
+      ]
+    },
+    "seamless-high-ticket-sponsor-bridge": {
+      "name": "seamless-high-ticket-sponsor-bridge",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/seamless-high-ticket-sponsor-bridge",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/seamless-high-ticket-sponsor-bridge/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/seamless-high-ticket-sponsor-bridge/scripts/craft_sponsor_bridge.py"
+      ]
+    },
+    "shorts-to-longform-funnel": {
+      "name": "shorts-to-longform-funnel",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/shorts-to-longform-funnel",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/shorts-to-longform-funnel/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/shorts-to-longform-funnel/scripts/build_shorts_funnel.py"
+      ]
+    },
+    "subconscious-viewer-fomo-trigger": {
+      "name": "subconscious-viewer-fomo-trigger",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/subconscious-viewer-fomo-trigger",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/subconscious-viewer-fomo-trigger/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/subconscious-viewer-fomo-trigger/scripts/inject_fomo_hooks.py"
+      ]
+    },
+    "unsolvable-mystery-cliffhanger-trilogy": {
+      "name": "unsolvable-mystery-cliffhanger-trilogy",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/unsolvable-mystery-cliffhanger-trilogy",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/unsolvable-mystery-cliffhanger-trilogy/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/unsolvable-mystery-cliffhanger-trilogy/scripts/plan_universe_lore.py"
+      ]
+    },
+    "viral-hyper-retention-engine": {
+      "name": "viral-hyper-retention-engine",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/viral-hyper-retention-engine",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/viral-hyper-retention-engine/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/viral-hyper-retention-engine/scripts/hyper_retention.py"
+      ]
+    },
+    "viral-niche-scout": {
+      "name": "viral-niche-scout",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/viral-niche-scout",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/viral-niche-scout/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/viral-niche-scout/scripts/niche_scout.py"
+      ]
+    },
+    "viral-retention-director": {
+      "name": "viral-retention-director",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/viral-retention-director",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/viral-retention-director/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/viral-retention-director/scripts/hook_builder.py"
+      ]
+    },
+    "visual-hook-3s-matrix": {
+      "name": "visual-hook-3s-matrix",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/visual-hook-3s-matrix",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/visual-hook-3s-matrix/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/visual-hook-3s-matrix/scripts/render_visual_hook.py"
+      ]
+    },
+    "youtube-algorithm-neural-bypass": {
+      "name": "youtube-algorithm-neural-bypass",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/youtube-algorithm-neural-bypass",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/youtube-algorithm-neural-bypass/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/youtube-algorithm-neural-bypass/scripts/audit_algorithm_bypass.py"
+      ]
+    },
+    "youtube-comment-flame-igniter": {
+      "name": "youtube-comment-flame-igniter",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/youtube-comment-flame-igniter",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/youtube-comment-flame-igniter/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/youtube-comment-flame-igniter/scripts/craft_comment_debate.py"
+      ]
+    },
+    "youtube-community-hype-machine": {
+      "name": "youtube-community-hype-machine",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/youtube-community-hype-machine",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/youtube-community-hype-machine/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/youtube-community-hype-machine/scripts/generate_hype_kit.py"
+      ]
+    },
+    "youtube-community-tab-story-poll-funnel": {
+      "name": "youtube-community-tab-story-poll-funnel",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/youtube-community-tab-story-poll-funnel",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/youtube-community-tab-story-poll-funnel/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/youtube-community-tab-story-poll-funnel/scripts/craft_community_poll.py"
+      ]
+    },
+    "youtube-first-30s-retention-spiker": {
+      "name": "youtube-first-30s-retention-spiker",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/youtube-first-30s-retention-spiker",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/youtube-first-30s-retention-spiker/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/youtube-first-30s-retention-spiker/scripts/optimize_first_30s.py"
+      ]
+    },
+    "youtube-funnel-architect": {
+      "name": "youtube-funnel-architect",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/youtube-funnel-architect",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/youtube-funnel-architect/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/youtube-funnel-architect/scripts/funnel_builder.py"
+      ]
+    },
+    "youtube-long-to-3shorts-curiosity-funnel": {
+      "name": "youtube-long-to-3shorts-curiosity-funnel",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/youtube-long-to-3shorts-curiosity-funnel",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/youtube-long-to-3shorts-curiosity-funnel/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/youtube-long-to-3shorts-curiosity-funnel/scripts/slice_curiosity_shorts.py"
+      ]
+    },
+    "youtube-sponsor-integration-native-bridge": {
+      "name": "youtube-sponsor-integration-native-bridge",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/youtube-sponsor-integration-native-bridge",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/youtube-sponsor-integration-native-bridge/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/youtube-sponsor-integration-native-bridge/scripts/craft_sponsor_bridge.py"
+      ]
+    },
+    "yt-audience-insights": {
+      "name": "yt-audience-insights",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/yt-audience-insights",
+      "scripts": []
+    },
+    "yt-audit": {
+      "name": "yt-audit",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/yt-audit",
+      "scripts": []
+    },
+    "yt-channel-optimizer": {
+      "name": "yt-channel-optimizer",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/yt-channel-optimizer",
+      "scripts": []
+    },
+    "yt-chapters": {
+      "name": "yt-chapters",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/yt-chapters",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/yt-chapters/chapters.py"
+      ]
+    },
+    "yt-comment": {
+      "name": "yt-comment",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/yt-comment",
+      "scripts": []
+    },
+    "yt-community-post-writer": {
+      "name": "yt-community-post-writer",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/yt-community-post-writer",
+      "scripts": []
+    },
+    "yt-content-planner": {
+      "name": "yt-content-planner",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/yt-content-planner",
+      "scripts": []
+    },
+    "yt-description-writer": {
+      "name": "yt-description-writer",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/yt-description-writer",
+      "scripts": []
+    },
+    "yt-edit": {
+      "name": "yt-edit",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/yt-edit",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/yt-edit/deadair.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/yt-edit/engine.py"
+      ]
+    },
+    "yt-hook-scripter": {
+      "name": "yt-hook-scripter",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/yt-hook-scripter",
+      "scripts": []
+    },
+    "yt-package": {
+      "name": "yt-package",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/yt-package",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/yt-package/title.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/yt-package/engine.py"
+      ]
+    },
+    "yt-plan": {
+      "name": "yt-plan",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/yt-plan",
+      "scripts": []
+    },
+    "yt-repurposer": {
+      "name": "yt-repurposer",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/yt-repurposer",
+      "scripts": []
+    },
+    "yt-retention": {
+      "name": "yt-retention",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/yt-retention",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/yt-retention/retention.py"
+      ]
+    },
+    "yt-script": {
+      "name": "yt-script",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/yt-script",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/yt-script/hookscore.py"
+      ]
+    },
+    "yt-seo": {
+      "name": "yt-seo",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/yt-seo",
+      "scripts": []
+    },
+    "yt-shorts": {
+      "name": "yt-shorts",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/yt-shorts",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/yt-shorts/engine.py"
+      ]
+    },
+    "yt-thumbnail-brief": {
+      "name": "yt-thumbnail-brief",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/yt-thumbnail-brief",
+      "scripts": []
+    },
+    "yt-title-optimizer": {
+      "name": "yt-title-optimizer",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/yt-title-optimizer",
+      "scripts": []
+    },
+    "yt-viral": {
+      "name": "yt-viral",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/yt-viral",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/yt-viral/swipe.py"
+      ]
+    },
+    "zero-goodbye-cliffhanger-outro": {
+      "name": "zero-goodbye-cliffhanger-outro",
+      "category": "📁 📈 04_YouTube_Growth_and_Hooks",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/zero-goodbye-cliffhanger-outro",
+      "scripts": [
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/zero-goodbye-cliffhanger-outro/engine.py",
+        "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 📈 04_YouTube_Growth_and_Hooks/zero-goodbye-cliffhanger-outro/scripts/craft_zero_goodbye.py"
+      ]
+    },
+    "ask-matt": {
+      "name": "ask-matt",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/ask-matt",
+      "scripts": []
+    },
+    "autonomous-skill-engine-factory": {
+      "name": "autonomous-skill-engine-factory",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/autonomous-skill-engine-factory",
+      "scripts": []
+    },
+    "autonomous-state-cache-engine": {
+      "name": "autonomous-state-cache-engine",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/autonomous-state-cache-engine",
+      "scripts": []
+    },
+    "code-review": {
+      "name": "code-review",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/code-review",
+      "scripts": []
+    },
+    "codebase-design": {
+      "name": "codebase-design",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/codebase-design",
+      "scripts": []
+    },
+    "diagnosing-bugs": {
+      "name": "diagnosing-bugs",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/diagnosing-bugs",
+      "scripts": []
+    },
+    "domain-modeling": {
+      "name": "domain-modeling",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/domain-modeling",
+      "scripts": []
+    },
+    "git-guardrails-claude-code": {
+      "name": "git-guardrails-claude-code",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/git-guardrails-claude-code",
+      "scripts": []
+    },
+    "grill-me": {
+      "name": "grill-me",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/grill-me",
+      "scripts": []
+    },
+    "grill-with-docs": {
+      "name": "grill-with-docs",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/grill-with-docs",
+      "scripts": []
+    },
+    "grilling": {
+      "name": "grilling",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/grilling",
+      "scripts": []
+    },
+    "handoff": {
+      "name": "handoff",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/handoff",
+      "scripts": []
+    },
+    "implement": {
+      "name": "implement",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/implement",
+      "scripts": []
+    },
+    "implement-spec": {
+      "name": "implement-spec",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/implement-spec",
+      "scripts": []
+    },
+    "improve-codebase-architecture": {
+      "name": "improve-codebase-architecture",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/improve-codebase-architecture",
+      "scripts": []
+    },
+    "migrate-to-shoehorn": {
+      "name": "migrate-to-shoehorn",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/migrate-to-shoehorn",
+      "scripts": []
+    },
+    "pr": {
+      "name": "pr",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/pr",
+      "scripts": []
+    },
+    "prototype": {
+      "name": "prototype",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/prototype",
+      "scripts": []
+    },
+    "research": {
+      "name": "research",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/research",
+      "scripts": []
+    },
+    "retro": {
+      "name": "retro",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/retro",
+      "scripts": []
+    },
+    "satyanarayan-internal-studio-separator": {
+      "name": "satyanarayan-internal-studio-separator",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/satyanarayan-internal-studio-separator",
+      "scripts": []
+    },
+    "satyanarayan-workspace-organizer-engine": {
+      "name": "satyanarayan-workspace-organizer-engine",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/satyanarayan-workspace-organizer-engine",
+      "scripts": []
+    },
+    "scaffold-exercises": {
+      "name": "scaffold-exercises",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/scaffold-exercises",
+      "scripts": []
+    },
+    "setup-matt-pocock-skills": {
+      "name": "setup-matt-pocock-skills",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/setup-matt-pocock-skills",
+      "scripts": []
+    },
+    "setup-pre-commit": {
+      "name": "setup-pre-commit",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/setup-pre-commit",
+      "scripts": []
+    },
+    "tdd": {
+      "name": "tdd",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/tdd",
+      "scripts": []
+    },
+    "teach": {
+      "name": "teach",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/teach",
+      "scripts": []
+    },
+    "to-questionnaire": {
+      "name": "to-questionnaire",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/to-questionnaire",
+      "scripts": []
+    },
+    "to-spec": {
+      "name": "to-spec",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/to-spec",
+      "scripts": []
+    },
+    "to-tickets": {
+      "name": "to-tickets",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/to-tickets",
+      "scripts": []
+    },
+    "triage": {
+      "name": "triage",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/triage",
+      "scripts": []
+    },
+    "universal-studio-organizer": {
+      "name": "universal-studio-organizer",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/universal-studio-organizer",
+      "scripts": []
+    },
+    "wait-what": {
+      "name": "wait-what",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/wait-what",
+      "scripts": []
+    },
+    "wayfinder": {
+      "name": "wayfinder",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/wayfinder",
+      "scripts": []
+    },
+    "wizard": {
+      "name": "wizard",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/wizard",
+      "scripts": []
+    },
+    "writing-for-agents": {
+      "name": "writing-for-agents",
+      "category": "📁 🛠️ 05_Engineering_and_Architecture_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🛠️ 05_Engineering_and_Architecture_Skills/writing-for-agents",
+      "scripts": []
+    },
+    "auto-heal-pil-rgba-jpeg-save": {
+      "name": "auto-heal-pil-rgba-jpeg-save",
+      "category": "📁 🩺 06_Self_Healing_and_Error_Doctor_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🩺 06_Self_Healing_and_Error_Doctor_Skills/auto-heal-pil-rgba-jpeg-save",
+      "scripts": []
+    },
+    "auto-heal-unknown-generic-error": {
+      "name": "auto-heal-unknown-generic-error",
+      "category": "📁 🩺 06_Self_Healing_and_Error_Doctor_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🩺 06_Self_Healing_and_Error_Doctor_Skills/auto-heal-unknown-generic-error",
+      "scripts": []
+    },
+    "auto-heal-win-cp1252-encoding": {
+      "name": "auto-heal-win-cp1252-encoding",
+      "category": "📁 🩺 06_Self_Healing_and_Error_Doctor_Skills",
+      "local_dir": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🧠 Manual Skills Hub/📁 🩺 06_Self_Healing_and_Error_Doctor_Skills/auto-heal-win-cp1252-encoding",
+      "scripts": []
+    }
+  }
+}

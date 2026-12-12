@@ -1,0 +1,18 @@
+{
+  "manifest_version": 1,
+  "id": "com.satyanarayan.clocked",
+  "name": "Clocked AI",
+  "version": "1.0.0",
+  "description": "20,000 Free Credits: YouTube Title Reranker, Data Extractor & PII Masker",
+  "entry": "index.html",
+  "icon": "icon.png",
+  "theme_color": "#121214",
+  "permissions": {
+    "network": {
+      "hosts": [
+        "clocked.rezolve.ai"
+      ]
+    },
+    "clipboard": true
+  }
+}
