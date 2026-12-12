@@ -1,0 +1,281 @@
+{
+  "style": "sticker",
+  "aspect": "16:9",
+  "world": {
+    "era": "modern financial psychology and economic history",
+    "location": "warm textured cream paper with bold vector sticker illustrations and black ink stickmen",
+    "theme": "the placebo effect of money, fiat currency, and collective belief"
+  },
+  "shots": [
+    {
+      "name": "sm_stickman_holding_note",
+      "kind": "asset",
+      "archetype": "a person in profession dress",
+      "subject": "a cute expressive minimalist black ink stickman character holding a crisp paper banknote in one hand with a curious raised eyebrow",
+      "material": "clean black brush pen line-art with vibrant pop-in cel shading and flat color fills",
+      "view": "frontal three-quarter view, bold vector sticker cutout",
+      "line": "01",
+      "cue": "कल्पना"
+    },
+    {
+      "name": "sm_money_note_500",
+      "kind": "asset",
+      "archetype": "document / treaty / ledger",
+      "subject": "a crisp modern 500 currency paper banknote with intricate geometric guilloche border patterns, serial numbers, and watermark crest",
+      "material": "rich emerald teal and lime paper banknote texture with sharp vector printing detail",
+      "view": "isometric angled floating view, clean die-cut sticker cutout",
+      "line": "01",
+      "cue": "नोट"
+    },
+    {
+      "name": "sm_burning_currency",
+      "kind": "asset",
+      "archetype": "symbol / flag",
+      "subject": "a paper banknote catching fire from one corner with vibrant orange flame tongues, curling charred black edges, and glowing embers",
+      "material": "dynamic vector fire illustration with gradient amber glow and crisp contour outlines",
+      "view": "angled dramatic floating view, sticker cutout",
+      "line": "02",
+      "cue": "जला"
+    },
+    {
+      "name": "sm_ash_pile",
+      "kind": "asset",
+      "archetype": "food / drink / product",
+      "subject": "a small pile of dark charcoal grey burnt paper ashes with gentle curling grey smoke wisps",
+      "material": "textured matte charcoal grey powder with subtle vector smoke curves",
+      "view": "overhead flat-lay view, sticker cutout",
+      "line": "02",
+      "cue": "राख"
+    },
+    {
+      "name": "sm_gold_bars",
+      "kind": "asset",
+      "archetype": "a pile of money / coins / goods",
+      "subject": "three gleaming 24k bullion gold bars neatly stacked in a pyramid, stamped 999.9 FINE GOLD with radiant specular glints",
+      "material": "polished yellow gold metallic sheen with sharp vector specular highlights",
+      "view": "three-quarter perspective, bold sticker cutout",
+      "line": "03",
+      "cue": "सोने"
+    },
+    {
+      "name": "sm_balance_scales",
+      "kind": "asset",
+      "archetype": "tool or machine",
+      "subject": "a classic brass balance scale weighing a heavy iron 10kg weight on one tray against a single weightless paper note on the other",
+      "material": "burnished antique brass and cast iron with clean vector outlines",
+      "view": "front eye-level view, sticker cutout",
+      "line": "03",
+      "cue": "वजन"
+    },
+    {
+      "name": "sm_crowd_silhouettes",
+      "kind": "asset",
+      "archetype": "a person in profession dress",
+      "subject": "a dynamic crowd of diverse black ink stickman commuters running in an urgent fast-paced rush with motion trails",
+      "material": "minimalist bold black ink silhouettes with dynamic kinetic speed lines",
+      "view": "side profile rushing perspective, horizontal sticker cutout",
+      "line": "04",
+      "cue": "दुनिया"
+    },
+    {
+      "name": "sm_stickman_running_ratrace",
+      "kind": "asset",
+      "archetype": "a person in profession dress",
+      "subject": "a tired but determined black ink stickman sprinting fast on a fitness treadmill while chasing a paper dollar bill dangling from a fishing rod",
+      "material": "expressive black ink linework with bright cobalt blue and yellow treadmill accents",
+      "view": "side action view, sticker cutout",
+      "line": "04",
+      "cue": "दौड़"
+    },
+    {
+      "name": "sm_placebo_pill_bottle",
+      "kind": "asset",
+      "archetype": "food / drink / product",
+      "subject": "a clear glass medicine prescription bottle with a label printed FIAT PLACEBO, with two-tone green and white medical capsules spilling out",
+      "material": "smooth refractive glass and glossy pharmaceutical capsule plastic with vector highlights",
+      "view": "tilted dynamic product view, sticker cutout",
+      "line": "05",
+      "cue": "फिएट"
+    },
+    {
+      "name": "sm_brain_gears",
+      "kind": "asset",
+      "archetype": "symbol / flag",
+      "subject": "a stylized human head and brain silhouette packed with intricate interlocking golden clockwork gears and a bright glowing lightbulb",
+      "material": "golden polished brass cogs with glowing sunny yellow filament light",
+      "view": "side profile silhouette, sticker cutout",
+      "line": "05",
+      "cue": "मनोविज्ञान"
+    },
+    {
+      "name": "sm_bank_vault_door",
+      "kind": "asset",
+      "archetype": "tool or machine",
+      "subject": "a massive heavy round circular bank vault door made of thick steel bolts with a heavy central wheel lock slightly ajar",
+      "material": "brushed stainless steel and dark titanium bolts with high contrast highlights",
+      "view": "front perspective, circular sticker cutout",
+      "line": "06",
+      "cue": "खज़ाने"
+    },
+    {
+      "name": "sm_vintage_calendar_1971",
+      "kind": "asset",
+      "archetype": "document / treaty / ledger",
+      "subject": "a vintage retro wall flip calendar page displaying bold typography year 1971 in deep crimson red with torn aged paper fringe",
+      "material": "aged cream parchment paper with printed crimson ink and copper binder ring",
+      "view": "front hanging view, sticker cutout",
+      "line": "06",
+      "cue": "इकहत्तर"
+    },
+    {
+      "name": "sm_richard_nixon_speech",
+      "kind": "asset",
+      "archetype": "a person in profession dress",
+      "subject": "a distinguished political leader in a sharp dark business suit speaking into multiple vintage retro press microphones at a wooden podium",
+      "material": "clean vector political portrait illustration with navy blue suit and polished wood podium",
+      "view": "half-body podium portrait, sticker cutout",
+      "line": "07",
+      "cue": "निक्सन"
+    },
+    {
+      "name": "sm_gold_chain_broken",
+      "kind": "asset",
+      "archetype": "symbol / flag",
+      "subject": "a thick heavy golden chain link violently snapping apart with flying metallic links and radiant yellow spark bursts",
+      "material": "polished yellow gold chain links with dynamic explosive fracture shards",
+      "view": "diagonal dramatic tension view, sticker cutout",
+      "line": "07",
+      "cue": "खत्म"
+    },
+    {
+      "name": "sm_handshake_trust",
+      "kind": "asset",
+      "archetype": "a person in profession dress",
+      "subject": "two professional hands clasping in a solid mutual handshake with a glowing blue trust shield and five-star rating above it",
+      "material": "clean vector hand illustration with luminous cyan protective shield overlay",
+      "view": "horizontal centered view, sticker cutout",
+      "line": "08",
+      "cue": "वादे"
+    },
+    {
+      "name": "sm_trust_wax_seal",
+      "kind": "asset",
+      "archetype": "symbol / flag",
+      "subject": "a rich crimson red circular wax seal stamp embossed with bold lettering TRUST & BELIEF and notched ribbon tails",
+      "material": "glossy red sealing wax with tactile melted rim and golden imprint typography",
+      "view": "front eye-level view, badge cutout",
+      "line": "08",
+      "cue": "विश्वास"
+    },
+    {
+      "name": "sm_fractional_bank",
+      "kind": "asset",
+      "archetype": "tool or machine",
+      "subject": "a neoclassical stone bank building with tall Doric columns, taking in 100 coin through the main door and disbursing 90 loans out the windows",
+      "material": "carved sandstone and marble texture with vibrant golden coin icons",
+      "view": "isometric architectural view, sticker cutout",
+      "line": "09",
+      "cue": "बैंक"
+    },
+    {
+      "name": "sm_loan_contract",
+      "kind": "asset",
+      "archetype": "document / treaty / ledger",
+      "subject": "a formal financial loan agreement document on parchment stamped with a bold green rubber stamp APPROVED 90%",
+      "material": "off-white legal paper with dark ruled lines and bright emerald ink stamp",
+      "view": "angled desk flat-lay, sticker cutout",
+      "line": "09",
+      "cue": "लोन"
+    },
+    {
+      "name": "sm_pie_chart_90_10",
+      "kind": "asset",
+      "archetype": "symbol / flag",
+      "subject": "a vibrant 3D circular donut pie chart showing a massive 90% bright neon cyan digital slice and a tiny 10% green paper cash slice",
+      "material": "glossy infographic 3D plastic with glowing digital data callout tags",
+      "view": "three-quarter elevated view, sticker cutout",
+      "line": "10",
+      "cue": "प्रतिशत"
+    },
+    {
+      "name": "sm_server_rack_digital",
+      "kind": "asset",
+      "archetype": "tool or machine",
+      "subject": "a sleek modern datacenter server rack cabinet with flashing blue and green LED indicator status lights and digital circuit motherboard trails",
+      "material": "matte black industrial server metal and glowing cyan LED fibre optic lights",
+      "view": "three-quarter perspective, sticker cutout",
+      "line": "11",
+      "cue": "सर्वर"
+    },
+    {
+      "name": "sm_credit_card_digital",
+      "kind": "asset",
+      "archetype": "tool or machine",
+      "subject": "a sleek holographic platinum credit card with golden EMV microchip hovering amidst glowing digital 0 and 1 binary particles",
+      "material": "reflective holographic polymer card and polished gold chip contacts",
+      "view": "floating angled perspective, sticker cutout",
+      "line": "11",
+      "cue": "डिजिटल"
+    },
+    {
+      "name": "sm_yap_rai_stone",
+      "kind": "asset",
+      "archetype": "tool or machine",
+      "subject": "a giant prehistoric ancient Pacific Yap island Rai stone money disc, massive round limestone wheel with a center donut hole, resting on tropical beach sand beside a palm frond",
+      "material": "weathered porous beige limestone with carved surface grooves and tropical sand texture",
+      "view": "monumental upright ground view, sticker cutout",
+      "line": "12",
+      "cue": "याप"
+    },
+    {
+      "name": "sm_stone_underwater",
+      "kind": "asset",
+      "archetype": "tool or machine",
+      "subject": "a giant ancient limestone Yap money disc resting on the tropical coral sea floor with turquoise underwater light rays, rising air bubbles, and swimming clownfish",
+      "material": "ancient textured limestone submerged under sparkling deep blue tropical water caustics",
+      "view": "underwater eye-level view, sticker cutout",
+      "line": "13",
+      "cue": "डूब"
+    },
+    {
+      "name": "sm_stickman_wealthy",
+      "kind": "asset",
+      "archetype": "a person in profession dress",
+      "subject": "a relaxed happy minimalist black ink stickman wearing dark black sunglasses and a tropical flower lei, lounging on a beach chair holding a coconut drink with a satisfied grin",
+      "material": "clean black brush pen line-art with bright tropical color accents and sunny yellow rim light",
+      "view": "side profile lounging view, sticker cutout",
+      "line": "13",
+      "cue": "अमीर"
+    },
+    {
+      "name": "sm_floating_bubble_illusion",
+      "kind": "asset",
+      "archetype": "symbol / flag",
+      "subject": "a delicate transparent rainbow soap bubble floating in the air with a fragile paper dollar note trapped inside it about to pop",
+      "material": "translucent iridescent soap film reflection with thin rainbow sheen",
+      "view": "centered floating view, sticker cutout",
+      "line": "14",
+      "cue": "ताकत"
+    },
+    {
+      "name": "sm_collective_minds_globe",
+      "kind": "asset",
+      "archetype": "a person in profession dress",
+      "subject": "a network ring of friendly minimalist ink stickmen holding hands in unity around a glowing golden Earth globe with connecting lines of light",
+      "material": "crisp black ink stickmen silhouettes with radiant amber and cyan illuminated globe",
+      "view": "isometric global view, sticker cutout",
+      "line": "15",
+      "cue": "मिलकर"
+    },
+    {
+      "name": "sm_golden_coin_shining",
+      "kind": "asset",
+      "archetype": "a pile of money / coins / goods",
+      "subject": "a massive radiant golden coin with engraved smiling stickman face and eight-point starburst rays beaming outward",
+      "material": "gleaming 24k mirror gold finish with radiant sunny yellow flare bursts",
+      "view": "front hero perspective, bold sticker cutout",
+      "line": "15",
+      "cue": "मूल्य"
+    }
+  ]
+}
