@@ -1,0 +1,50 @@
+name: Render Shadow Puppet Video (Cloud)
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+    inputs:
+      aspect:
+        description: 'Aspect ratio (vertical or player)'
+        required: false
+        default: 'vertical'
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install puppeteer-core, Chromium & Hindi Fonts
+        run: |
+          npm install --no-save puppeteer-core
+          sudo apt-get update
+          sudo apt-get install -y chromium-browser ffmpeg fonts-noto-core fonts-lohit-deva
+
+      - name: Build HTML & Render 9:16 MP4
+        working-directory: antigravity-skill
+        env:
+          VERTICAL: "1"
+          PUPPETEER_EXECUTABLE_PATH: /usr/bin/chromium-browser
+        run: |
+          mkdir -p ../05_Audio ../../05_Audio ../07_Export ../../07_Export
+          python3 build.py vertical
+          python3 build.py player
+          NODE_PATH=../node_modules node render.mjs render
+          ffmpeg -y -i ../../07_Export/R16_9x16_video_only.mp4 -i ../05_Audio/voice_polished.mp3 -c:v copy -c:a aac -b:a 192k -shortest ../07_Export/chanakya_9x16_final.mp4
+
+      - name: Upload Rendered MP4
+        uses: actions/upload-artifact@v4
+        with:
+          name: shadow-puppet-9x16-mp4
+          path: |
+            07_Export/*.mp4
+            antigravity-skill/*.html
+          if-no-files-found: warn
