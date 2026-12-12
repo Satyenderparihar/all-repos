@@ -1,0 +1,18 @@
+{
+  "name": "faceless-shorts-skill",
+  "version": "1.0.0",
+  "description": "Make narrated faceless YouTube Shorts, TikToks, and Reels 100% in code with AI voice and synced captions ($0 cost)",
+  "main": "scripts/new_video.sh",
+  "scripts": {
+    "test": "bash scripts/selftest.sh"
+  },
+  "keywords": [
+    "ai-video",
+    "faceless-shorts",
+    "claude-skill",
+    "youtube-shorts",
+    "reels"
+  ],
+  "author": "Satyenderparihar",
+  "license": "MIT"
+}
