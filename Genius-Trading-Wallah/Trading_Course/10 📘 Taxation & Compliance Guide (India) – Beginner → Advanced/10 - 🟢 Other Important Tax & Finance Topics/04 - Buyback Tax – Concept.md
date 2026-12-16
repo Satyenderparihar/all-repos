@@ -1,2 +1,0 @@
-# Buyback Tax – Concept
-

@@ -1,2 +1,0 @@
-# NRE vs NRO Accounts
-

@@ -1,2 +1,0 @@
-# Non-Performing Asset (NPA)
-

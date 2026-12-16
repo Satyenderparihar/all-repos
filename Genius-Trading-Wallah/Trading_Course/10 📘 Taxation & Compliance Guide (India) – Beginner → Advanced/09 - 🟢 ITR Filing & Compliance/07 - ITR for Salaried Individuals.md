@@ -1,2 +1,0 @@
-# ITR for Salaried Individuals
-

@@ -1,2 +1,0 @@
-# NCDEX (Agri-Focused Exchange)
-

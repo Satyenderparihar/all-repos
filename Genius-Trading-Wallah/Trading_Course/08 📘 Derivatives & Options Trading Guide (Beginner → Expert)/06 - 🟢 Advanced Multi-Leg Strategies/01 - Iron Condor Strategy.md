@@ -1,2 +1,0 @@
-# Iron Condor Strategy
-

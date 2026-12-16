@@ -1,2 +1,0 @@
-# Long and Short Positions
-

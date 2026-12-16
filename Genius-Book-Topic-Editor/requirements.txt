@@ -1,6 +1,0 @@
-# Requirements for GENIUS TRADING WALLAH — BOOK TOPIC CONTENT EDITOR
-# 100% Free & 100% Offline (No paid services, No cloud, No OpenAI/Gemini API required)
-
-python-docx>=1.1.0
-Pillow>=10.0.0
-reportlab>=4.0.0

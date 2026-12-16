@@ -1,2 +1,0 @@
-# Input Tax Credit (ITC)
-

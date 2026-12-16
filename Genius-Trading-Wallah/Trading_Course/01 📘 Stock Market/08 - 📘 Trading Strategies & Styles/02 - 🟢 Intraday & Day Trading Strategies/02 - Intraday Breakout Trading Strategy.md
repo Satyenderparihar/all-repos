@@ -1,2 +1,0 @@
-# Intraday Breakout Trading Strategy
-

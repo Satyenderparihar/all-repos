@@ -1,2 +1,0 @@
-# IPO Book Building Explained
-

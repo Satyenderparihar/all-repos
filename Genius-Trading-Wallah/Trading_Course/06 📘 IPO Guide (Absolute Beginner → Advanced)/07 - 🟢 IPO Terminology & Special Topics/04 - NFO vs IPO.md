@@ -1,2 +1,0 @@
-# NFO vs IPO
-

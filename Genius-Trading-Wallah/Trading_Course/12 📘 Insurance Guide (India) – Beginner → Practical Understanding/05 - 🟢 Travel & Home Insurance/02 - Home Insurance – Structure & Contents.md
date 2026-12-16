@@ -1,2 +1,0 @@
-# Home Insurance – Structure & Contents
-

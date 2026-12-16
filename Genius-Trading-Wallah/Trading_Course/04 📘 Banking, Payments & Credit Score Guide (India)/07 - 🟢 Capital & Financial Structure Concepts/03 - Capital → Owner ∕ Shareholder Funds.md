@@ -1,2 +1,0 @@
-# Capital → Owner / Shareholder Funds
-

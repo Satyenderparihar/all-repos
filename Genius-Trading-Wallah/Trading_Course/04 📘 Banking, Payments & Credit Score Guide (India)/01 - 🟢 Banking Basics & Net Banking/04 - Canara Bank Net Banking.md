@@ -1,2 +1,0 @@
-# Canara Bank Net Banking
-

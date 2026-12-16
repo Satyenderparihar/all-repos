@@ -1,2 +1,0 @@
-# Guerilla Trading
-

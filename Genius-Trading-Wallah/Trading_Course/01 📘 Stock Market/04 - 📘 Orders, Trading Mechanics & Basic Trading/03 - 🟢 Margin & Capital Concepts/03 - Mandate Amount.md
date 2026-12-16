@@ -1,2 +1,0 @@
-# Mandate Amount
-

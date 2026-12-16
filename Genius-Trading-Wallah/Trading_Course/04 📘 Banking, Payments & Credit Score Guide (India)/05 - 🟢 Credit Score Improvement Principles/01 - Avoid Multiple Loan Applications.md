@@ -1,2 +1,0 @@
-# Avoid Multiple Loan Applications
-

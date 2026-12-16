@@ -1,2 +1,0 @@
-# Square Off in Trading
-

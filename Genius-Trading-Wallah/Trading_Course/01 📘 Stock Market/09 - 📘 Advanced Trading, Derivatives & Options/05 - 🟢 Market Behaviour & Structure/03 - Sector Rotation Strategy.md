@@ -1,2 +1,0 @@
-# Sector Rotation Strategy
-

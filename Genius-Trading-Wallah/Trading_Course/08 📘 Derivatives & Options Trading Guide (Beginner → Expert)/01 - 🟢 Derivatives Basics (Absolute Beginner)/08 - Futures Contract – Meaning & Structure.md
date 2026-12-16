@@ -1,2 +1,0 @@
-# Futures Contract – Meaning & Structure
-

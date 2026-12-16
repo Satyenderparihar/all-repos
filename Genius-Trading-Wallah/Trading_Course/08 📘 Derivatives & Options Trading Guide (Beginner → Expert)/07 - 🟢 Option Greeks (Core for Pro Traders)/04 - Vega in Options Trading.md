@@ -1,2 +1,0 @@
-# Vega in Options Trading
-

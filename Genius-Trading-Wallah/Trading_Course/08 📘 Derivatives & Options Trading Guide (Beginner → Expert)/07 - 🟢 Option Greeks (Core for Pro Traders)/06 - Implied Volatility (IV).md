@@ -1,2 +1,0 @@
-# Implied Volatility (IV)
-

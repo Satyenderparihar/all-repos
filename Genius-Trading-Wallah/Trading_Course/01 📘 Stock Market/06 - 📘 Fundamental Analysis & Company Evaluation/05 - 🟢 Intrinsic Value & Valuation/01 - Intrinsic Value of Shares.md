@@ -1,2 +1,0 @@
-# Intrinsic Value of Shares
-

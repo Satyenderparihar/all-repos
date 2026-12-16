@@ -1,2 +1,0 @@
-# Capital and Capital Structure
-

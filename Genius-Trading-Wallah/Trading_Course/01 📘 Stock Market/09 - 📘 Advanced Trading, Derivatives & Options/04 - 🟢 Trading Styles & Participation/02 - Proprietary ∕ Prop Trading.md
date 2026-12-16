@@ -1,2 +1,0 @@
-# Proprietary / Prop Trading
-

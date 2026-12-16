@@ -1,2 +1,0 @@
-# Risk Management in Forex
-

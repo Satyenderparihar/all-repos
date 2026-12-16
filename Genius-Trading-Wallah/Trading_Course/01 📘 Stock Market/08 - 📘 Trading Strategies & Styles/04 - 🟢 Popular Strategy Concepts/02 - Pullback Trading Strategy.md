@@ -1,2 +1,0 @@
-# Pullback Trading Strategy
-

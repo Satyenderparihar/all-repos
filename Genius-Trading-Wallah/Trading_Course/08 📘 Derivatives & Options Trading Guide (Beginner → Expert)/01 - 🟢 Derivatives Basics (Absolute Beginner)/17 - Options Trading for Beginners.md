@@ -1,2 +1,0 @@
-# Options Trading for Beginners
-

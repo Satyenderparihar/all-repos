@@ -1,2 +1,0 @@
-# Liquidation Dividend
-

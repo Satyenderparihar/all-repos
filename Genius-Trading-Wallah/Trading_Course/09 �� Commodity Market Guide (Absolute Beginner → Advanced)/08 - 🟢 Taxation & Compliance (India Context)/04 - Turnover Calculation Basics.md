@@ -1,2 +1,0 @@
-# Turnover Calculation Basics
-

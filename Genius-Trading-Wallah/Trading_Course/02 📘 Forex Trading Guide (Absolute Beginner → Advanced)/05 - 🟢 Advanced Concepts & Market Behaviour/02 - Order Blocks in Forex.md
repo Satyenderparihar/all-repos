@@ -1,2 +1,0 @@
-# Order Blocks in Forex
-

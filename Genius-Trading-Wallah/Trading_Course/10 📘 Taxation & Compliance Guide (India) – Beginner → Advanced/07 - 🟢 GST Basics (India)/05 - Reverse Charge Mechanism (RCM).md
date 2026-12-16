@@ -1,2 +1,0 @@
-# Reverse Charge Mechanism (RCM)
-

@@ -1,2 +1,0 @@
-# Sovereign Wealth Fund (SWF)
-

@@ -1,2 +1,0 @@
-# Paperless Loan Process
-

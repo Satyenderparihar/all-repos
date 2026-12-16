@@ -1,2 +1,0 @@
-# Depreciation under Income Tax
-

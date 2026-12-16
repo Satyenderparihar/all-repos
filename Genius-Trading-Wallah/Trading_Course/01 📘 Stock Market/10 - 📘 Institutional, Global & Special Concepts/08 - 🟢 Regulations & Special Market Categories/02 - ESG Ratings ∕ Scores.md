@@ -1,2 +1,0 @@
-# ESG Ratings / Scores
-

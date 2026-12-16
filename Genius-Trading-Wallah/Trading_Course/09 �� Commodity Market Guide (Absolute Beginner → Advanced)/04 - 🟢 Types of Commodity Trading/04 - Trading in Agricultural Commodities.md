@@ -1,2 +1,0 @@
-# Trading in Agricultural Commodities
-

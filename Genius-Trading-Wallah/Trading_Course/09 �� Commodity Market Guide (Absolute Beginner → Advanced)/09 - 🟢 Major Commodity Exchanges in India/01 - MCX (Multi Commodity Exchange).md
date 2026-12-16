@@ -1,2 +1,0 @@
-# MCX (Multi Commodity Exchange)
-

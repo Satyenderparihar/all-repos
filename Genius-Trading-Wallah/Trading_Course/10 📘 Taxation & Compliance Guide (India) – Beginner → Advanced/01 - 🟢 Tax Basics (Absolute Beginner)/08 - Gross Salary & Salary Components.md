@@ -1,2 +1,0 @@
-# Gross Salary & Salary Components
-

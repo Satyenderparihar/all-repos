@@ -1,2 +1,0 @@
-# Selling Covered Puts
-

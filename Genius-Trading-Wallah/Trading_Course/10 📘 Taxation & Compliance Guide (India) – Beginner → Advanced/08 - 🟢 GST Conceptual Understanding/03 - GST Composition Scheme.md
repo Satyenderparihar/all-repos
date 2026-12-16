@@ -1,2 +1,0 @@
-# GST Composition Scheme
-

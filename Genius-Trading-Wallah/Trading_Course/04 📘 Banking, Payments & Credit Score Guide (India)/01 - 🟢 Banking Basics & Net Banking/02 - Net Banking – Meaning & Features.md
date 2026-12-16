@@ -1,2 +1,0 @@
-# Net Banking – Meaning & Features
-

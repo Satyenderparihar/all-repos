@@ -1,2 +1,0 @@
-# Lagging vs Leading Indicators
-

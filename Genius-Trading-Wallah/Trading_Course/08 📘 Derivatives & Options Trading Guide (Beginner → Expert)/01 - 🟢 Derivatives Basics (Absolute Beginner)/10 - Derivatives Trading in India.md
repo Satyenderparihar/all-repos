@@ -1,2 +1,0 @@
-# Derivatives Trading in India
-

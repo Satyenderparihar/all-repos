@@ -1,2 +1,0 @@
-# SME IPO – Comprehensive Guide
-

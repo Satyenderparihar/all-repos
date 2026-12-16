@@ -1,2 +1,0 @@
-# NCDEX vs MCX
-

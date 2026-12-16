@@ -1,2 +1,0 @@
-# Blue Chip Companies
-

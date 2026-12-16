@@ -1,2 +1,0 @@
-# Dollar Cost Averaging
-

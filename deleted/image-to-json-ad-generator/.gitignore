@@ -1,8 +1,0 @@
-__pycache__/
-*.py[cod]
-*$py.class
-.env
-config.json
-*.tmp
-outputs/
-.DS_Store

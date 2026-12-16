@@ -1,2 +1,0 @@
-# Stop Loss Trigger Price
-

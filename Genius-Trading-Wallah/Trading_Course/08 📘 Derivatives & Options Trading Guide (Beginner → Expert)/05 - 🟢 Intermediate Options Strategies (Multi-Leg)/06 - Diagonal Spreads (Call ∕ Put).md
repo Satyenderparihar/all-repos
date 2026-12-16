@@ -1,2 +1,0 @@
-# Diagonal Spreads (Call / Put)
-

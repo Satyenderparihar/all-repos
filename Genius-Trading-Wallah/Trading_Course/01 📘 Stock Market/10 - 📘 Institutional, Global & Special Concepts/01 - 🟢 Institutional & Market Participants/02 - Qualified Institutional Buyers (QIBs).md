@@ -1,2 +1,0 @@
-# Qualified Institutional Buyers (QIBs)
-

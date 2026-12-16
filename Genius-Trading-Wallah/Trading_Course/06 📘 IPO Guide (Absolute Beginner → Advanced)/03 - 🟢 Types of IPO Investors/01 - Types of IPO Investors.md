@@ -1,2 +1,0 @@
-# Types of IPO Investors
-

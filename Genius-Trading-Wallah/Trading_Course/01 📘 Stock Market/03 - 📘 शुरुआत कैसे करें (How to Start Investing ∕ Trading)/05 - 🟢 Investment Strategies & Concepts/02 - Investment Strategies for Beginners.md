@@ -1,2 +1,0 @@
-# Investment Strategies for Beginners
-

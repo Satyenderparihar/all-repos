@@ -1,2 +1,0 @@
-# Short Covering Explained
-

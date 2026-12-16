@@ -1,2 +1,0 @@
-# Synthetic Put Strategy
-

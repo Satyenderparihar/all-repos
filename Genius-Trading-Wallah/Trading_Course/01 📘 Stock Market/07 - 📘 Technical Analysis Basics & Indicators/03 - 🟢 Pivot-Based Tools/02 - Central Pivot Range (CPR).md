@@ -1,2 +1,0 @@
-# Central Pivot Range (CPR)
-

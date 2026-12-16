@@ -1,2 +1,0 @@
-# Delta in Options Trading
-

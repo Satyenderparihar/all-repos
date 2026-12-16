@@ -1,2 +1,0 @@
-# Disadvantages & Volatility Risks
-

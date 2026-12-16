@@ -1,2 +1,0 @@
-# Face Value in IPO
-

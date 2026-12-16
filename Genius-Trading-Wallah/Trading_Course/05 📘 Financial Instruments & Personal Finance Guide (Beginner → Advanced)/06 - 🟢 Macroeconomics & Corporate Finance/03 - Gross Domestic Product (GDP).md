@@ -1,2 +1,0 @@
-# Gross Domestic Product (GDP)
-

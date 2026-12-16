@@ -1,2 +1,0 @@
-# CIBIL Score Explained
-

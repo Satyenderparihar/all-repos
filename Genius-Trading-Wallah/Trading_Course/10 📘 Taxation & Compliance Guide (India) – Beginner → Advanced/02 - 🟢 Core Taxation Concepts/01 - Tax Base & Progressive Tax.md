@@ -1,2 +1,0 @@
-# Tax Base & Progressive Tax
-

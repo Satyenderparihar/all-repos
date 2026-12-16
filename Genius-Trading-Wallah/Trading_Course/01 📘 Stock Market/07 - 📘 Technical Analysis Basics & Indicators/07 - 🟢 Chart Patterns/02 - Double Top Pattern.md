@@ -1,2 +1,0 @@
-# Double Top Pattern
-

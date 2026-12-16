@@ -1,2 +1,0 @@
-# Capital Gains on Property
-

@@ -1,2 +1,0 @@
-# Theta in Options Trading
-

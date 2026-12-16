@@ -1,2 +1,0 @@
-# NRI – Non-Resident Indian
-

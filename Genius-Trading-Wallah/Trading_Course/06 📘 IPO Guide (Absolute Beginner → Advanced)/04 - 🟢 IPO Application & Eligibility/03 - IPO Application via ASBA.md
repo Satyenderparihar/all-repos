@@ -1,2 +1,0 @@
-# IPO Application via ASBA
-

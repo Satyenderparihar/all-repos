@@ -1,2 +1,0 @@
-# Manage Margin & Risk Strictly
-

@@ -1,2 +1,0 @@
-# Good Credit Score Range
-

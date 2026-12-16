@@ -1,2 +1,0 @@
-# Net Working Capital
-

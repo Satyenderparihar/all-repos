@@ -1,2 +1,0 @@
-# Advantages of Commodity Trading
-

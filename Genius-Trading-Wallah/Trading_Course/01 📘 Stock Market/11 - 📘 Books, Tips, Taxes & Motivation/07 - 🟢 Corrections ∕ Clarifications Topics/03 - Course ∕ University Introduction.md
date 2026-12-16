@@ -1,2 +1,0 @@
-# Course / University Introduction
-

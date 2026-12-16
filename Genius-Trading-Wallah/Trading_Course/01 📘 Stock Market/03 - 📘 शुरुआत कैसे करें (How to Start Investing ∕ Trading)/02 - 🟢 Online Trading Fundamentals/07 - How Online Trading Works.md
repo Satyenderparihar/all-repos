@@ -1,2 +1,0 @@
-# How Online Trading Works
-

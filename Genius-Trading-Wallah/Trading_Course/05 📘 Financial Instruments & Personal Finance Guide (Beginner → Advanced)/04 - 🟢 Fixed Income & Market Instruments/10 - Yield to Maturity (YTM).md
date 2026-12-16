@@ -1,2 +1,0 @@
-# Yield to Maturity (YTM)
-

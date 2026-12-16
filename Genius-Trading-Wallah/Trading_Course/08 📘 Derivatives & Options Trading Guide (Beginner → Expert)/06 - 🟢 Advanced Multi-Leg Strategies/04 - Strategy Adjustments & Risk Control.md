@@ -1,2 +1,0 @@
-# Strategy Adjustments & Risk Control
-

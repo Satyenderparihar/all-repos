@@ -1,2 +1,0 @@
-# Tangible vs Intangible Assets
-

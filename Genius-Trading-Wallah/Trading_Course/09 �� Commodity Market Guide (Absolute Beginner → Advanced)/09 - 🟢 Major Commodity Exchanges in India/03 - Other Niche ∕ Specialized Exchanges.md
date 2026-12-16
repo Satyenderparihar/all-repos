@@ -1,2 +1,0 @@
-# Other Niche ∕ Specialized Exchanges
-

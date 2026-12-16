@@ -1,2 +1,0 @@
-# Group Term Life Insurance
-

@@ -1,2 +1,0 @@
-# Heads of Income Tax
-

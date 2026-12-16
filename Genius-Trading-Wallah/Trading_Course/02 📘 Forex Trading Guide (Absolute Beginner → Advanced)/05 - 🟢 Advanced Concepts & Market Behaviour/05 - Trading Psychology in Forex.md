@@ -1,2 +1,0 @@
-# Trading Psychology in Forex
-

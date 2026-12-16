@@ -1,2 +1,0 @@
-# Underlying Asset in Derivatives
-

@@ -1,2 +1,0 @@
-# Book Value Per Share
-

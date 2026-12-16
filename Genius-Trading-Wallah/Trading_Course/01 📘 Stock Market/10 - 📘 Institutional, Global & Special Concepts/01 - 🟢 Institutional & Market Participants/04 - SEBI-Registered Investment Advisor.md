@@ -1,2 +1,0 @@
-# SEBI-Registered Investment Advisor
-

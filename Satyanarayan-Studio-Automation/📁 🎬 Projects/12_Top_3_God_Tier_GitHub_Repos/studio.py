@@ -1,1 +1,0 @@
-/data/user/0/ai.antigem/files/home/projects/Satyanarayan-Studio-Automation/studio.py

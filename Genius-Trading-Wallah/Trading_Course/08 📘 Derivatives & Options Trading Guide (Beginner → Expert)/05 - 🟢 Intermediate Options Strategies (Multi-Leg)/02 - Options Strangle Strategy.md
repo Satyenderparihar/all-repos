@@ -1,2 +1,0 @@
-# Options Strangle Strategy
-

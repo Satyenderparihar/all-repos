@@ -1,2 +1,0 @@
-# Tax to GDP Ratio
-

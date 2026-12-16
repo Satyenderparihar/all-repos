@@ -1,2 +1,0 @@
-# Why Credit Score Drops
-

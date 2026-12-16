@@ -1,2 +1,0 @@
-# ESOP vs Sweat Equity
-

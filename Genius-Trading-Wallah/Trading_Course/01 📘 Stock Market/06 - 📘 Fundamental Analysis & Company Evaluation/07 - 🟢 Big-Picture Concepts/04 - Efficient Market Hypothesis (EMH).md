@@ -1,2 +1,0 @@
-# Efficient Market Hypothesis (EMH)
-

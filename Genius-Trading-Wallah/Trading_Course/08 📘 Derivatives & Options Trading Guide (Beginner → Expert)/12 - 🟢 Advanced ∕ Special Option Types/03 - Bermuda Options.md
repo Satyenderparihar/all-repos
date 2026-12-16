@@ -1,2 +1,0 @@
-# Bermuda Options
-

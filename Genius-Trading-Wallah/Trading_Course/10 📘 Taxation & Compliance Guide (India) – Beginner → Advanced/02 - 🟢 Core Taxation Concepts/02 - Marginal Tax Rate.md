@@ -1,2 +1,0 @@
-# Marginal Tax Rate
-

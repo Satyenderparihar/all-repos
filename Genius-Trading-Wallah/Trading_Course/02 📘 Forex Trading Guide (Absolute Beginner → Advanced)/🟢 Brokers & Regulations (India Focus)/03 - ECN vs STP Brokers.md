@@ -1,2 +1,0 @@
-# ECN vs STP Brokers
-

@@ -1,2 +1,0 @@
-# Sovereign Gold Bonds
-

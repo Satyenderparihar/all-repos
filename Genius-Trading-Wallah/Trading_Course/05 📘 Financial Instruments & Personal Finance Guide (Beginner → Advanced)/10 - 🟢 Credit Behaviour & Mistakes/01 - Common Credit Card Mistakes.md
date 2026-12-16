@@ -1,2 +1,0 @@
-# Common Credit Card Mistakes
-

@@ -1,2 +1,0 @@
-@echo off
-powershell -NoProfile -ExecutionPolicy Bypass -Command "& { $d = (Get-ChildItem 'D:\Antigravity - Agent' -Directory | Where-Object { $_.Name -like '*Free Word to PDF*' } | Select-Object -First 1).FullName; Set-Location -LiteralPath $d; python gui_app.py }"

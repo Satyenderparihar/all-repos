@@ -1,2 +1,0 @@
-# Bull Trap & Bear Trap
-

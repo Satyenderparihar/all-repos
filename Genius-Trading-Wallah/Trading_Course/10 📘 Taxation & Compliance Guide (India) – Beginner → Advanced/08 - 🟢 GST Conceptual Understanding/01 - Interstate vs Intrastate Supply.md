@@ -1,2 +1,0 @@
-# Interstate vs Intrastate Supply
-

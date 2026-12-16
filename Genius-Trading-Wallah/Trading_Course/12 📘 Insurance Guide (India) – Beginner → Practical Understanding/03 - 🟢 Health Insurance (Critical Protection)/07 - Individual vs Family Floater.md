@@ -1,2 +1,0 @@
-# Individual vs Family Floater
-

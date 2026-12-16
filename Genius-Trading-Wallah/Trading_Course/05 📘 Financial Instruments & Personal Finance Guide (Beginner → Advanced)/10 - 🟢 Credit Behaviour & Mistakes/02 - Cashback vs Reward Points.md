@@ -1,2 +1,0 @@
-# Cashback vs Reward Points
-

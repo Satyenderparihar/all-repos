@@ -1,2 +1,0 @@
-# Debtors / Receivables Turnover Ratio
-

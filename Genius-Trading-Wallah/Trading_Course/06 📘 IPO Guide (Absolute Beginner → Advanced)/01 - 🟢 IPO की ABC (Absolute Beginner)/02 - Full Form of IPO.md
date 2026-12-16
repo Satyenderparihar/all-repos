@@ -1,2 +1,0 @@
-# Full Form of IPO
-

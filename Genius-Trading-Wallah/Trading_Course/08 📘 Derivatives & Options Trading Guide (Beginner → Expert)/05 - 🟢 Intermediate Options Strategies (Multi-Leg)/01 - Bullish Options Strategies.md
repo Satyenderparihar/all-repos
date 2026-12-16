@@ -1,2 +1,0 @@
-# Bullish Options Strategies
-

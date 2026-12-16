@@ -1,2 +1,0 @@
-# Maintain Payment Discipline
-

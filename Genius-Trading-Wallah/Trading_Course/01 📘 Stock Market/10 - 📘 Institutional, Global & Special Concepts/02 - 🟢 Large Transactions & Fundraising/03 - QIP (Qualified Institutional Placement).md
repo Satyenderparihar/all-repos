@@ -1,2 +1,0 @@
-# QIP (Qualified Institutional Placement)
-

@@ -1,2 +1,0 @@
-# Windfall Tax
-

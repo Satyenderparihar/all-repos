@@ -1,2 +1,0 @@
-# Binomial Options Pricing Model
-

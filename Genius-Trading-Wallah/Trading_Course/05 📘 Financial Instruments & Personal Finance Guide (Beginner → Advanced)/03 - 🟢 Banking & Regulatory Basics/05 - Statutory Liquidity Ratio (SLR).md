@@ -1,2 +1,0 @@
-# Statutory Liquidity Ratio (SLR)
-

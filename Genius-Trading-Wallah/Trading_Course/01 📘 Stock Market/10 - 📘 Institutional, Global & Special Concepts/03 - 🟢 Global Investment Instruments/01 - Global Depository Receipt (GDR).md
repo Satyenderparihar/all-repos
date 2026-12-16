@@ -1,2 +1,0 @@
-# Global Depository Receipt (GDR)
-

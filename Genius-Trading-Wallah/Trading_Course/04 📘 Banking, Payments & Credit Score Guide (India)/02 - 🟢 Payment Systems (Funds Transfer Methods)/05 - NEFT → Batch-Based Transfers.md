@@ -1,2 +1,0 @@
-# NEFT → Batch-Based Transfers
-

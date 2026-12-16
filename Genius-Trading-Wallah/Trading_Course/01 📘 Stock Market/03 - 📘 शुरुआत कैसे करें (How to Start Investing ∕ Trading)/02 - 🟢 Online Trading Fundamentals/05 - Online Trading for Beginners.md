@@ -1,2 +1,0 @@
-# Online Trading for Beginners
-

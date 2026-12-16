@@ -1,2 +1,0 @@
-# IPO for Beginners
-

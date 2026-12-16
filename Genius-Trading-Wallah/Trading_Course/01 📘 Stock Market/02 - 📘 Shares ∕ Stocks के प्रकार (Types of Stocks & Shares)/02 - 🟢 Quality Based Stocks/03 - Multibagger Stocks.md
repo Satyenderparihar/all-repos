@@ -1,2 +1,0 @@
-# Multibagger Stocks
-
