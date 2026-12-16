@@ -1,7 +1,0 @@
-id	text	gap
-01	Claude Code के लिए महीने के बीस डॉलर खर्च करना बंद करो।	0.4
-02	क्योंकि अब वही सेम Terminal Coding Setup आप DeepSeek के साथ बिलकुल फ्री में चला सकते हो।	0.5
-03	सबका ध्यान इधर, ये है Kilo Code — एक Open Source AI Coding Agent जो VS Code में चलता है।	0.5
-04	लेकिन सीक्रेट ट्रिक है Token Harbor और Numes, जहाँ से आपको मिलता है Anthropic Compatible Free API Endpoint।	0.6
-05	बस Settings में जाओ, Provider चुनो, अपना API Key पेस्ट करो, और मॉडल में सेट करो DeepSeek V4 Flash।	0.5
-06	अब ना कोई फाइव ऑवर रेट लिमिट, ना कोई क्रेडिट कार्ड, और अनलिमिटेड एजेंटिक कोडिंग सीधा आपके टर्मिनल में।	0.7
