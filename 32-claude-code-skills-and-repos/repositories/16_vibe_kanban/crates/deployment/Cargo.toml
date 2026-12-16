@@ -1,0 +1,27 @@
+[package]
+name = "deployment"
+version = "0.1.47"
+edition = "2024"
+
+[dependencies]
+db = { path = "../db" , version = "0.1.47" }
+utils = { path = "../utils" , version = "0.1.47" }
+git = { path = "../git" , version = "0.1.47" }
+services = { path = "../services" , version = "0.1.47" }
+worktree-manager = { path = "../worktree-manager" , version = "0.1.47" }
+executors = { path = "../executors" , version = "0.1.47" }
+async-trait = { workspace = true } 
+thiserror = { workspace = true } 
+anyhow = { workspace = true }
+relay-control = { path = "../relay-control" , version = "0.1.47" }
+relay-hosts = { path = "../relay-hosts" , version = "0.1.47" }
+trusted-key-auth = { path = "../trusted-key-auth" , version = "0.1.47" }
+client-info = { path = "../client-info" , version = "0.1.47" }
+remote-info = { path = "../remote-info" , version = "0.1.47" }
+preview-proxy = { path = "../preview-proxy" , version = "0.1.47" }
+tokio = { workspace = true }
+sqlx = "0.8.6"
+serde_json = { workspace = true }
+futures = "0.3.31"
+axum = { workspace = true }
+tokio-util = { version = "0.7" }
