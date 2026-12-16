@@ -1,0 +1,10 @@
+id	text	gap
+01	क्या आपकी app में ऐसे security holes छुपे हैं जो आपको आज तक दिखे ही नहीं?	0.3
+02	Normal scanners हज़ारों false alarms फेंकते हैं और असली vulnerabilities दब जाती हैं।	0.3
+03	लेकिन Cloudflare ने एक revolutionary 100% free AI security skill launch की है।	0.3
+04	यह आपके पूरे codebase को 6 distinct phases में deeply audit करती है।	0.3
+05	और इसका सबसे बड़ा secret weapon है: एक independent Adversarial Verifier Agent!	0.3
+06	मतलब किसी भी bug को report में डालने से पहले, दूसरा fresh agent उसे झूठा साबित करने पर उतर जाता है।	0.3
+07	सिर्फ वही critical vulnerabilities बचती हैं जो 100% real और exploitable हों।	0.3
+08	और audit खत्म होते ही पूरी detail REPORT.md और FINDINGS.json में ready मिलती है।	0.3
+09	Satyanarayan Studio में इसे सीधे चलाओ: python studio.py mob security!	0.5

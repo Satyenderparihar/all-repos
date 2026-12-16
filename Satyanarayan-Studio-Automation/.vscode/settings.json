@@ -1,0 +1,22 @@
+{
+    "workbench.sideBar.location": "left",
+    "workbench.layoutControl.enabled": true,
+    "workbench.layoutControl.type": "both",
+    "workbench.editor.showTabs": "multiple",
+    "workbench.activityBar.location": "default",
+    "workbench.panel.defaultLocation": "bottom",
+    "workbench.tree.indent": 16,
+    "workbench.tree.renderIndentGuides": "always",
+    "chat.editor.fontFamily": "default",
+    "chat.viewSessions.orientation": "stacked",
+    "chat.commandCenter.enabled": true,
+    "coderabbit.agentType": "Native",
+    "coderabbit.respectGitIgnore": true,
+    "coderabbit.completionNotifications": true,
+    "ralphLoop.maxIterations": 25,
+    "ralphLoop.taskFile": "docs/tasks/PRD.md",
+    "ralphLoop.progressFile": "docs/tasks/progress.txt",
+    "ralphLoop.enabledBackpressure": true,
+    "roo-cline.preventCompletionWithOpenTodos": true,
+    "roo-cline.commandExecutionTimeout": 60
+}

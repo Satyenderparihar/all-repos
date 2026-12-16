@@ -1,0 +1,24 @@
+{
+  "name": "roblox-viral-video-studio",
+  "version": "2.3.0",
+  "description": "Universal Roblox 3D Viral Storytelling Studio & Three.js Render Engine (v2.3.0): Live 5-Topic Trend Radar, Outlier Script Cloner & Remodifier, Multi-Platform TTS (Cartesia Sonic, ElevenLabs, ai33.pro/Fish Audio, Gemini Flash TTS, Sarvam, Edge-TTS), GPU/4GB-mobile Three.js 3D blocky renderer with squash-and-stretch physics & 12 extraordinary motion graphics, DeepX Google Flow 4s-6s automation, 33 SFX, -14 LUFS mix, strict validate/verify QA gates, and CTR launch kit.",
+  "author": {
+    "name": "Dipesh Kr Yadav / Blocky Shorts Universal"
+  },
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "shorts",
+    "tiktok",
+    "reels",
+    "roblox",
+    "animation",
+    "storytime",
+    "three.js",
+    "ffmpeg",
+    "trend-radar",
+    "script-cloner",
+    "google-flow",
+    "cartesia-tts"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "style": "sticker",
+  "aspect_ratio": "9:16",
+  "world": "Vibrant modern tech and smartphone studio explainer aesthetic",
+  "shots": [
+    {
+      "id": "shot_01_hook_phone_tv",
+      "subject": "Glowing smartphone transforming into a high-tech holographic broadcast television screen",
+      "action": "A glowing 3D-styled smartphone floating at center with vibrant live TV broadcast bars radiating outward",
+      "location": "Sleek dark gradient minimalist studio desk",
+      "camera": "85mm macro lens, straight-on front angle, subtle punch-in",
+      "lighting": "Chiaroscuro rim neon cyan and amber backlight",
+      "palette": "Deep indigo, vibrant cyan (#00F0FF), broadcast amber (#FFB800)",
+      "mood": "Curious, futuristic, magnetic hook",
+      "composition": "Subject centered in lower-mid third, ample negative space at top third for bold kinetic headline",
+      "details": "Antenna hologram emitting radio waves, live badge floating in air"
+    },
+    {
+      "id": "shot_02_expensive_bills_frustration",
+      "subject": "Frustrated cartoon tech enthusiast looking at flying expensive cable subscription bills",
+      "action": "Character holding wallet with dollar/rupee symbols floating away alongside subscription lock icons",
+      "location": "Dark moody tech room with red alarm warning tints",
+      "camera": "50mm prime, slightly low angle dynamic Dutch tilt",
+      "lighting": "Dramatic red warning light with cold blue fill",
+      "palette": "Crimson red (#FF3366), alert yellow, dark charcoal",
+      "mood": "Agitation, relatable pain point",
+      "composition": "Character on right side, left side clear for large animated X-marks and price counters",
+      "details": "Cancelled padlock emblems, crumpled bills floating in mid-air"
+    },
+    {
+      "id": "shot_03_globe_live_channels",
+      "subject": "3D luminous spinning Earth globe surrounded by floating broadcast television channel monitors",
+      "action": "Dozens of miniature curved broadcast screens orbiting the globe showing sports, news, and wildlife",
+      "location": "Deep cyber cosmos background with faint constellation grid",
+      "camera": "35mm wide lens, gentle orbital crane pan",
+      "lighting": "Bioluminescent green and electric cobalt blue edge glints",
+      "palette": "Electric cobalt blue, emerald green, deep space black",
+      "mood": "Wonder, boundless discovery, game-changer revelation",
+      "composition": "Globe in lower-center, arc of monitors leaving top and upper thirds open for step breakdown",
+      "details": "Satellite orbit trails, fiber optic glowing data streams"
+    },
+    {
+      "id": "shot_04_live_sports_stadium_pop",
+      "subject": "Vibrant sports stadium broadcast bursting directly out of smartphone screen",
+      "action": "Illuminated cricket bat, soccer ball, and live stadium floodlights popping out in 3D parallax",
+      "location": "Night stadium atmosphere with roaring crowd bokeh lights",
+      "camera": "70mm telephoto, low angle heroic push",
+      "lighting": "Blinding 4K stadium floodlight arrays with golden haze",
+      "palette": "Emerald turf green, stadium gold, midnight navy",
+      "mood": "High adrenaline, stadium excitement, high-value visual proof",
+      "composition": "Action bursting toward bottom right, top-left quadrant open for channel badges",
+      "details": "Crisp die-cut sticker outline on ball and bat, confetti particles"
+    },
+    {
+      "id": "shot_05_clean_browser_globe_search",
+      "subject": "Clean floating web browser address bar with TV Garden world interactive map interface",
+      "action": "Glowing cursor clicking on an interactive 3D country node, instantly launching crystal-clear stream",
+      "location": "Minimalist waxy tactile studio desk with soft warm lighting",
+      "camera": "35mm isometric top-down 45-degree angle",
+      "lighting": "Soft diffuse studio softbox with warm 3200K side accent",
+      "palette": "Clean cream paper, minimal slate gray, highlight neon orange (#FF6600)",
+      "mood": "Effortless, seamless, ultra-clear tutorial",
+      "composition": "Browser card centered with wide margins for step arrows and cursor indicators",
+      "details": "Zero login badge, instant play green button with dielectric glow"
+    },
+    {
+      "id": "shot_06_happy_viewer_couch_thumbsup",
+      "subject": "Delighted modern character comfortably streaming international HD channels on phone",
+      "action": "Character relaxing on a cozy modern sofa giving a confident thumbs-up while phone streams flawlessly",
+      "location": "Warm ambient living room with soft fairy lights in background",
+      "camera": "50mm eye-level portrait lens, gentle pull-back",
+      "lighting": "Warm golden hour interior ambient with screen glow on face",
+      "palette": "Warm terracotta, golden amber, soothing sage green",
+      "mood": "Triumph, satisfaction, viral sharing urge",
+      "composition": "Character centered, top third reserved for SAVE & SHARE call-to-action badges",
+      "details": "Bookmark icon floating with haptic sparkle rays, share arrow bounce"
+    }
+  ]
+}

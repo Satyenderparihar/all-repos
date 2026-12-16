@@ -1,0 +1,25 @@
+label	kind	file	at	dur	gain_db	fade_in	fade_out
+bed	loop	audio/music/documentary_and_history/ES_Desert Whispers - Tellsonic.mp3	0.0	all	-20	1.0	2.0
+intro_subdrop	one	audio/sfx/transition/b2_sub_drop_a.mp3	01		-16	0	0
+cut_02	one	audio/sfx/paper/b3_cutout_slide_a.mp3	फोन		-16	0	0
+cut_03	one	audio/sfx/paper/b3_cutout_slide_a.mp3	घंटे		-16	0	0
+cut_04	one	audio/sfx/paper/b3_cutout_slide_a.mp3	रील्स		-16	0	0
+trans_02	one	audio/sfx/transition/b4_riser_short_g.mp3	02		-18	0	0
+cut_06	one	audio/sfx/paper/b3_cutout_slide_a.mp3	न्यूरोलॉजिकल		-16	0	0
+cut_07	one	audio/sfx/paper/b3_cutout_slide_a.mp3	डोपामाइन		-16	0	0
+trans_03	one	audio/sfx/transition/b4_shimmer_g.mp3	03		-18	0	0
+cut_09	one	audio/sfx/paper/b3_cutout_slide_a.mp3	स्वाइप		-16	0	0
+stamp_10	one	audio/sfx/paper/b4_stamp_press_j.mp3	स्पाइक		-14	0	0
+trans_04	one	audio/sfx/transition/b4_sweep_up_h.mp3	04		-18	0	0
+cut_12	one	audio/sfx/paper/b3_cutout_slide_a.mp3	स्लॉट		-16	0	0
+cut_13	one	audio/sfx/paper/b3_cutout_slide_a.mp3	माइंड-ब्लोइंग।		-16	0	0
+stamp_14	one	audio/sfx/paper/b4_stamp_press_j.mp3	बोरिंग		-14	0	0
+trans_05	one	audio/sfx/transition/b4_riser_short_g.mp3	05		-18	0	0
+cut_16	one	audio/sfx/paper/b3_cutout_slide_a.mp3	गोल्डफिश		-16	0	0
+cut_17	one	audio/sfx/paper/b3_cutout_slide_a.mp3	छोटा		-16	0	0
+trans_06	one	audio/sfx/transition/b4_shimmer_g.mp3	06		-18	0	0
+cut_19	one	audio/sfx/paper/b3_cutout_slide_a.mp3	सुबह		-16	0	0
+stamp_20	one	audio/sfx/paper/b4_stamp_press_j.mp3	सीक्रेट		-14	0	0
+trans_07	one	audio/sfx/transition/b4_sweep_up_h.mp3	07		-18	0	0
+cut_22	one	audio/sfx/paper/b3_cutout_slide_a.mp3	फोकस		-16	0	0
+stamp_23	one	audio/sfx/paper/b4_stamp_press_j.mp3	दिन		-14	0	0

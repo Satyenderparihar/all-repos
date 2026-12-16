@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "drawio-generator": {
+      "command": "drawio-mcp",
+      "args": [],
+      "env": {},
+      "_description": "Volledig Draw.io diagram generatie: 310+ shape presets, auto-layout (Sugiyama/tree/grid/flowchart), smart edge routing, themes, containers/swimlanes, .drawio bestandsbeheer. Installatie: pip install drawio-mcp"
+    }
+  }
+}

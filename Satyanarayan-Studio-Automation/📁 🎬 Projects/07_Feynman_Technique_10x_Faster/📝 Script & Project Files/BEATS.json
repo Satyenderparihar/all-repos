@@ -1,0 +1,138 @@
+[
+ {
+  "name": "dd_thick_book_question",
+  "kind": "asset",
+  "line": "01",
+  "cue": "किताब",
+  "archetype": "document / treaty / ledger",
+  "size": null
+ },
+ {
+  "name": "dd_brain_maze_trap",
+  "kind": "asset",
+  "line": "02",
+  "cue": "भ्रम",
+  "archetype": "tool or machine",
+  "size": null
+ },
+ {
+  "name": "dd_richard_feynman_chalkboard",
+  "kind": "asset",
+  "line": "03",
+  "cue": "फाइनमैन",
+  "archetype": "a person in profession dress (officer, farmer, trader)",
+  "size": null
+ },
+ {
+  "name": "dd_lightbulb_magic_scroll",
+  "kind": "asset",
+  "line": "04",
+  "cue": "तकनीक",
+  "archetype": "symbol / flag",
+  "size": null
+ },
+ {
+  "name": "dd_rocket_speed_10x",
+  "kind": "asset",
+  "line": "05",
+  "cue": "तेजी",
+  "archetype": "tool or machine",
+  "size": null
+ },
+ {
+  "name": "dd_four_golden_rules",
+  "kind": "asset",
+  "line": "06",
+  "cue": "चार",
+  "archetype": "building / fort / factory",
+  "size": null
+ },
+ {
+  "name": "dd_blank_paper_fountain_pen",
+  "kind": "asset",
+  "line": "07",
+  "cue": "कागज",
+  "archetype": "document / treaty / ledger",
+  "size": null
+ },
+ {
+  "name": "dd_stickman_teaching_child",
+  "kind": "asset",
+  "line": "08",
+  "cue": "बच्चे",
+  "archetype": "a person in profession dress (officer, farmer, trader)",
+  "size": null
+ },
+ {
+  "name": "dd_red_pen_crossing_jargon",
+  "kind": "asset",
+  "line": "09",
+  "cue": "तकनीकी",
+  "archetype": "symbol / flag",
+  "size": null
+ },
+ {
+  "name": "dd_open_cage_freedom",
+  "kind": "asset",
+  "line": "10",
+  "cue": "सहारा",
+  "archetype": "animal",
+  "size": null
+ },
+ {
+  "name": "dd_magnifying_glass_gap",
+  "kind": "asset",
+  "line": "11",
+  "cue": "कमजोरी",
+  "archetype": "tool or machine",
+  "size": null
+ },
+ {
+  "name": "dd_reopening_source_book",
+  "kind": "asset",
+  "line": "12",
+  "cue": "किताब",
+  "archetype": "document / treaty / ledger",
+  "size": null
+ },
+ {
+  "name": "dd_storyteller_scroll_metaphor",
+  "kind": "asset",
+  "line": "13",
+  "cue": "कहानी",
+  "archetype": "symbol / flag",
+  "size": null
+ },
+ {
+  "name": "dd_heart_pump_analogy",
+  "kind": "asset",
+  "line": "14",
+  "cue": "पंप",
+  "archetype": "tool or machine",
+  "size": null
+ },
+ {
+  "name": "dd_golden_master_trophy",
+  "kind": "asset",
+  "line": "15",
+  "cue": "मास्टर",
+  "archetype": "building / fort / factory",
+  "size": null
+ },
+ {
+  "name": "dd_wise_owl_books",
+  "kind": "asset",
+  "line": "16",
+  "cue": "बुद्धिमान",
+  "archetype": "animal",
+  "size": null
+ },
+ {
+  "name": "dd_notepad_paper_airplane",
+  "kind": "asset",
+  "line": "17",
+  "cue": "पन्ना",
+  "archetype": "document / treaty / ledger",
+  "size": null
+ }
+]

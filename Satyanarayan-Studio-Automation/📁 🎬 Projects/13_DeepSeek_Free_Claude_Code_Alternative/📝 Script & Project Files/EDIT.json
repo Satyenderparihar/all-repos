@@ -1,0 +1,154 @@
+{
+  "style": "sticker",
+  "aspect": "9:16",
+  "fps": 30,
+  "captions": "auto",
+  "scenes": [
+    {
+      "at": "@01",
+      "bg": "bg_cyber_terminal",
+      "camera": "punch_in",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "CLAUDE CODE ALTERNATIVE // STOP PAYING $20/MO",
+          "design": "chip"
+        },
+        {
+          "type": "asset",
+          "name": "stk_claude_money_burn",
+          "at": "बीस",
+          "x": 0.5,
+          "y": 0.45,
+          "scale": 1.05
+        },
+        {
+          "type": "stamp",
+          "text": "STOP PAYING",
+          "at": "बंद",
+          "color": "#FF2A2A"
+        }
+      ]
+    },
+    {
+      "at": "@02",
+      "bg": "bg_cyber_terminal",
+      "camera": "drift",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "100% FREE SETUP // DEEPSEEK AGENT",
+          "design": "bracket"
+        },
+        {
+          "type": "asset",
+          "name": "stk_deepseek_whale",
+          "at": "DeepSeek",
+          "x": 0.5,
+          "y": 0.45,
+          "scale": 1.1
+        },
+        {
+          "type": "keyword",
+          "text": "100% FREE & UNLIMITED",
+          "at": "फ्री",
+          "box": "solid"
+        }
+      ]
+    },
+    {
+      "at": "@03",
+      "bg": "bg_cyber_terminal",
+      "camera": "push_in",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "VS CODE AGENT // KILO CODE",
+          "design": "bar"
+        },
+        {
+          "type": "asset",
+          "name": "card_kilo_interface",
+          "at": "Kilo",
+          "x": 0.5,
+          "y": 0.48,
+          "scale": 1.15
+        },
+        {
+          "type": "callout",
+          "text": "OPEN-SOURCE HARNESS",
+          "at": "Terminal"
+        }
+      ]
+    },
+    {
+      "at": "@04",
+      "bg": "bg_cyber_terminal",
+      "camera": "drift",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "THE FREE PROXY TRICK // TOKEN HARBOR & NUMES",
+          "design": "rule"
+        },
+        {
+          "type": "asset",
+          "name": "stk_tokenharbor_bridge",
+          "at": "Token",
+          "x": 0.5,
+          "y": 0.45,
+          "scale": 1.05
+        },
+        {
+          "type": "keyword",
+          "text": "ANTHROPIC_BASE_URL",
+          "at": "Endpoint",
+          "box": "neon"
+        }
+      ]
+    },
+    {
+      "at": "@05",
+      "bg": "bg_cyber_terminal",
+      "camera": "push_in",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "STEP-BY-STEP CONFIG // 1-MINUTE SETUP",
+          "design": "chip"
+        },
+        {
+          "type": "keyword",
+          "text": "MODEL: deepseek-v4.1-flash",
+          "at": "DeepSeek",
+          "box": "solid"
+        }
+      ]
+    },
+    {
+      "at": "@06",
+      "bg": "bg_cyber_terminal",
+      "camera": "slow_drift",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "ZERO LIMITS // INFINITE AGENTIC POWER",
+          "design": "bracket"
+        },
+        {
+          "type": "asset",
+          "name": "card_zero_cost_unlimited",
+          "at": "अनलिमिटेड",
+          "x": 0.5,
+          "y": 0.45,
+          "scale": 1.15
+        },
+        {
+          "type": "seal",
+          "text": "VERIFIED FREE",
+          "at": "अनलिमिटेड"
+        }
+      ]
+    }
+  ]
+}

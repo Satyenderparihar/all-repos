@@ -1,0 +1,565 @@
+{
+  "style": "box",
+  "aspect": "16:9",
+  "fps": 24,
+  "captions": "box",
+  "cue_lead": 0.08,
+  "highlight_words": [
+    "दिमाग",
+    "एनालिसिस",
+    "प्रीफ्रंटल",
+    "अमिग्डाला",
+    "झटका",
+    "तीस",
+    "सेकंड",
+    "एक्शन",
+    "पानी",
+    "खिड़की"
+  ],
+  "scenes": [
+    {
+      "at": "@01",
+      "bg": "bg_night_room",
+      "layout": "hero",
+      "camera": "drift",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "LATE NIGHT OVERTHINKING"
+        },
+        {
+          "type": "title",
+          "text": "दिमाग रुकने का *नाम नहीं ले रहा?*",
+          "at": "रात"
+        },
+        {
+          "type": "asset",
+          "name": "tactile_clock_2am",
+          "slot": "right",
+          "at": "दो"
+        },
+        {
+          "type": "keyword",
+          "text": "रात के 2:00 बजे",
+          "at": "बज",
+          "box": "pill"
+        },
+        {
+          "type": "lower_third",
+          "text": "NIGHT CYCLE",
+          "sub": "पूरा घर सो रहा है",
+          "slot": "lower",
+          "at": "घर"
+        }
+      ]
+    },
+    {
+      "at": "@02",
+      "bg": "dark",
+      "layout": "stat_hero",
+      "camera": "still",
+      "transition": "fade",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "THE OVERTHINKING TRAP"
+        },
+        {
+          "type": "title",
+          "text": "1 छोटी बात = *50 भयानक मुसीबतें*",
+          "at": "छोटी"
+        },
+        {
+          "type": "counter",
+          "from": 1,
+          "to": 50,
+          "suffix": " मुसीबतें",
+          "at": "पचास",
+          "slot": "title"
+        },
+        {
+          "type": "lower_third",
+          "text": "IMAGINARY THREATS",
+          "sub": "10 मिनट में 50 समस्याएं",
+          "slot": "lower",
+          "at": "भयानक"
+        }
+      ]
+    },
+    {
+      "at": "@03",
+      "bg": "dark",
+      "layout": "hero_r",
+      "camera": "still",
+      "transition": "slide",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "PSYCHOLOGY SAYS"
+        },
+        {
+          "type": "title",
+          "text": "ANALYSIS *PARALYSIS*",
+          "at": "एनालिसिस"
+        },
+        {
+          "type": "stamp",
+          "text": "ANALYSIS PARALYSIS",
+          "at": "पैरालिसिस",
+          "design": "rubber"
+        },
+        {
+          "type": "asset",
+          "name": "stamp_paralysis_box",
+          "slot": "left",
+          "at": "कहते"
+        }
+      ]
+    },
+    {
+      "at": "@04",
+      "bg": "bg_brain_neural_network",
+      "layout": "compare",
+      "camera": "drift",
+      "transition": "slide",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "NEUROSCIENCE OF OVERTHINKING"
+        },
+        {
+          "type": "title",
+          "text": "प्रीफ्रंटल कॉर्टेक्स *जाम हो जाता है*",
+          "at": "सोचते"
+        },
+        {
+          "type": "photo",
+          "src": "diagram_prefrontal_cortex",
+          "slot": "left",
+          "at": "हिस्सा",
+          "frame": "card"
+        },
+        {
+          "type": "lower_third",
+          "text": "PREFRONTAL CORTEX",
+          "sub": "सोचने वाला केंद्र // जाम",
+          "slot": "la",
+          "at": "प्रीफ्रंटल"
+        },
+        {
+          "type": "lower_third",
+          "text": "DECISION FATIGUE",
+          "sub": "ओवरलोड स्थिति",
+          "slot": "lb",
+          "at": "जाम"
+        }
+      ]
+    },
+    {
+      "at": "@05",
+      "bg": "dark",
+      "layout": "focus",
+      "camera": "push_in",
+      "transition": "fade",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "FEAR CIRCUIT HIJACK"
+        },
+        {
+          "type": "asset",
+          "name": "diagram_prefrontal_cortex",
+          "slot": "center",
+          "at": "डर"
+        },
+        {
+          "type": "keyword",
+          "text": "AMYGDALA HIJACK",
+          "at": "अमिग्डाला",
+          "slot": "l1",
+          "box": "neon"
+        },
+        {
+          "type": "stamp",
+          "text": "FEAR OVERLOAD",
+          "at": "हावी",
+          "design": "tab"
+        }
+      ]
+    },
+    {
+      "at": "@06",
+      "bg": "bg_minimal_desk_overhead",
+      "layout": "hero",
+      "camera": "drift",
+      "transition": "slide",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "THE NEUROSCIENCE CURE"
+        },
+        {
+          "type": "title",
+          "text": "सोचना बंद, *फिजिकल झटका* शुरू",
+          "at": "इलाज"
+        },
+        {
+          "type": "lower_third",
+          "text": "PHYSICAL RESET",
+          "sub": "विचारों से ध्यान हटाना",
+          "slot": "lower",
+          "at": "झटका"
+        }
+      ]
+    },
+    {
+      "at": "@07",
+      "bg": "dark",
+      "layout": "stat_hero",
+      "camera": "still",
+      "transition": "slide",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "THE GOLDEN FORMULA"
+        },
+        {
+          "type": "lower_third",
+          "text": "THE SECRET PROTOCOL",
+          "sub": "दिमाग का इमरजेंसी ब्रेक",
+          "at": "नाम"
+        },
+        {
+          "type": "counter",
+          "from": 0,
+          "to": 30,
+          "suffix": "s",
+          "at": "थर्टी",
+          "slot": "title"
+        },
+        {
+          "type": "lower_third",
+          "text": "THE 30-SECOND RULE",
+          "sub": "न्यूरोलॉजिकल रीसेट तकनीक",
+          "slot": "lower",
+          "at": "रूल"
+        }
+      ]
+    },
+    {
+      "at": "@08",
+      "bg": "bg_infinite_loop_corridor",
+      "layout": "product_card",
+      "camera": "drift",
+      "transition": "fade",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "STEP 0 // THE AWARENESS"
+        },
+        {
+          "type": "title",
+          "text": "नेगेटिव लूप में फंसते ही *30 सेकंड घड़ी*",
+          "at": "सीधा"
+        },
+        {
+          "type": "asset",
+          "name": "badge_30_second_rule",
+          "slot": "left",
+          "at": "लूप"
+        }
+      ]
+    },
+    {
+      "at": "@09",
+      "bg": "grid",
+      "layout": "hero",
+      "camera": "drift",
+      "transition": "slide",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "STEP 1 // NAME THE THOUGHT"
+        },
+        {
+          "type": "title",
+          "text": "विचार को *नाम दीजिए*",
+          "at": "पहले"
+        },
+        {
+          "type": "asset",
+          "name": "card_thought_label",
+          "slot": "right",
+          "at": "नाम"
+        },
+        {
+          "type": "stamp",
+          "text": "JUST A THOUGHT",
+          "at": "हकीकत",
+          "design": "tape"
+        },
+        {
+          "type": "keyword",
+          "text": "JUST A THOUGHT",
+          "at": "विचार",
+          "box": "pill"
+        }
+      ]
+    },
+    {
+      "at": "@10",
+      "bg": "bg_countdown_shadows",
+      "layout": "kpi_row",
+      "camera": "still",
+      "transition": "slide",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "STEP 2 // COUNTDOWN RESET"
+        },
+        {
+          "type": "title",
+          "text": "उल्टी गिनती: *5... 4... 3... 2... 1*",
+          "at": "गिनती"
+        },
+        {
+          "type": "lower_third",
+          "text": "COUNTDOWN",
+          "slot": "la"
+        },
+        {
+          "type": "lower_third",
+          "text": "FOCUS SHIFT",
+          "slot": "lb"
+        },
+        {
+          "type": "lower_third",
+          "text": "ACTION TRIGGER",
+          "slot": "lc"
+        },
+        {
+          "type": "counter",
+          "from": 5,
+          "to": 1,
+          "suffix": "",
+          "at": "पांच",
+          "slot": "a"
+        },
+        {
+          "type": "counter",
+          "from": 0,
+          "to": 3,
+          "suffix": "",
+          "at": "तीन",
+          "slot": "b"
+        },
+        {
+          "type": "counter",
+          "from": 0,
+          "to": 1,
+          "suffix": "",
+          "at": "एक",
+          "slot": "c"
+        }
+      ]
+    },
+    {
+      "at": "@11",
+      "bg": "dark",
+      "layout": "hero_r",
+      "camera": "push_in",
+      "transition": "slide",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "STEP 3 // TAKE ACTION NOW"
+        },
+        {
+          "type": "title",
+          "text": "अगले 30 सेकंड में *फिजिकल एक्शन*",
+          "at": "अगले"
+        },
+        {
+          "type": "asset",
+          "name": "icon_physical_action",
+          "slot": "left",
+          "at": "फिजिकल"
+        }
+      ]
+    },
+    {
+      "at": "@12",
+      "bg": "grid",
+      "layout": "numbered_list",
+      "camera": "still",
+      "transition": "slide",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "3 SIMPLE ACTIONS"
+        },
+        {
+          "type": "title",
+          "text": "तीन *आसान* कदम",
+          "at": "कुर्सी"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "text": "01   कुर्सी से तुरंत उठिए",
+              "at": "उठिए"
+            },
+            {
+              "text": "02   ठंडा पानी पीजिए",
+              "at": "पानी"
+            },
+            {
+              "text": "03   खिड़की खोलकर लंबी सांस लीजिए",
+              "at": "खिड़की"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "at": "@13",
+      "bg": "bg_sensory_nature_breeze",
+      "layout": "compare",
+      "camera": "drift",
+      "transition": "fade",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "THE SCIENTIFIC REASON"
+        },
+        {
+          "type": "title",
+          "text": "विचारों से *सेंसरी एक्सपीरियंस*",
+          "at": "शरीर"
+        },
+        {
+          "type": "photo",
+          "src": "icon_water_glass_ice",
+          "slot": "left",
+          "at": "ध्यान",
+          "frame": "card"
+        },
+        {
+          "type": "lower_third",
+          "text": "MENTAL LOOP",
+          "sub": "अति-सोच का जाल",
+          "slot": "la",
+          "at": "विचारों"
+        },
+        {
+          "type": "lower_third",
+          "text": "SENSORY EXPERIENCE",
+          "sub": "शरीर की वास्तविक अनुभूति",
+          "slot": "lb",
+          "at": "एक्सपीरियंस"
+        }
+      ]
+    },
+    {
+      "at": "@14",
+      "bg": "dark",
+      "layout": "hero_r",
+      "camera": "still",
+      "transition": "slide",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "THE RESULT"
+        },
+        {
+          "type": "title",
+          "text": "ओवरथिंकिंग लूप *तुरंत ध्वस्त*",
+          "at": "भयानक"
+        },
+        {
+          "type": "asset",
+          "name": "broken_chain_lock",
+          "slot": "left",
+          "at": "तुरंत"
+        },
+        {
+          "type": "stamp",
+          "text": "LOOP BROKEN",
+          "at": "टूट",
+          "design": "scrawl"
+        }
+      ]
+    },
+    {
+      "at": "@15",
+      "bg": "bg_solid_minimal_steps",
+      "layout": "hero",
+      "camera": "drift",
+      "transition": "fade",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "THE CORE TRUTH"
+        },
+        {
+          "type": "title",
+          "text": "सोचने से नहीं, *कदम उठाने से*",
+          "at": "सोचने"
+        },
+        {
+          "type": "lower_third",
+          "text": "ACTION OVER THOUGHT",
+          "sub": "कदम उठाने से हल",
+          "slot": "lower",
+          "at": "समस्या"
+        },
+        {
+          "type": "keyword",
+          "text": "ACTION OVER THOUGHT",
+          "at": "कदम",
+          "box": "pill"
+        }
+      ]
+    },
+    {
+      "at": "@16",
+      "bg": "dark",
+      "layout": "stat_hero",
+      "camera": "still",
+      "transition": "slide",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "REMEMBER THIS RULE"
+        },
+        {
+          "type": "title",
+          "text": "सिर्फ *तीस सेकंड*",
+          "at": "दिमाग"
+        },
+        {
+          "type": "lower_third",
+          "text": "FINAL TAKEAWAY",
+          "sub": "30 Seconds to Freedom",
+          "at": "खुद"
+        },
+        {
+          "type": "counter",
+          "from": 0,
+          "to": 30,
+          "suffix": "s",
+          "at": "तीस",
+          "slot": "title"
+        },
+        {
+          "type": "lower_third",
+          "text": "TAKE ACTION TODAY",
+          "sub": "Overthinking Cured",
+          "slot": "lower",
+          "at": "सेकंड"
+        }
+      ]
+    }
+  ]
+}

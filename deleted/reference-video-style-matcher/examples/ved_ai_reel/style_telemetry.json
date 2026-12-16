@@ -1,0 +1,74 @@
+{
+  "media": {
+    "filename": "reference_video.mp4",
+    "width": 1440,
+    "height": 2560,
+    "aspect_ratio": "9:16",
+    "fps": 30.0,
+    "duration_sec": 37.917,
+    "video_codec": "vp9",
+    "pixel_format": "yuv420p",
+    "has_audio": true,
+    "audio_codec": "aac",
+    "audio_sample_rate": 44100,
+    "audio_channels": 2,
+    "bitrate_kbps": 3121.6
+  },
+  "pacing": {
+    "method": "ffmpeg_scene_fallback",
+    "cut_count": 1,
+    "cuts_per_minute": 1.58,
+    "cut_timestamps_sec": [
+      37.467
+    ],
+    "first_cut_sec": 37.467,
+    "hook_3s_cuts": 0,
+    "hook_5s_cuts": 0,
+    "shot_count": 2,
+    "shot_min_sec": 0.45,
+    "shot_p25_sec": 9.704,
+    "shot_median_sec": 18.959,
+    "shot_mean_sec": 18.959,
+    "shot_p75_sec": 28.213,
+    "shot_max_sec": 37.467,
+    "opening_third_avg_shot_sec": 37.467,
+    "middle_third_avg_shot_sec": null,
+    "closing_third_avg_shot_sec": 0.45
+  },
+  "audio": {
+    "has_audio": true,
+    "integrated_lufs": -13.96,
+    "true_peak_db": -5.44,
+    "loudness_range_lu": 2.2,
+    "threshold_lu": -24.04,
+    "silence_events_gt_250ms": 0,
+    "total_silence_sec": 0,
+    "silence_ratio": 0.0
+  },
+  "color_and_framing": {
+    "avg_luma_0_255": 103.8,
+    "black_floor_p5": 22.7,
+    "highlight_p95": 223.5,
+    "contrast_p95_p5": 200.8,
+    "saturation_mean_0_255": 68.9,
+    "saturation_p90_0_255": 146.1,
+    "warmth_rb_ratio": 0.953,
+    "dominant_palette_hex": [
+      "#BAB4B3",
+      "#788195",
+      "#646576",
+      "#543B6B",
+      "#282022"
+    ],
+    "layout_hint": "full_bleed",
+    "face_detected_frames": 0,
+    "face_center_y_ratio": 0.42,
+    "face_height_ratio": 0.35,
+    "same_scene_jump_or_punch_cuts_sampled": 0,
+    "exported_frames_dir": "/data/user/0/com.termux/files/home/projects/reference_styles/ved_ai_style/frames"
+  },
+  "speech_cadence": {
+    "ok": false,
+    "skipped": true
+  }
+}

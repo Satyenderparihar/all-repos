@@ -1,0 +1,69 @@
+{
+  "version": "2.0.0",
+  "last_generated": "2026-11-13T11:27:21.269500",
+  "creator": "Satyanarayan Verma",
+  "studio": "Satyanarayan Studio Automation",
+  "root": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio",
+  "active_projects": {
+    "07_Feynman_Technique_10x_Faster": {
+      "path": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🎬 Projects/07_Feynman_Technique_10x_Faster",
+      "has_shots": true,
+      "has_lines": false,
+      "has_edit": true
+    },
+    "🎬 Kinetic Portfolio Showcase": {
+      "path": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🎬 Projects/🎬 Kinetic Portfolio Showcase",
+      "has_shots": false,
+      "has_lines": false,
+      "has_edit": false
+    },
+    "01_Overthinking_30s_Rule": {
+      "path": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🎬 Projects/01_Overthinking_30s_Rule",
+      "has_shots": false,
+      "has_lines": false,
+      "has_edit": false
+    },
+    "02_Placebo_Money": {
+      "path": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🎬 Projects/02_Placebo_Money",
+      "has_shots": false,
+      "has_lines": false,
+      "has_edit": false
+    },
+    "03_Compound_Rule": {
+      "path": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🎬 Projects/03_Compound_Rule",
+      "has_shots": false,
+      "has_lines": false,
+      "has_edit": false
+    },
+    "04_Dopamine_Trap": {
+      "path": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🎬 Projects/04_Dopamine_Trap",
+      "has_shots": false,
+      "has_lines": false,
+      "has_edit": false
+    },
+    "05_72_Hour_Rule_Japanese_Secret": {
+      "path": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🎬 Projects/05_72_Hour_Rule_Japanese_Secret",
+      "has_shots": false,
+      "has_lines": false,
+      "has_edit": false
+    },
+    "06_Binance_Scam_Exposed": {
+      "path": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 🎬 Projects/06_Binance_Scam_Exposed",
+      "has_shots": false,
+      "has_lines": false,
+      "has_edit": false
+    }
+  },
+  "counts": {
+    "projects": 8,
+    "native_skills": 34,
+    "extension_skills": 109
+  },
+  "critical_paths": {
+    "studio_py": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/studio.py",
+    "sync_py": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 ⚙️ Core Engine/📁 🔄 Sync & Workspace/satyanarayan_realtime_sync.py",
+    "organizer_py": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 ⚙️ Core Engine/📁 🔄 Sync & Workspace/satyanarayan_workspace_organizer.py",
+    "user_memory": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 💾 Persistent Memory/user_work_memory.json",
+    "persistent_memory": "/data/user/0/com.termux/files/home/projects/satyanarayan-mobile-studio/📁 💾 Persistent Memory"
+  }
+}

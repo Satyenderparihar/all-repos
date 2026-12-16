@@ -1,0 +1,11 @@
+{
+  "version_code": 131,
+  "version_name": "1.2.2",
+  "min_supported_version_code": 1,
+  "changelog": [
+    "Zero-Friction 1-Click Out-Of-The-Box: Auto-install Linux Ubuntu container on first launch with zero customer clicks",
+    "Pre-configured curl, ca-certificates, and PATH in Ubuntu container so Antigravity CLI (agy) works out of the box",
+    "Fixed autoLaunchServerIfReady for standalone com.antigraviity.studio package to auto-connect bridge and models immediately"
+  ],
+  "is_critical": true
+}

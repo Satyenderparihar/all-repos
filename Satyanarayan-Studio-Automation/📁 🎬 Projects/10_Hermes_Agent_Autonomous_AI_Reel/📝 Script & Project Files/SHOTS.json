@@ -1,0 +1,113 @@
+{
+  "style": "cinematic",
+  "aspect": "9:16",
+  "world": {
+    "era": "2026, Autonomous AI Era",
+    "location": "Digital Cyberspace & Neural Cluster",
+    "characters": {
+      "hermes": "Hermes: Glowing futuristic humanoid AI entity sculpted from crystalline glass and fiber-optic neural nodes, electric cyan and violet eyes, sleek chrome accents."
+    }
+  },
+  "shots": [
+    {
+      "name": "bg_shattered_ai",
+      "kind": "scene",
+      "subject": "Shattering smartphone screen displaying glitched chatbot icons surrounded by holographic neon shards",
+      "action": "A crack propagates across digital glass, revealing deep violet neural energy beneath",
+      "location": "Minimalist dark void",
+      "time": "Timeless",
+      "camera": {
+        "shot": "vertical close-up shot",
+        "lens": "35mm",
+        "angle": "eye-level",
+        "movement": "rapid punch-in"
+      },
+      "lighting": "Dramatic high-contrast chiaroscuro with violet rim light",
+      "palette": "Obsidian black, electric violet, crimson warning alerts",
+      "mood": "Tense, paradigm shift, urgent revelation",
+      "theme": "Obsolete chatbots are giving way to autonomous agents",
+      "composition": "Shattering phone in center, upper third empty for bold kinetic hook title",
+      "details": "Photorealistic glass physics, micro electrical arcs, 8k crisp texture"
+    },
+    {
+      "name": "bg_hermes_avatar",
+      "kind": "scene",
+      "subject": "Futuristic autonomous AI entity Hermes seated at a floating multi-screen command console",
+      "action": "Hermes effortlessly manipulates holographic nodes representing code, browser instances, and databases",
+      "location": "Crystalline neural data center",
+      "time": "Perpetual night",
+      "camera": {
+        "shot": "medium vertical portrait",
+        "lens": "50mm prime",
+        "angle": "subtle low-angle heroic perspective",
+        "movement": "gentle drift zoom"
+      },
+      "lighting": "Dual-tone cyan key light with deep indigo ambient fill",
+      "palette": "Deep navy, glowing cyan, metallic titanium",
+      "mood": "Omniscient, hyper-intelligent, authoritative",
+      "theme": "An AI that does not just respond, but acts and creates",
+      "composition": "Hermes in lower two thirds, top 30% clean dark space for feature labels",
+      "details": "Reflective floor tiles, floating particle bokeh, glowing fiber optic strands"
+    },
+    {
+      "name": "bg_instagram_autopilot",
+      "kind": "scene",
+      "subject": "3D isometric automation flowchart linking Instagram Reels, audio waveforms, video timelines, and direct messaging",
+      "action": "Pulsing light beams travel through workflow nodes, auto-generating and publishing content",
+      "location": "Dark glass workspace",
+      "time": "Real-time execution",
+      "camera": {
+        "shot": "isometric top-down perspective",
+        "lens": "85mm tilt-shift",
+        "angle": "45 degree high angle",
+        "movement": "slow diagonal sweep"
+      },
+      "lighting": "Neon edge lighting on frosted glass panels",
+      "palette": "Emerald green execution indicators, magenta Instagram gradient, charcoal base",
+      "mood": "Precision engineering, relentless efficiency",
+      "theme": "Full end-to-end hands-free content automation",
+      "composition": "Flowchart aligned along vertical axis, negative space on right for callout boxes",
+      "details": "Crisp vector node paths, glowing status badges, high-tech interface design"
+    },
+    {
+      "name": "bg_mcp_memory_vault",
+      "kind": "scene",
+      "subject": "Glowing neural memory vault displaying persistent skill modules and Model Context Protocol connections",
+      "action": "Skill modules slotting into an active processor, locking in permanently learned capabilities",
+      "location": "Core memory mainframe",
+      "time": "Continuous learning loop",
+      "camera": {
+        "shot": "vertical medium close-up",
+        "lens": "50mm macro",
+        "angle": "Dutch angle",
+        "movement": "whip pan settle"
+      },
+      "lighting": "Warm amber and electric blue contrasting pulses",
+      "palette": "Gold accents, dark slate, laser cyan",
+      "mood": "Cutting-edge architectural mastery",
+      "theme": "Permanent memory that never forgets user workflows",
+      "composition": "Core vault left-aligned, right side open for persistent memory bullet points",
+      "details": "Etched circuitry traces, glowing cache chips, holographic skill icons"
+    },
+    {
+      "name": "bg_terminal_loop_outro",
+      "kind": "scene",
+      "subject": "Sleek cybernetic command terminal displaying green code execution hermes run autonomous",
+      "action": "Terminal cursor blinking rhythmically, prompting the viewer to comment AGENT",
+      "location": "Developer workstation cockpit",
+      "time": "Late night build session",
+      "camera": {
+        "shot": "extreme close-up on monitor",
+        "lens": "24mm wide angle",
+        "angle": "eye-level",
+        "movement": "subtle pull-back"
+      },
+      "lighting": "Soft green phosphorus glow reflecting onto dark carbon fiber desk",
+      "palette": "Matrix phosphor green, matte black, stark white accents",
+      "mood": "Empowering, actionable, viral curiosity loop",
+      "theme": "Direct access to the future of AI automation",
+      "composition": "Terminal prompt centered, lower third reserved for follow button and CTA banner",
+      "details": "Authentic CLI output, syntax highlighting, subtle CRT scanlines"
+    }
+  ]
+}

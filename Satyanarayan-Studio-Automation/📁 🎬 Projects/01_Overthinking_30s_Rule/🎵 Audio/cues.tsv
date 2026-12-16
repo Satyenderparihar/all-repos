@@ -1,0 +1,37 @@
+label	kind	file	at	dur	gain_db	fade_in	fade_out
+bed	loop	audio/music/tech_and_corporate/tech_modern.mp3	0.0	all	-20	1.0	2.0
+intro_subdrop	one	audio/sfx/transition/b2_sub_drop_a.mp3	@01		-16	0	0
+cut_02	one	audio/sfx/paper/b3_cutout_slide_a.mp3	दो		-16	0	0
+trans_02	one	audio/sfx/transition/b4_riser_short_g.mp3	@02		-18	0	0
+counter_04	one	audio/sfx/ui/b5_odometer_roll_a.mp3	पचास		-16	0	0
+trans_03	one	audio/sfx/transition/b4_shimmer_g.mp3	@03		-18	0	0
+stamp_06	one	audio/sfx/paper/b4_stamp_press_j.mp3	पैरालिसिस		-14	0	0
+cut_07	one	audio/sfx/paper/b3_cutout_slide_a.mp3	कहते		-16	0	0
+trans_04	one	audio/sfx/transition/b4_sweep_up_h.mp3	@04		-18	0	0
+photo_09	one	audio/sfx/paper/b3_photo_drop_a.mp3	हिस्सा		-15	0	0
+trans_05	one	audio/sfx/transition/b4_riser_short_g.mp3	@05		-18	0	0
+cut_11	one	audio/sfx/paper/b3_cutout_slide_a.mp3	डर		-16	0	0
+stamp_12	one	audio/sfx/paper/b4_stamp_press_j.mp3	हावी		-14	0	0
+trans_06	one	audio/sfx/transition/b4_shimmer_g.mp3	@06		-18	0	0
+trans_07	one	audio/sfx/transition/b4_sweep_up_h.mp3	@07		-18	0	0
+counter_15	one	audio/sfx/ui/b5_odometer_roll_a.mp3	थर्टी		-16	0	0
+trans_08	one	audio/sfx/transition/b4_riser_short_g.mp3	@08		-18	0	0
+cut_17	one	audio/sfx/paper/b3_cutout_slide_a.mp3	लूप		-16	0	0
+trans_09	one	audio/sfx/transition/b4_shimmer_g.mp3	@09		-18	0	0
+cut_19	one	audio/sfx/paper/b3_cutout_slide_a.mp3	नाम		-16	0	0
+stamp_20	one	audio/sfx/paper/b4_stamp_press_j.mp3	हकीकत		-14	0	0
+trans_10	one	audio/sfx/transition/b4_sweep_up_h.mp3	@10		-18	0	0
+counter_22	one	audio/sfx/ui/b5_odometer_roll_a.mp3	पांच		-16	0	0
+counter_23	one	audio/sfx/ui/b5_odometer_roll_a.mp3	तीन		-16	0	0
+counter_24	one	audio/sfx/ui/b5_odometer_roll_a.mp3	एक		-16	0	0
+trans_11	one	audio/sfx/transition/b4_riser_short_g.mp3	@11		-18	0	0
+cut_26	one	audio/sfx/paper/b3_cutout_slide_a.mp3	फिजिकल		-16	0	0
+trans_12	one	audio/sfx/transition/b4_shimmer_g.mp3	@12		-18	0	0
+trans_13	one	audio/sfx/transition/b4_sweep_up_h.mp3	@13		-18	0	0
+photo_29	one	audio/sfx/paper/b3_photo_drop_a.mp3	ध्यान		-15	0	0
+trans_14	one	audio/sfx/transition/b4_riser_short_g.mp3	@14		-18	0	0
+cut_31	one	audio/sfx/paper/b3_cutout_slide_a.mp3	तुरंत		-16	0	0
+stamp_32	one	audio/sfx/paper/b4_stamp_press_j.mp3	टूट		-14	0	0
+trans_15	one	audio/sfx/transition/b4_shimmer_g.mp3	@15		-18	0	0
+trans_16	one	audio/sfx/transition/b4_sweep_up_h.mp3	@16		-18	0	0
+counter_35	one	audio/sfx/ui/b5_odometer_roll_a.mp3	तीस		-16	0	0

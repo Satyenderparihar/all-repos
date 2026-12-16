@@ -1,0 +1,19 @@
+{
+  "name": "32-claude-code-skills-and-repos",
+  "version": "1.0.0",
+  "description": "32 Essential Open-Source GitHub Repos & Agentic Skills for Claude Code & AI Coding Agents",
+  "main": "scripts/quick_install.py",
+  "scripts": {
+    "install:all": "bash install.sh",
+    "quick": "python scripts/quick_install.py"
+  },
+  "keywords": [
+    "claude-code",
+    "skills",
+    "mcp",
+    "agents",
+    "ai-coding"
+  ],
+  "author": "Satyanarayan Studio <Satyenderparihar>",
+  "license": "MIT"
+}

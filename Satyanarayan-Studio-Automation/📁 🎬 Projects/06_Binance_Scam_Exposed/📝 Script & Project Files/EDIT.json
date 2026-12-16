@@ -1,0 +1,462 @@
+{
+  "style": "scam",
+  "aspect": "16:9",
+  "fps": 24,
+  "captions": "box",
+  "cue_lead": 0.08,
+  "highlight_words": [
+    "क्रिप्टो",
+    "बाइनेंस",
+    "बैलेंस",
+    "ओटीपी",
+    "टू-फैक्टर",
+    "एक्सटेंशन",
+    "कुकीज",
+    "काउंटर",
+    "टोकन",
+    "वॉलेट",
+    "कोल्ड"
+  ],
+  "scenes": [
+    {
+      "at": "@01",
+      "bg": "sc_01_binance_vault",
+      "layout": "hero",
+      "camera": "punch_in",
+      "transition": "fade",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "CRYPTO INVESTIGATION // 2026"
+        },
+        {
+          "type": "title",
+          "text": "दुनिया का सबसे बड़ा *क्रिप्टो एक्सचेंज*",
+          "at": "क्रिप्टो"
+        },
+        {
+          "type": "keyword",
+          "text": "अरबों डॉलर का रिस्क",
+          "at": "डॉलर",
+          "box": "pill"
+        },
+        {
+          "type": "lower_third",
+          "text": "BINANCE ECOSYSTEM",
+          "sub": "करोड़ों यूज़र्स का भरोसा",
+          "slot": "lower",
+          "at": "जमा"
+        }
+      ]
+    },
+    {
+      "at": "@02",
+      "bg": "dark",
+      "layout": "hero_r",
+      "camera": "drift",
+      "transition": "slide",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "THE ZERO BALANCE NIGHTMARE"
+        },
+        {
+          "type": "title",
+          "text": "अकाउंट खोला और सारा *बैलेंस जीरो?*",
+          "at": "बैलेंस"
+        },
+        {
+          "type": "asset",
+          "name": "ct_02_zero_balance_phone",
+          "slot": "left",
+          "at": "सुबह"
+        },
+        {
+          "type": "stamp",
+          "text": "SCAM ALERT",
+          "slot": "stamp",
+          "at": "जीरो"
+        }
+      ]
+    },
+    {
+      "at": "@03",
+      "bg": "dark",
+      "layout": "hero",
+      "camera": "still",
+      "transition": "glitch",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "SILENT ATTACK VECTOR"
+        },
+        {
+          "type": "title",
+          "text": "न कोई OTP आया, *न कोई 2FA अलर्ट*",
+          "at": "अलर्ट"
+        },
+        {
+          "type": "asset",
+          "name": "ct_03_no_otp_alert",
+          "slot": "right",
+          "at": "फोन"
+        },
+        {
+          "type": "keyword",
+          "text": "2FA BYPASSED",
+          "at": "टू-फैक्टर",
+          "box": "neon"
+        }
+      ]
+    },
+    {
+      "at": "@04",
+      "bg": "sc_04_dark_interrogation",
+      "layout": "hero_r",
+      "camera": "punch_in",
+      "transition": "fade",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "THE BIG QUESTION"
+        },
+        {
+          "type": "title",
+          "text": "करोड़ों रुपये *एक झटके में गायब?*",
+          "at": "रुपये"
+        },
+        {
+          "type": "callout",
+          "text": "बिना पासवर्ड छुए अकाउंट खाली",
+          "slot": "label",
+          "at": "गायब"
+        }
+      ]
+    },
+    {
+      "at": "@05",
+      "bg": "dark",
+      "layout": "hero",
+      "camera": "drift",
+      "transition": "slide",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "CYBER FORENSICS REPORT"
+        },
+        {
+          "type": "title",
+          "text": "फॉरेंसिक जांच का *चौंकाने वाला सच*",
+          "at": "खुलासा"
+        },
+        {
+          "type": "asset",
+          "name": "ct_05_forensic_dossier",
+          "slot": "right",
+          "at": "जांच"
+        },
+        {
+          "type": "keyword",
+          "text": "CLASSIFIED REPORT",
+          "at": "क्रिप्टो",
+          "box": "label"
+        }
+      ]
+    },
+    {
+      "at": "@06",
+      "bg": "sc_06_secure_server",
+      "layout": "hero_r",
+      "camera": "still",
+      "transition": "wipe",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "EXCHANGE SECURITY STATUS"
+        },
+        {
+          "type": "title",
+          "text": "बाइनेंस का मेन सर्वर *पूरी तरह सुरक्षित*",
+          "at": "सर्वर"
+        },
+        {
+          "type": "callout",
+          "text": "पासवर्ड या सर्वर हैक नहीं हुआ",
+          "slot": "label",
+          "at": "पासवर्ड"
+        }
+      ]
+    },
+    {
+      "at": "@07",
+      "bg": "dark",
+      "layout": "hero",
+      "camera": "punch_in",
+      "transition": "glitch",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "THE TROJAN HORSE"
+        },
+        {
+          "type": "title",
+          "text": "असली हथियार: *मलेशियस क्रोम एक्सटेंशन*",
+          "at": "एक्सटेंशन"
+        },
+        {
+          "type": "asset",
+          "name": "ct_07_malicious_plugin",
+          "slot": "right",
+          "at": "क्रोम"
+        },
+        {
+          "type": "keyword",
+          "text": "MALICIOUS EXTENSION",
+          "at": "शिकार",
+          "box": "neon"
+        }
+      ]
+    },
+    {
+      "at": "@08",
+      "bg": "sc_08_hacker_terminal",
+      "layout": "hero_r",
+      "camera": "drift",
+      "transition": "fade",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "SESSION HIJACKING"
+        },
+        {
+          "type": "title",
+          "text": "वेब कुकीज और *एक्टिव सेशन चोरी*",
+          "at": "कुकीज"
+        },
+        {
+          "type": "callout",
+          "text": "ब्राउज़र से लाइव ऑथेंटिकेशन टोकन लीक",
+          "slot": "label",
+          "at": "डेटा"
+        }
+      ]
+    },
+    {
+      "at": "@09",
+      "bg": "sc_09_counter_trading",
+      "layout": "hero",
+      "camera": "punch_in",
+      "transition": "slide",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "THE COUNTER-TRADING ATTACK"
+        },
+        {
+          "type": "title",
+          "text": "काउंटर ट्रेडिंग का *खतरनाक खेल*",
+          "at": "खेल"
+        },
+        {
+          "type": "keyword",
+          "text": "ALGORITHMIC LIQUIDATION",
+          "at": "काउंटर",
+          "box": "pill"
+        }
+      ]
+    },
+    {
+      "at": "@10",
+      "bg": "dark",
+      "layout": "hero_r",
+      "camera": "still",
+      "transition": "glitch",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "HOW 2FA WAS AVOIDED"
+        },
+        {
+          "type": "title",
+          "text": "सीधे विड्रॉल पर *अलर्ट आ जाता*",
+          "at": "विड्रॉल"
+        },
+        {
+          "type": "asset",
+          "name": "ct_10_bypass_alert",
+          "slot": "left",
+          "at": "सीधे"
+        },
+        {
+          "type": "stamp",
+          "text": "FRAUD DETECTED",
+          "slot": "stamp",
+          "at": "जाता"
+        }
+      ]
+    },
+    {
+      "at": "@11",
+      "bg": "dark",
+      "layout": "hero",
+      "camera": "drift",
+      "transition": "slide",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "THE PUMP AND DUMP ILLUSION"
+        },
+        {
+          "type": "title",
+          "text": "फर्जी टोकन में असली डॉलर की *ऊंची खरीद*",
+          "at": "टोकन"
+        },
+        {
+          "type": "asset",
+          "name": "ct_11_worthless_token",
+          "slot": "right",
+          "at": "फर्जी"
+        },
+        {
+          "type": "keyword",
+          "text": "LOW LIQUIDITY TRAP",
+          "at": "लिक्विडिटी",
+          "box": "neon"
+        }
+      ]
+    },
+    {
+      "at": "@12",
+      "bg": "sc_12_offshore_drain",
+      "layout": "hero_r",
+      "camera": "punch_in",
+      "transition": "fade",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "OFFSHORE CASH DRAIN"
+        },
+        {
+          "type": "title",
+          "text": "सारा पैसा *ऑफशोर वॉलेट्स में समेटा*",
+          "at": "पैसा"
+        },
+        {
+          "type": "callout",
+          "text": "हैकर्स ने तुरंत अपने टोकन बेच दिए",
+          "slot": "label",
+          "at": "टोकन्स"
+        }
+      ]
+    },
+    {
+      "at": "@13",
+      "bg": "sc_13_victim_shock",
+      "layout": "hero",
+      "camera": "drift",
+      "transition": "fade",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "30 SECONDS OF TERROR"
+        },
+        {
+          "type": "title",
+          "text": "सिर्फ 30 सेकंड में *पूरी लाइफ सेविंग्स ड्रेन*",
+          "at": "सेकंड"
+        },
+        {
+          "type": "callout",
+          "text": "लाइव स्क्रीन पर बैलेंस खाली होते दिखा",
+          "slot": "label",
+          "at": "सेविंग्स"
+        }
+      ]
+    },
+    {
+      "at": "@14",
+      "bg": "sc_14_exchange_reality",
+      "layout": "hero_r",
+      "camera": "still",
+      "transition": "wipe",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "THE HARSH REALITY"
+        },
+        {
+          "type": "title",
+          "text": "इंटरनेट और क्रिप्टो का *एक कड़वा सच*",
+          "at": "सच"
+        },
+        {
+          "type": "callout",
+          "text": "कोई भी सेंट्रलाइज्ड एक्सचेंज 100% सुरक्षित नहीं",
+          "slot": "label",
+          "at": "एक्सचेंज"
+        }
+      ]
+    },
+    {
+      "at": "@15",
+      "bg": "dark",
+      "layout": "hero",
+      "camera": "punch_in",
+      "transition": "slide",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "THE GOLDEN RULE"
+        },
+        {
+          "type": "title",
+          "text": "Not Your Keys, *Not Your Coins*",
+          "at": "वॉलेट"
+        },
+        {
+          "type": "asset",
+          "name": "ct_15_ledger_hardware_wallet",
+          "slot": "right",
+          "at": "हार्डवेयर"
+        },
+        {
+          "type": "keyword",
+          "text": "COLD STORAGE",
+          "at": "कॉइन्स",
+          "box": "neon"
+        }
+      ]
+    },
+    {
+      "at": "@16",
+      "bg": "dark",
+      "layout": "hero_r",
+      "camera": "drift",
+      "transition": "fade",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "FINAL DEFENSE ADVISORY"
+        },
+        {
+          "type": "title",
+          "text": "अज्ञात एक्सटेंशन हटाएं, *कोल्ड स्टोरेज अपनाएं*",
+          "at": "कोल्ड"
+        },
+        {
+          "type": "asset",
+          "name": "ct_16_cyber_defense_shield",
+          "slot": "left",
+          "at": "हटाएं"
+        },
+        {
+          "type": "lower_third",
+          "text": "STAY SAFE ONLINE",
+          "sub": "सुरक्षित रहें, जागरूक रहें",
+          "slot": "lower",
+          "at": "सुरक्षित"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+name: Satyanarayan Studio — Autonomous Auto-Sync & Health Engine
+
+on:
+  push:
+    branches: [ main ]
+  schedule:
+    # Daily at 06:00 AM UTC (11:30 AM IST)
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  auto-sync-and-organize:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 📥 Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: 🐍 Set up Python 3.10
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+          cache: 'pip'
+
+      - name: 📦 Install Core Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+
+      - name: 🔍 Run Mobile Bullet Doctor (Syntax & Schema Health Check)
+        run: |
+          python studio.py mob doctor
+
+      - name: 🧠 Refresh State Cache & Memory
+        run: |
+          python studio.py cache
+
+      - name: 📁 Enforce Folder-Wise Clean Root Architecture
+        run: |
+          python -c "
+          import os, shutil
+          from pathlib import Path
+          
+          ALLOWED_ROOT = {'studio.py', 'README.md', 'AGENTS.md', 'CLAUDE.md', 'GEMINI.md', '.gitignore', '.studio_cache.json'}
+          root = Path('.')
+          loose_py = [f for f in root.glob('*.py') if f.name not in ALLOWED_ROOT]
+          if loose_py:
+              print(f'Detected {len(loose_py)} loose scripts at root. Auto-moving to Core Engine...')
+              target = root / '📁 ⚙️ Core Engine' / '📁 🔄 Sync & Workspace'
+              target.mkdir(parents=True, exist_ok=True)
+              for f in loose_py:
+                  shutil.move(str(f), str(target / f.name))
+          "
+
+      - name: 🚀 Auto-Commit & Push Changes (If Any)
+        run: |
+          git config --global user.name "Satyanarayan Studio Autopilot"
+          git config --global user.email "bot@satyanarayan-studio.local"
+          if [ -n "$(git status --porcelain)" ]; then
+            git add -A
+            git commit -m "chore(autopilot): Autonomous GitHub state refresh and architecture alignment [skip ci]"
+            git push origin main
+            echo "✅ Changes automatically committed and pushed to GitHub main!"
+          else
+            echo "✅ 100% Clean: Repository is fully synchronized and organized."
+          fi

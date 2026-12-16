@@ -1,0 +1,21 @@
+{
+  "name": "reference-video-style-matcher",
+  "version": "1.0.0",
+  "description": "Reverse-engineer any reference video into standalone reusable AI Video Style Template Skills & 1-click automatic editor",
+  "main": "scripts/auto_video_editor.py",
+  "scripts": {
+    "analyze": "python scripts/analyze_reference.py",
+    "build-style": "python scripts/build_style_skill.py",
+    "edit": "python scripts/auto_video_editor.py"
+  },
+  "keywords": [
+    "video-editing",
+    "ai",
+    "skills",
+    "style-matcher",
+    "ffmpeg",
+    "hyperframes"
+  ],
+  "author": "Satyanarayan Verma <Satyenderparihar>",
+  "license": "MIT"
+}

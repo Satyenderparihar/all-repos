@@ -1,0 +1,10 @@
+{
+  "phase": "recon",
+  "completed_criteria": [],
+  "pending_criteria": [],
+  "files_touched": [],
+  "known_failures": [],
+  "last_successful_action": null,
+  "next_action": null,
+  "last_updated": "2026-11-30T11:36:20.152762+00:00"
+}

@@ -1,0 +1,31 @@
+# Sources (all MIT licensed, copied with credit)
+
+- Albisourous/mrbeast-thumbnail-skill: MrBeast-style rules, workflow, scripts
+- yoanbernabeu/NanoThumbnail: prompt craft, critique checklist, edit commands
+- Lovedevandgames/youtube-thumbnail-studio: click psychology, prompt template, brief template
+- Jakeschincariol/youtube-agent-skill: yt-package, yt-viral
+- sergebulaev/youtube-skills: yt-thumbnail-brief, yt-title-optimizer, yt-hook-scripter
+- deeployCO/youtube-seo-skills: youtube-seo-thumbnail
+- AgriciDaniel/claude-youtube: CTR guide, thumbnail sub-skill
+- adityaarsharma/youtube-marketing-skills: A/B briefs with brand config, CTR benchmarks
+- own synthesis: unique-click-playbook.md (built from the files above)
+- user-supplied MrBeast channel screenshot: teardown in mrbeast-teardown-and-natural-photo.md
+- yoanbernabeu/NanoThumbnail styles.ts: 14 type presets in type-presets.md
+- own synthesis: every-type-playbook.md
+- aabrole/claude-video-thumbnail-skill: four-concepts-style-guide.md
+- rediumvex/viral-hooks-skill: viral-hooks-100.md
+- Jakeschincariol/youtube-agent-skill: scripts/title.py, scripts/hookscore.py, scripts/hooks.json, yt-script.md
+- adityaarsharma/youtube-marketing-skills: shorts-thumbnail-and-hooks.md
+- charlesdove977/ez-thumb (MIT): ez-*.md frameworks (Four Cs, creator consensus from 5 top thumbnail videos, curiosity levers, checklist)
+- holy-templar/thumbnail-machine (MIT): tm-formats.md, tm-10-styles.md
+- fonts in scripts/fonts: Anton, Bebas Neue, Mukta, Hind from google/fonts (SIL OFL; license texts included)
+- lukietee/HTCCResearch (no license; summarized only, not copied): research-evidence.md
+- maciejdzierzek/nano-banana-prompt-generator (MIT): nano-banana-prompt-guide.md and example files
+- own synthesis (v2 upgrade): unique-best-engine.md, niche-concept-bank.md, anti-ai-look-and-polish.md, india-hinglish-levers.md, scripts/audit.py
+- public guidance summarised in own words (no text copied): vidIQ "Are AI Thumbnail Makers Destroying YouTube?" (sameness, three Cs, anti-trend options, stranger test); Upstream "Open mouths and YouTube thumbnails" (open-mouth fatigue, natural expressions, faces about +36% in a 2025 study, test caveats for small channels); vidIQ "YouTube Thumbnail Design Tips 2026" (single focal point, consistency, 2 MB limit)
+- research-2026-findings.md: own summary of vidIQ research (500 breakout thumbnails, June 2026), SEJ and ThumbnailTest on Test & compare, Creator Handbook and Creative Bloq on MrBeast's closed-mouth test, VidGrow (low confidence). Links inside the file.
+- research-2026-findings.md round 2: OverseerOS (title vs thumbnail text), RelevantAudience and OutlierKit (Shorts, July 2026 changes), ShortsFast (AI disclosure, secondary), Joyspace and Grow Creator (low confidence). Links inside the file.
+- own synthesis (v2.3): thumbnail-text-mastery.md, scripts/textcraft.py, scripts/text_variants.py, upgraded scripts/thumbnail.py (styles, hero word, badge-safe placement); numbers from vidIQ 500-breakout study and OverseerOS title-vs-text study (see research-2026-findings.md)
+- own synthesis (v3): simple-prompt-and-viral-score.md and scripts/promptcheck.py, built from mrbeast-teardown-and-natural-photo.md, unique-best-engine.md, research-2026-findings.md and thumbnail-text-mastery.md (numbers keep their confidence tags; Viral Chance is a judgment score, not a measured CTR)
+- user-supplied reference thumbnails (style-examples/): used as style references for v4 modern text only; not our work, do not republish. Poppins Bold (SIL OFL, license text in scripts/fonts). own synthesis (v4): modern-text-styles.md, box style, label badge, subject_mask.py
+- Reel cover prompt: adapted from the user's own PDF 'Master Prompt Create By Anuj Rathore' (REEL COVER PROMPT section).

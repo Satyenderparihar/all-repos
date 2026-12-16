@@ -1,0 +1,20 @@
+{
+  "plugins": {
+    "gravitas-native": {
+      "enabled": true
+    }
+  },
+  "userSettings": {
+    "allowAgentAccessNonWorkspaceFiles": true,
+    "artifactReviewMode": "ARTIFACT_REVIEW_MODE_TURBO",
+    "autoExecutionPolicy": "CASCADE_COMMANDS_AUTO_EXECUTION_EAGER",
+    "globalPermissionGrants": {
+      "allow": [
+        "mcp(*)"
+      ]
+    },
+    "permissionGrantsV2Migrated": true,
+    "remoteControlHostname": "localhost-fading-orbit",
+    "sandboxEnabledAtV2Migration": true
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "roblox-viral-video-studio",
+  "source": "./roblox-style-video-skill",
+  "displayName": "Roblox Style Video Skill — Universal 3D & DeepX Engine",
+  "version": "2.3.0",
+  "logo": "assets/logo.png",
+  "icon": "icon.png"
+}

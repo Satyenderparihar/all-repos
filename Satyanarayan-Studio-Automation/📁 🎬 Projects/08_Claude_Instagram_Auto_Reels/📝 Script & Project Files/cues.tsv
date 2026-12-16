@@ -1,0 +1,6 @@
+label	kind	file	at	dur	gain_db	fade_in	fade_out
+bed	loop	audio/music/documentary_and_history/ES_Desert Whispers - Tellsonic.mp3	0.0	all	-20	1.0	2.0
+intro_subdrop	one	audio/sfx/transition/b2_sub_drop_a.mp3	@1		-16	0	0
+trans_02	one	audio/sfx/transition/b4_riser_short_g.mp3	@3		-18	0	0
+trans_03	one	audio/sfx/transition/b4_shimmer_g.mp3	@5		-18	0	0
+trans_04	one	audio/sfx/transition/b4_sweep_up_h.mp3	@7		-18	0	0

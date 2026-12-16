@@ -1,0 +1,342 @@
+{
+  "style": "scam",
+  "aspect": "16:9",
+  "world": {
+    "era": "contemporary 2026",
+    "location": "crypto exchange headquarters, forensic cybersecurity lab, dark trading terminal",
+    "characters": {
+      "victim": "distressed young cryptocurrency investor looking at computer screen in disbelief",
+      "hacker": "anonymous cyber criminal in shadowy room with multi-monitor surveillance terminal"
+    }
+  },
+  "shots": [
+    {
+      "name": "sc_01_binance_vault",
+      "kind": "scene",
+      "line": "01",
+      "cue": "क्रिप्टो",
+      "size": "wide",
+      "archetype": "cyber crime environment",
+      "subject": "massive cryptocurrency exchange data center with rows of high-tech servers and glowing amber crypto tickers",
+      "action": "pulsing server racks under dramatic low-key neon lighting",
+      "location": "high-security server vault",
+      "time": "night",
+      "camera": {
+        "shot": "wide shot",
+        "lens": "24mm",
+        "angle": "low angle looking up",
+        "movement": "slow push in"
+      },
+      "lighting": "moody dark cyber slate with amber yellow and cool cyan LED glow",
+      "palette": "dark slate, Binance amber gold #F3BA2F, deep charcoal",
+      "mood": "colossal financial power and technological scale",
+      "theme": "the illusion of absolute digital security",
+      "composition": "wide central aisle with server racks, dark negative space in top center for headline",
+      "focal": "the glowing server indicators and floating crypto market ticker lines",
+      "hook": "scale of billions in digital wealth"
+    },
+    {
+      "name": "ct_02_zero_balance_phone",
+      "kind": "asset",
+      "line": "02",
+      "cue": "बैलेंस",
+      "archetype": "investigative forensic artifact",
+      "subject": "modern sleek smartphone displaying crypto exchange app with red zero balance ₹0.00 and urgent warning alert banner",
+      "material": "dark matte titanium frame, bright OLED glass screen",
+      "view": "front isometric angle",
+      "condition": "freshly activated screen displaying critical zero balance",
+      "details": [
+        "bold red ₹0.00 portfolio balance indicator",
+        "pulsing exclamation triangle warning icon",
+        "crisp razor sharp cutout edges on pure magenta"
+      ]
+    },
+    {
+      "name": "ct_03_no_otp_alert",
+      "kind": "asset",
+      "line": "03",
+      "cue": "फोन",
+      "archetype": "suspicious cyber evidence",
+      "subject": "smartphone lockscreen showing zero notification alerts, crossed-out SMS icon and bypassed 2FA two-factor lock icon",
+      "material": "translucent holographic glass widget with neon security icons",
+      "view": "straight-on graphic badge view",
+      "condition": "clean cyber forensic graphic badge",
+      "details": [
+        "red crossed-out padlock and SMS envelope icon",
+        "zero unread notification badge",
+        "forensic bypass warning indicator"
+      ]
+    },
+    {
+      "name": "sc_04_dark_interrogation",
+      "kind": "scene",
+      "line": "04",
+      "cue": "रुपये",
+      "size": "medium",
+      "archetype": "investigative documentary desk",
+      "subject": "cyber crime investigator desk under a single harsh overhead conical lamp",
+      "action": "empty bank accounts and red-circled transaction charts illuminated on wooden desk",
+      "location": "dimly lit investigation office",
+      "time": "night",
+      "camera": {
+        "shot": "medium shot",
+        "lens": "35mm",
+        "angle": "high angle looking down at desk",
+        "movement": "slow downward crane drift"
+      },
+      "lighting": "intense stark chiaroscuro pool of light in deep surrounding shadows",
+      "palette": "deep obsidian charcoal, warm incandescent desk glow, red ink markings",
+      "mood": "forensic tension, unresolved mystery, vanishing money",
+      "theme": "how did millions disappear without a trace",
+      "composition": "desk centered in light beam with deep dark borders for titles",
+      "focal": "the red-circled transaction ledger in the light pool",
+      "hook": "unexplained loss of life savings"
+    },
+    {
+      "name": "ct_05_forensic_dossier",
+      "kind": "asset",
+      "line": "05",
+      "cue": "खुलासा",
+      "archetype": "investigative classified dossier",
+      "subject": "thick manila forensic file folder stamped TOP SECRET CYBER CRIME INVESTIGATION with red wax seal and paperclips",
+      "material": "weathered manila cardstock, metal brass binder clips, red ink stamps",
+      "view": "three-quarter perspective angle",
+      "condition": "evidence case file with documents peeking out",
+      "details": [
+        "bold red TOP SECRET and EVIDENCE stamps",
+        "interleaved printed digital forensics logs",
+        "tactile paper texture with sharp die-cut outlines"
+      ]
+    },
+    {
+      "name": "sc_06_secure_server",
+      "kind": "scene",
+      "line": "06",
+      "cue": "सर्वर",
+      "size": "close",
+      "archetype": "high-tech security facility",
+      "subject": "impenetrable high-security mainframe server rack enclosed behind biometric steel cage and green laser scanners",
+      "action": "unbroken security barriers showing the exchange server was never breached",
+      "location": "tier-4 secure banking datacenter",
+      "time": "night",
+      "camera": {
+        "shot": "close-up shot",
+        "lens": "50mm macro",
+        "angle": "eye-level straight on",
+        "movement": "slow horizontal pan"
+      },
+      "lighting": "cool electric blue security floodlight, green laser tripwire beams",
+      "palette": "steel grey, midnight blue, electric security green",
+      "mood": "fortified, impenetrable, military-grade architecture",
+      "theme": "the vault was locked, but the backdoor was wide open",
+      "composition": "heavy steel grid centered in foreground with dark empty space on the left for text overlay",
+      "focal": "the green laser scanner across the steel cage lock",
+      "hook": "the exchange servers were completely intact"
+    },
+    {
+      "name": "ct_07_malicious_plugin",
+      "kind": "asset",
+      "line": "07",
+      "cue": "एक्सटेंशन",
+      "archetype": "malicious cyber artifact",
+      "subject": "glowing web browser extension puzzle piece icon infected with creeping red cyber virus veins and malicious code tentacles",
+      "material": "glossy cyber acrylic puzzle block with neon red circuit lines",
+      "view": "isometric floating 3D badge",
+      "condition": "weaponized browser extension artifact",
+      "details": [
+        "browser plugin jigsaw icon",
+        "creeping red bio-digital circuit corruption",
+        "sharp contrast cutout edges on pure magenta"
+      ]
+    },
+    {
+      "name": "sc_08_hacker_terminal",
+      "kind": "scene",
+      "line": "08",
+      "cue": "ब्राउज़र",
+      "size": "medium",
+      "archetype": "cyber hacker workstation",
+      "subject": "hooded hacker in dark room watching multi-monitor displays streaming stolen web session cookies and active login tokens",
+      "action": "intercepted authentication tokens and crypto API keys scrolling in green and red code",
+      "location": "dark cyber operating bunker",
+      "time": "night",
+      "camera": {
+        "shot": "medium over-the-shoulder shot",
+        "lens": "35mm anamorphic",
+        "angle": "Dutch tilt angle",
+        "movement": "fast subtle push in"
+      },
+      "lighting": "harsh blue and green terminal screen reflections on hacker's hoodie and dark desk",
+      "palette": "terminal black, phosphor green #00FF66, alert crimson",
+      "mood": "stealthy predatory intrusion, unseen digital theft",
+      "theme": "stolen session cookies bypassing all passwords",
+      "composition": "hacker silhouette on right, glowing monitors filling left and center",
+      "focal": "the cascading intercepted token data on the main display",
+      "hook": "silent theft without touching the password"
+    },
+    {
+      "name": "sc_09_counter_trading",
+      "kind": "scene",
+      "line": "09",
+      "cue": "खेल",
+      "size": "detail",
+      "archetype": "market manipulation display",
+      "subject": "macro view of high-frequency cryptocurrency order book and candlestick chart showing sudden catastrophic red wick collapse",
+      "action": "automated bot algorithms executing split-second counter-trades to siphon liquidity",
+      "location": "crypto exchange trading interface",
+      "time": "night",
+      "camera": {
+        "shot": "macro detail shot",
+        "lens": "85mm macro lens",
+        "angle": "tight steep angle",
+        "movement": "slow continuous downward tracking"
+      },
+      "lighting": "high contrast glowing red candlestick graph against dark grid backdrop",
+      "palette": "deep obsidian, plummeting crash red #FF2233, sharp white text",
+      "mood": "ruthless algorithmic execution, financial ambush",
+      "theme": "the mechanics of counter-trading theft",
+      "composition": "candlestick drop across center with dark negative space for callouts",
+      "focal": "the massive plunging red candlestick wick",
+      "hook": "instant liquidation of assets"
+    },
+    {
+      "name": "ct_10_bypass_alert",
+      "kind": "asset",
+      "line": "10",
+      "cue": "विड्रॉल",
+      "archetype": "forensic warning graphic",
+      "subject": "holographic digital withdrawal gate icon with crossed-out red barrier and bypassed 2FA lock mechanism",
+      "material": "holographic neon glass shield with warning yellow borders",
+      "view": "straight-on graphic badge view",
+      "condition": "forensic diagram element",
+      "details": [
+        "zero withdrawal alert flag",
+        "internal trading loop diagram arrow",
+        "clean vector cutout contour outlines"
+      ]
+    },
+    {
+      "name": "ct_11_worthless_token",
+      "kind": "asset",
+      "line": "11",
+      "cue": "टोकन",
+      "archetype": "counterfeit financial prop",
+      "subject": "worthless fraudulent cryptocurrency token coin with peeling fake gold foil revealing cheap rusted lead underneath and falling red chart",
+      "material": "weathered fake gold plating, corroded base metal",
+      "view": "tilted three-quarter view",
+      "condition": "deceptive fake token unmasked",
+      "details": [
+        "peeling gold leaf with rusted metal beneath",
+        "engraved fraudulent meme logo",
+        "isolated asset on pure magenta background"
+      ]
+    },
+    {
+      "name": "sc_12_offshore_drain",
+      "kind": "scene",
+      "line": "12",
+      "cue": "पैसा",
+      "size": "wide",
+      "archetype": "money laundering digital network",
+      "subject": "global financial network map showing stolen crypto funds tumbling through decentralized mixers into anonymous offshore addresses",
+      "action": "glowing red financial transaction vectors crossing international borders",
+      "location": "global cyber forensics map visualization",
+      "time": "night",
+      "camera": {
+        "shot": "wide orbital shot",
+        "lens": "24mm",
+        "angle": "high-angle satellite perspective",
+        "movement": "slow orbital drift"
+      },
+      "lighting": "dark world map with illuminated glowing transaction routes and node clusters",
+      "palette": "midnight oceanic blue, warning amber vectors, crimson extraction nodes",
+      "mood": "complex organized international cyber syndicate",
+      "theme": "the unrecoverable money trail",
+      "composition": "world map centered with dark peripheral space for statistics",
+      "focal": "the convergence of red financial lines into offshore tax havens",
+      "hook": "where millions vanish into thin air"
+    },
+    {
+      "name": "sc_13_victim_shock",
+      "kind": "scene",
+      "line": "13",
+      "cue": "सेकंड",
+      "size": "close",
+      "archetype": "human emotional drama",
+      "subject": "young cryptocurrency investor with face illuminated by cold laptop glow, staring in absolute disbelief at a drained account screen",
+      "action": "hands trembling near keyboard, eyes wide in shock as lifetime savings disappear",
+      "location": "dark home office room at night",
+      "time": "night",
+      "camera": {
+        "shot": "tight close-up portrait",
+        "lens": "85mm f/1.4 portrait lens",
+        "angle": "intimate eye level",
+        "movement": "imperceptible slow punch in"
+      },
+      "lighting": "cold blue laptop monitor glare on face with deep warm ambient room shadows",
+      "palette": "monochrome blue monitor glow, warm dark brown room background",
+      "mood": "visceral emotional shock, devastation, heartbreaking realization",
+      "theme": "the brutal human cost of digital fraud",
+      "composition": "face framed on right side with dark screen glow negative space on left",
+      "focal": "the tearful reflection of the red chart in the victim's eyes",
+      "hook": "thirty seconds that changed a life forever"
+    },
+    {
+      "name": "sc_14_exchange_reality",
+      "kind": "scene",
+      "line": "14",
+      "cue": "एक्सचेंज",
+      "size": "medium",
+      "archetype": "cinematic architectural reality",
+      "subject": "towering glass corporate skyscraper headquarters of modern financial tech giant illuminated at stormy dusk with wet street reflections",
+      "action": "monolithic corporate glass towers reflecting rain and headlights",
+      "location": "metropolitan financial district",
+      "time": "dusk",
+      "camera": {
+        "shot": "medium low-angle shot",
+        "lens": "35mm prime lens",
+        "angle": "dramatic low angle looking up",
+        "movement": "slow upward tilt"
+      },
+      "lighting": "moody rainy twilight with warm corporate interior windows against dark storm clouds",
+      "palette": "wet slate asphalt, steel blue, glowing gold office windows",
+      "mood": "imposing, sober corporate reality, institutional indifference",
+      "theme": "no platform can protect you from your own vulnerabilities",
+      "composition": "skyscrapers converging upward with dark sky negative space for closing text",
+      "focal": "the sharp glass reflection of the wet cityscape",
+      "hook": "the harsh truth of modern centralized exchanges"
+    },
+    {
+      "name": "ct_15_ledger_hardware_wallet",
+      "kind": "asset",
+      "line": "15",
+      "cue": "वॉलेट",
+      "archetype": "cold storage security artifact",
+      "subject": "premium matte black hardware cryptocurrency cold storage wallet with brushed metal swivel cover and glowing OLED security screen",
+      "material": "anodized black aluminum, brushed stainless steel, OLED display",
+      "view": "three-quarter hero product view",
+      "condition": "brand new precision hardware security device",
+      "details": [
+        "glowing OLED screen displaying 'KEYS SECURED'",
+        "clean brushed steel swivel hinge",
+        "isolated cutout asset on pure magenta background"
+      ]
+    },
+    {
+      "name": "ct_16_cyber_defense_shield",
+      "kind": "asset",
+      "line": "16",
+      "cue": "कोल्ड",
+      "archetype": "ultimate security crest",
+      "subject": "cybersecurity defense shield forged from dark titanium with glowing emerald green circuit border and heavy biometric lock",
+      "material": "dark titanium plate, glowing green LED edge, hardened steel padlock",
+      "view": "front emblematic crest view",
+      "condition": "unbreachable digital security emblem",
+      "details": [
+        "glowing emerald green circuit lines",
+        "heavy mechanical steel lock in center",
+        "die-cut white contour outline on magenta"
+      ]
+    }
+  ]
+}

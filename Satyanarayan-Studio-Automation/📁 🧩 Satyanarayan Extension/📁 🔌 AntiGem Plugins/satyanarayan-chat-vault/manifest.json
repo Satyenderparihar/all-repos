@@ -1,0 +1,180 @@
+{
+  "manifest_version": 3,
+  "id": "satyanarayan-chat-vault",
+  "name": "Satyanarayan Chat Vault",
+  "version": "1.0.0",
+  "description": "Chat Organizer, Custom Rename & Archive Vault for AntiGem: rename any chat (agy/claude/opencode/codex), archive/pin/unarchive chats, organize with folders & tags, search chats, and export clean Markdown archives.",
+  "icon": "icon.svg",
+  "permissions": [
+    "storage",
+    "antigemFiles"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "mcp_tools": [
+    {
+      "name": "chat_vault_sync_scan",
+      "description": "Discover chats from disk (~/.gemini/antigravity-cli/brain and ~/.claude/projects) and/or merge metadata from jarvis_list_chats into the Chat Vault without overwriting existing custom titles, archive status, folders, or tags.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "scan_disk": {
+            "type": "boolean",
+            "description": "Scan Antigravity and Claude local chat files on disk (default: true)."
+          },
+          "chats": {
+            "type": "array",
+            "description": "Optional array of chat objects (e.g., from jarvis_list_chats: {id, title, agent, project, updated}).",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": { "type": "string" },
+                "title": { "type": "string" },
+                "agent": { "type": "string" },
+                "project": { "type": "string" },
+                "updated": { "type": "string" }
+              },
+              "required": ["id"]
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "chat_vault_save",
+      "description": "Rename any chat (custom_title), change its status (active, archived, pinned), assign a folder/tags/note, and persist both to extension storage and ~/chat-vault/INDEX.md.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "chat_id": {
+            "type": "string",
+            "description": "Chat ID (e.g., UUID from jarvis_list_chats or chat_vault_sync_scan)."
+          },
+          "custom_title": {
+            "type": "string",
+            "description": "Custom display title for this chat (empty string clears custom title)."
+          },
+          "original_title": {
+            "type": "string",
+            "description": "Optional original/auto-generated chat title."
+          },
+          "agent": {
+            "type": "string",
+            "enum": ["agy", "claude", "opencode", "codex", "other"],
+            "description": "Agent owning the chat."
+          },
+          "project": {
+            "type": "string",
+            "description": "Project/workspace name."
+          },
+          "status": {
+            "type": "string",
+            "enum": ["active", "archived", "pinned"],
+            "description": "Organization status (archive, unarchive to active, or pin)."
+          },
+          "folder": {
+            "type": "string",
+            "description": "Folder/category name (e.g., Plugins, Video Studio, Research)."
+          },
+          "tags": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "Tags list (replaces existing tags when provided)."
+          },
+          "note": {
+            "type": "string",
+            "description": "Short summary or reminder note for this chat."
+          }
+        },
+        "required": ["chat_id"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "chat_vault_list",
+      "description": "List, filter, and search organized chats in the Chat Vault by status (active/archived/pinned/all), agent, folder, tag, or keyword query.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "string",
+            "enum": ["all", "active", "archived", "pinned"],
+            "description": "Filter by status (default: all)."
+          },
+          "agent": {
+            "type": "string",
+            "enum": ["agy", "claude", "opencode", "codex", "other"],
+            "description": "Optional agent filter."
+          },
+          "folder": {
+            "type": "string",
+            "description": "Optional exact folder name filter (case-insensitive)."
+          },
+          "tag": {
+            "type": "string",
+            "description": "Optional tag filter (case-insensitive)."
+          },
+          "query": {
+            "type": "string",
+            "description": "Keyword search across custom_title, original_title, note, tags, folder, project, and chat_id."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100,
+            "description": "Maximum entries to return (default: 25)."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "chat_vault_export_markdown",
+      "description": "Export a chat transcript to a clean Markdown file inside ~/chat-vault/exports/, reading from local transcript files or provided messages, and optionally archive it.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "chat_id": {
+            "type": "string",
+            "description": "Chat ID to export."
+          },
+          "archive_after_export": {
+            "type": "boolean",
+            "description": "If true, also marks the chat status as archived in the vault."
+          },
+          "messages": {
+            "type": "array",
+            "description": "Optional fallback messages array ({role, text, time}) e.g. from jarvis_read_chat.",
+            "items": {
+              "type": "object",
+              "properties": {
+                "role": { "type": "string" },
+                "text": { "type": "string" },
+                "time": { "type": "string" }
+              }
+            }
+          }
+        },
+        "required": ["chat_id"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "chat_vault_remove",
+      "description": "Remove a chat's metadata entry from the Chat Vault index only (never deletes real AntiGem/Claude chat files on disk).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "chat_id": {
+            "type": "string",
+            "description": "Chat ID to remove from the vault index."
+          }
+        },
+        "required": ["chat_id"],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

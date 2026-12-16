@@ -1,0 +1,88 @@
+{
+  "phase": "recon",
+  "completed_criteria": [],
+  "pending_criteria": [
+    "AC1"
+  ],
+  "files_touched": [
+    "/dev/null"
+  ],
+  "known_failures": [
+    {
+      "tool": "write_to_file",
+      "input_summary": {
+        "Content": "# keep\n",
+        "Path": "/data/user/0/com.termux/files/home/projects/.keep"
+      },
+      "fingerprint": "e6c96ef68a9c4bcd",
+      "error": "",
+      "timestamp": "2026-11-30T01:10:41.057487+00:00"
+    },
+    {
+      "tool": "run_workflow",
+      "input_summary": {
+        "Cwd": "/data/user/0/ai.antigem/files/home/projects/telegram-skills-sync",
+        "Description": "Send Gravitas complete package to Telegram Skills topic",
+        "Script": "import os, json, sys\nsys.path.insert(0, \"/data/user/0/ai.antigem/files/home/projects/telegram-skills-sync\")\nimport telegram_skills_notifier as tsn\n\nimg_path = \"/data/user/0/ai.antigem/files/home/.gemini/antigravity-cli/brain/4413e4b7-c352-4d43-90d1-f9f9e1636775/.user_uploaded/media_1794620627821_e4101ab8.jpg\"\nprint(\"Image exists:\", os.path.exists(img_path))\n\n# 1. Send the image first or with caption\ncaption = \"\ud83d\udcf8 <b>Gravitas Reliability Runtime</b>\\nSource: Instagram Reel (@prakharyxdev)\"\nif os.path.exists(img_path):\n    ok_photo, res_photo = tsn.send_photo(img_path, caption=caption)\n    print(\"Photo sent:\", ok_photo, res_photo.get(\"ok\") if isinstance(res_photo, dict) else res_photo)\n\n# 2. Prepare the master structured text\ntitle = \"Gravitas \u2014 Claude-Grade Reliability Runtime for Gemini\"\ncategory = \"AI Skill & Reliability Plugin\"\nsource_links = [\n    \"https://github.com/Satyenderparihar/gravitas\",\n    \"https://github.com/udaysharmadev/gravitas\",\n    \"https://www.instagram.com/reel/Dfrop",
+        "WaitMsBeforeAsync": 15000
+      },
+      "fingerprint": "cb02102dd4a4775b",
+      "error": "",
+      "timestamp": "2026-11-30T02:06:00.539362+00:00"
+    },
+    {
+      "tool": "run_workflow",
+      "input_summary": {
+        "Cwd": "/data/user/0/ai.antigem/files/home",
+        "Description": "Check skills_ledger.json",
+        "Script": "import json\n\nledger_path = \"/data/user/0/ai.antigem/files/home/.config/telegram_skills_notifier/skills_ledger.json\"\nwith open(ledger_path, 'r', encoding='utf-8') as f:\n    ledger = json.load(f)\n\nprint(f\"Total skills in ledger: {len(ledger.get('skills', []))}\")\nfor s in ledger.get('skills', []):\n    print(f\"#{s.get('id')} - {s.get('name')}\")\n",
+        "WaitMsBeforeAsync": 8000
+      },
+      "fingerprint": "2200f59b5c42d18f",
+      "error": "",
+      "timestamp": "2026-11-30T04:48:02.818115+00:00"
+    },
+    {
+      "tool": "run_workflow",
+      "input_summary": {
+        "Cwd": "/data/user/0/ai.antigem/files/home",
+        "Description": "Package and push faceless-shorts-skill repo",
+        "Script": "import os, subprocess, shutil, zipfile, xml.etree.ElementTree as ET\n\nrepo_dir = \"/data/user/0/ai.antigem/files/home/projects/faceless-shorts-skill\"\ninner_dir = os.path.join(repo_dir, \"faceless-shorts\")\n\n# 1. Move contents from inner_dir to repo_dir if needed\nif os.path.exists(inner_dir):\n    for item in os.listdir(inner_dir):\n        src = os.path.join(inner_dir, item)\n        dst = os.path.join(repo_dir, item)\n        if not os.path.exists(dst):\n            shutil.move(src, dst)\n    shutil.rmtree(inner_dir)\n    print(\"Flattened faceless-shorts into repo_dir\")\n\n# 2. Extract full docx guide to docs/\ndocs_dir = os.path.join(repo_dir, \"docs\")\nos.makedirs(docs_dir, exist_ok=True)\ndocx_path = \"/data/user/0/ai.antigem/files/home/.antigem/uploads/16b4c394b50947a6/Faceless Shorts Automation.docx\"\n\nif os.path.exists(docx_path):\n    with zipfile.ZipFile(docx_path, 'r') as z:\n        xml_content = z.read('word/document.xml')\n        tree = ET.fromstring(xml_content)\n        paragraphs = []\n      ",
+        "WaitMsBeforeAsync": 8000
+      },
+      "fingerprint": "a8bf3db95fab16b7",
+      "error": "",
+      "timestamp": "2026-11-30T05:26:54.107917+00:00"
+    },
+    {
+      "tool": "run_workflow",
+      "input_summary": {
+        "Cwd": "/data/user/0/ai.antigem/files/home",
+        "Description": "Finish packaging and push faceless-shorts-skill",
+        "Script": "import os, subprocess, json\n\nrepo_dir = \"/data/user/0/ai.antigem/files/home/projects/faceless-shorts-skill\"\n\n# Create package.json\npkg_json_path = os.path.join(repo_dir, \"package.json\")\npkg_data = {\n    \"name\": \"faceless-shorts-skill\",\n    \"version\": \"1.0.0\",\n    \"description\": \"Make narrated faceless YouTube Shorts, TikToks, and Reels 100% in code with AI voice and synced captions ($0 cost)\",\n    \"main\": \"scripts/new_video.sh\",\n    \"scripts\": {\n        \"test\": \"bash scripts/selftest.sh\"\n    },\n    \"keywords\": [\"ai-video\", \"faceless-shorts\", \"claude-skill\", \"youtube-shorts\", \"reels\"],\n    \"author\": \"Satyenderparihar\",\n    \"license\": \"MIT\"\n}\nwith open(pkg_json_path, \"w\", encoding=\"utf-8\") as f:\n    json.dump(pkg_data, f, indent=2)\n\n# Symlink skill into ~/.gemini/config/skills/faceless-shorts\nskill_dest = \"/data/user/0/ai.antigem/files/home/.gemini/config/skills/faceless-shorts\"\nif not os.path.exists(skill_dest):\n    os.symlink(repo_dir, skill_dest)\n    print(\"Symlinked skill to:\", skill",
+        "WaitMsBeforeAsync": 8000
+      },
+      "fingerprint": "c4145a88614bac38",
+      "error": "",
+      "timestamp": "2026-11-30T05:27:04.811891+00:00"
+    },
+    {
+      "tool": "run_workflow",
+      "input_summary": {
+        "Cwd": "/data/user/0/ai.antigem/files/home/projects/telegram-skills-sync",
+        "Description": "Run update_master_directory_card",
+        "Script": "import sys\nfrom telegram_skills_notifier import update_master_directory_card\n\nres = update_master_directory_card()\nprint(\"Master card update result:\", res)\n",
+        "WaitMsBeforeAsync": 5000
+      },
+      "fingerprint": "7595d9ee8a411381",
+      "error": "",
+      "timestamp": "2026-11-30T11:36:37.607029+00:00"
+    }
+  ],
+  "last_successful_action": null,
+  "next_action": null,
+  "read_files": [],
+  "impact_graph": {},
+  "verification_targets": [],
+  "last_updated": "2026-11-30T11:37:57.063134+00:00"
+}
