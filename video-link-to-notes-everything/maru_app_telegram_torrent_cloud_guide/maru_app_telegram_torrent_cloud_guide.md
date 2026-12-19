@@ -1,6 +1,6 @@
 # ☁️ Maru App Complete Guide: Telegram, Torrent & Mega Files Bina Phone Storage Bhare Stream Aur Download Karein!
 
-> 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/all-repos/blob/main/video-notes-assets/maru_app_telegram_torrent_cloud_guide/maru_app_telegram_torrent_cloud_guide.md)
+> 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/all-repos/blob/main/video-link-to-notes-everything/maru_app_telegram_torrent_cloud_guide/maru_app_telegram_torrent_cloud_guide.md)
 
 
 > **Video Source:** [Instagram Reel — `DhIYay0IN4y`](https://www.instagram.com/reel/DhIYay0IN4y/?avpt=MzEyMDIzdGg1b2c=)
@@ -85,7 +85,7 @@ flowchart LR
   - नॉर्मल तरीके से फोन पर बड़ी Telegram files या Torrents download करते समय नेटवर्क drop, कम seeders, background kill, या phone storage full होने की वजह से downloads बीच में अटक जाते हैं — और battery व mobile data दोनों waste होते हैं।
 
 
-![Stuck Telegram and Torrent Downloads](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-notes-assets/maru_app_telegram_torrent_cloud_guide/scene_01_problem_stuck_downloads.jpg)
+![Stuck Telegram and Torrent Downloads](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/maru_app_telegram_torrent_cloud_guide/scene_01_problem_stuck_downloads.jpg)
 
 
 ---
@@ -102,7 +102,7 @@ flowchart LR
   - 🔒 **Extra Verified Safety Benefit (Google Play Docs):** Torrent downloading server पर होती है, इसलिए आपका फोन कभी public P2P torrent swarm से सीधे connect नहीं होता; फोन और server के बीच सारा traffic सुरक्षित **HTTPS** से चलता है।
 
 
-![Maru Cloud Server Ready](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-notes-assets/maru_app_telegram_torrent_cloud_guide/scene_02_cloud_server_ready.jpg)
+![Maru Cloud Server Ready](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/maru_app_telegram_torrent_cloud_guide/scene_02_cloud_server_ready.jpg)
 
 
 ---
@@ -123,7 +123,7 @@ flowchart LR
 > **Platform Compatibility Check (Web Verification):** Reel के caption में iPhone users के लिए `maruapp.net/app` Safari में खोलने को कहा गया है, जबकि official web docs में Maru को मुख्य रूप से **Android app (Google Play)** के रूप में सूचीबद्ध किया गया है। अगर iOS Safari पर कोई feature limited लगे, तो Android device पर Play Store app best experience देगा।
 
 
-![Maru Android App on Google Play](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-notes-assets/maru_app_telegram_torrent_cloud_guide/scene_03_maru_android_play_store.jpg)
+![Maru Android App on Google Play](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/maru_app_telegram_torrent_cloud_guide/scene_03_maru_android_play_store.jpg)
 
 
 ---
@@ -145,7 +145,7 @@ flowchart LR
 > **"You can forward" का मतलब समझें:** जिन private Telegram channels में admin ने *"Restrict Saving Content / Disable Forwarding"* ऑन रखा है, वहाँ से files forward नहीं होतीं। सिर्फ़ वही files `@maruapp_bot` पर जा सकती हैं जिनमें forwarding enabled है।
 
 
-![Forward Telegram File to Maru Bot](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-notes-assets/maru_app_telegram_torrent_cloud_guide/scene_04_telegram_forward_maru_bot.jpg)
+![Forward Telegram File to Maru Bot](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/maru_app_telegram_torrent_cloud_guide/scene_04_telegram_forward_maru_bot.jpg)
 
 
 ---
@@ -171,7 +171,7 @@ flowchart LR
   3. **`Add Link`** button दबाएँ और server के fetch करने का इंतज़ार करें।
 
 
-![Maru Paste Any Link UI](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-notes-assets/maru_app_telegram_torrent_cloud_guide/scene_05_paste_link_ui.jpg)
+![Maru Paste Any Link UI](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/maru_app_telegram_torrent_cloud_guide/scene_05_paste_link_ui.jpg)
 
 
 ---
@@ -203,13 +203,13 @@ flowchart LR
 > **Best Pro Trick (External Players):** `Copy direct link` करके आप उस लिंक को **VLC**, **MX Player** (behtar subtitle & audio controls के लिए), या **1DM / ADM** (multi-thread fast download के लिए) में paste कर सकते हैं।
 
 
-![Maru My Links Ready List](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-notes-assets/maru_app_telegram_torrent_cloud_guide/scene_06_my_links_ready.jpg)
+![Maru My Links Ready List](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/maru_app_telegram_torrent_cloud_guide/scene_06_my_links_ready.jpg)
 
 
-![Download to Phone Confirmation Dialog](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-notes-assets/maru_app_telegram_torrent_cloud_guide/scene_07_download_to_phone_dialog.jpg)
+![Download to Phone Confirmation Dialog](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/maru_app_telegram_torrent_cloud_guide/scene_07_download_to_phone_dialog.jpg)
 
 
-![Stream, Save to Phone, or Copy Direct Link](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-notes-assets/maru_app_telegram_torrent_cloud_guide/scene_08_stream_or_direct_link.jpg)
+![Stream, Save to Phone, or Copy Direct Link](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/maru_app_telegram_torrent_cloud_guide/scene_08_stream_or_direct_link.jpg)
 
 
 ---
@@ -229,13 +229,13 @@ flowchart LR
   - **Validity (Google Play Docs):** खरीदे गए point packs खरीद की तारीख़ से **1 साल (1 year)** तक valid रहते हैं। जब तक account में active points हैं, cloud storage पर कोई strict size limit नहीं है।
 
 
-![Free 10 GB Until 31 Dec Promo](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-notes-assets/maru_app_telegram_torrent_cloud_guide/scene_09_free_10gb_promo.jpg)
+![Free 10 GB Until 31 Dec Promo](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/maru_app_telegram_torrent_cloud_guide/scene_09_free_10gb_promo.jpg)
 
 
-![250 GB for 99 Rupees Point Pack](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-notes-assets/maru_app_telegram_torrent_cloud_guide/scene_10_pricing_250gb_99rs.jpg)
+![250 GB for 99 Rupees Point Pack](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/maru_app_telegram_torrent_cloud_guide/scene_10_pricing_250gb_99rs.jpg)
 
 
-![UPI Payment Support GPay PhonePe Paytm](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-notes-assets/maru_app_telegram_torrent_cloud_guide/scene_11_upi_payments.jpg)
+![UPI Payment Support GPay PhonePe Paytm](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/maru_app_telegram_torrent_cloud_guide/scene_11_upi_payments.jpg)
 
 
 ---
@@ -250,7 +250,7 @@ flowchart LR
 - ✅ हमने नीचे exact caption वाले links + verified official website और Telegram bot links एक जगह दे दिए हैं ताकि आपको कहीं भटकना न पड़े!
 
 
-![Final Call to Action Card](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-notes-assets/maru_app_telegram_torrent_cloud_guide/scene_12_cta_google_play.jpg)
+![Final Call to Action Card](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/maru_app_telegram_torrent_cloud_guide/scene_12_cta_google_play.jpg)
 
 
 ---
