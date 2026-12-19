@@ -27,7 +27,7 @@ jobs:
           sparse-checkout-cone-mode: true
           fetch-depth: 1
 
-      - name: Rebuild README.md with clickable Channel links & Creator column
+      - name: Rebuild README.md (Separate Dipeshkyd Table + Platform & Time + Clickable Channels)
         run: |
           python3 - <<'PY'
           import pathlib, re
@@ -135,6 +135,35 @@ jobs:
 
               return channel.replace("|", "\\|"), creator.replace("|", "\\|")
 
+          def extract_platform_and_duration(md_text: str) -> str:
+              head = "\n".join(md_text.splitlines()[:45])
+              low = head.lower()
+              if "youtube.com" in low or "youtu.be" in low:
+                  plat = "📺 YouTube"
+              elif "instagram.com/reel" in low or "instagram reel" in low:
+                  plat = "📱 IG Reel"
+              elif "instagram.com" in low:
+                  plat = "📷 Instagram"
+              elif "x.com/" in low or "twitter.com/" in low:
+                  plat = "𝕏 Post"
+              elif "tiktok.com" in low:
+                  plat = "🎵 TikTok"
+              elif "facebook.com" in low or "fb.watch" in low:
+                  plat = "📘 Facebook"
+              elif "drive.google.com" in low:
+                  plat = "📁 Drive"
+              else:
+                  plat = "🎬 Video"
+
+              dur = ""
+              for ln in head.splitlines():
+                  if "duration" in ln.lower():
+                      m_d = re.search(r"\b(\d{1,2}:\d{2}(?::\d{2})?)\b", ln)
+                      if m_d:
+                          dur = m_d.group(1)
+                          break
+              return f"{plat} · `{dur}`" if dur else plat
+
           root = pathlib.Path("video-link-to-notes-everything")
           root.mkdir(parents=True, exist_ok=True)
           folders = sorted(
@@ -143,22 +172,50 @@ jobs:
               if p.is_dir() and not p.name.startswith(".") and any(p.glob("*.md"))
           )
 
+          dipesh_rows = []
+          other_rows = []
+          for fslug in folders:
+              md_files = sorted((root / fslug).glob("*.md"))
+              md_file = md_files[0] if md_files else None
+              md_name = md_file.name if md_file else f"{fslug}.md"
+              md_text = md_file.read_text(encoding="utf-8", errors="ignore") if md_file else ""
+              ch, cr = split_channel_and_creator(md_text) if md_text else ("—", "—")
+              plat_dur = extract_platform_and_duration(md_text) if md_text else "🎬 Video"
+              row = f"| `{fslug}` | {plat_dur} | {ch} | {cr} | [{md_name}]({fslug}/{md_name}) |"
+              if "dipeshkyd" in fslug.lower() or "dipeshkyd" in ch.lower() or "dipeshkyd" in cr.lower():
+                  dipesh_rows.append(row)
+              else:
+                  other_rows.append(row)
+
+          total = len(dipesh_rows) + len(other_rows)
           lines = [
               "🚀 **Powered by Genius Trading Wallah** | 🤖 **Telegram Bot:** [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot)",
               "",
               "# 📚 Video Notes Guides — Master Index",
               "",
-              "All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) with exact matching topic names on both **Telegram** and **GitHub**.",
+              f"All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `{total}` · **Dipeshkyd:** `{len(dipesh_rows)}` · **Others:** `{len(other_rows)}`",
               "",
-              "| Topic Folder | Channel | Creator | Open Guide |",
-              "| :--- | :--- | :--- | :--- |",
+              "## 🎬 Dipeshkyd — AI Automation & Documentary Series",
+              "",
+              "| Topic Folder | Platform & Time | Channel | Creator | Open Guide |",
+              "| :--- | :--- | :--- | :--- | :--- |",
           ]
-          for fslug in folders:
-              md_files = sorted((root / fslug).glob("*.md"))
-              md_file = md_files[0] if md_files else None
-              md_name = md_file.name if md_file else f"{fslug}.md"
-              ch, cr = split_channel_and_creator(md_file.read_text(encoding="utf-8", errors="ignore")) if md_file else ("—", "—")
-              lines.append(f"| `{fslug}` | {ch} | {cr} | [{md_name}]({fslug}/{md_name}) |")
+          if dipesh_rows:
+              lines.extend(dipesh_rows)
+          else:
+              lines.append("| — | — | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | *No guides yet* |")
+
+          lines.extend([
+              "",
+              "## 📱 Other Creators & Tech Guides",
+              "",
+              "| Topic Folder | Platform & Time | Channel | Creator | Open Guide |",
+              "| :--- | :--- | :--- | :--- | :--- |",
+          ])
+          if other_rows:
+              lines.extend(other_rows)
+          else:
+              lines.append("| — | — | — | — | *No other guides yet* |")
           lines.append("")
 
           (root / "README.md").write_text("\n".join(lines), encoding="utf-8")
