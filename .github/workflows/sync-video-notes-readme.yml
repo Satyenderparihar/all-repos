@@ -1,0 +1,72 @@
+name: Sync Video Notes README
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'video-link-to-notes-everything/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-video-notes-readme
+  cancel-in-progress: true
+
+jobs:
+  sync-readme:
+    if: "!startsWith(github.event.head_commit.message, 'chore(readme):')"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Sparse checkout video-link-to-notes-everything
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            video-link-to-notes-everything
+          sparse-checkout-cone-mode: true
+          fetch-depth: 1
+
+      - name: Rebuild README.md from live folders
+        run: |
+          python3 - <<'PY'
+          import pathlib
+
+          root = pathlib.Path("video-link-to-notes-everything")
+          root.mkdir(parents=True, exist_ok=True)
+          folders = sorted(
+              p.name
+              for p in root.iterdir()
+              if p.is_dir() and not p.name.startswith(".") and any(p.glob("*.md"))
+          )
+
+          lines = [
+              "🚀 **Powered by Genius Trading Wallah** | 🤖 **Telegram Bot:** [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot)",
+              "",
+              "# 📚 Video Notes Guides — Master Index",
+              "",
+              "All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) with exact matching topic names on both **Telegram** and **GitHub**.",
+              "",
+              "| Topic Folder | Open Guide |",
+              "| :--- | :--- |",
+          ]
+          for fslug in folders:
+              md_files = sorted((root / fslug).glob("*.md"))
+              md_name = md_files[0].name if md_files else f"{fslug}.md"
+              lines.append(f"| `{fslug}` | [{md_name}]({fslug}/{md_name}) |")
+          lines.append("")
+
+          (root / "README.md").write_text("\n".join(lines), encoding="utf-8")
+          PY
+
+      - name: Commit & push if README changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add video-link-to-notes-everything/README.md
+          if git diff --cached --quiet; then
+            echo "README already up to date."
+            exit 0
+          fi
+          git commit -m "chore(readme): sync video-link-to-notes-everything README"
+          git push
