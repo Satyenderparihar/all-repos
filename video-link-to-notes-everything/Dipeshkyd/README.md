@@ -2,10 +2,11 @@
 
 # 🎬 Dipeshkyd — AI Automation & Documentary Series
 
-Dedicated folder for [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) (`@Dipeshkyd`) guides · **Total Videos:** `4` · [⬅️ Back to Master Index](../README.md)
+Dedicated folder for [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) (`@Dipeshkyd`) guides · **Total Videos:** `5` · [⬅️ Back to Master Index](../README.md)
 
 | Topic Folder | Platform & Time | Channel | Creator | Open Guide |
 | :--- | :--- | :--- | :--- | :--- |
+| `ai_2d_documentary_antigravity_flow_guide` | 📺 YouTube · `11:55` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [ai_2d_documentary_antigravity_flow_guide.md](ai_2d_documentary_antigravity_flow_guide/ai_2d_documentary_antigravity_flow_guide.md) |
 | `automate_2d_finance_videos_android_guide` | 📺 YouTube · `12:55` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [automate_2d_finance_videos_android_guide.md](automate_2d_finance_videos_android_guide/automate_2d_finance_videos_android_guide.md) |
 | `roblox_2d_3d_ai_automation_phone_guide` | 📺 YouTube · `19:59` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [roblox_2d_3d_ai_automation_phone_guide.md](roblox_2d_3d_ai_automation_phone_guide/roblox_2d_3d_ai_automation_phone_guide.md) |
 | `vox_style_ai_documentaries_antigravity_guide` | 📺 YouTube · `16:10` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [vox_style_ai_documentaries_antigravity_guide.md](vox_style_ai_documentaries_antigravity_guide/vox_style_ai_documentaries_antigravity_guide.md) |
