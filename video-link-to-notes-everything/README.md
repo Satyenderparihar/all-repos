@@ -4,7 +4,7 @@
 
 All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) with exact matching topic names on both **Telegram** and **GitHub**.
 
-| Topic Folder | Channel / Creator | Open Guide |
-| :--- | :--- | :--- |
-| `glass_dock_windows_liquid_glass_guide` | PS Tech and AI (`@ps.tech.ai`) | [glass_dock_windows_liquid_glass_guide.md](glass_dock_windows_liquid_glass_guide/glass_dock_windows_liquid_glass_guide.md) |
-| `vox_style_ai_documentaries_antigravity_guide` | [Dipeshkyd (@Dipeshkyd)](https://www.youtube.com/@Dipeshkyd) | [vox_style_ai_documentaries_antigravity_guide.md](vox_style_ai_documentaries_antigravity_guide/vox_style_ai_documentaries_antigravity_guide.md) |
+| Topic Folder | Channel | Creator | Open Guide |
+| :--- | :--- | :--- | :--- |
+| `glass_dock_windows_liquid_glass_guide` | PS Tech and AI | `@ps.tech.ai` | [glass_dock_windows_liquid_glass_guide.md](glass_dock_windows_liquid_glass_guide/glass_dock_windows_liquid_glass_guide.md) |
+| `vox_style_ai_documentaries_antigravity_guide` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [vox_style_ai_documentaries_antigravity_guide.md](vox_style_ai_documentaries_antigravity_guide/vox_style_ai_documentaries_antigravity_guide.md) |
