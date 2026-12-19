@@ -1,6 +1,6 @@
 # 🩺 WhatsApp Clinic Automation Business Guide: ₹20,000–₹25,000/Month Package Kaise Banayein Aur Doctors Ko Kaise Sell Karein!
 
-> 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/all-repos/blob/main/video-notes-assets/clinic_automation_whatsapp_business_guide/clinic_automation_whatsapp_business_guide.md)
+> 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/all-repos/blob/main/video-link-to-notes-everything/clinic_automation_whatsapp_business_guide/clinic_automation_whatsapp_business_guide.md)
 
 
 > **Video Source:** [Instagram Reel — `DhFD9WDBham`](https://www.instagram.com/reel/DhFD9WDBham/?evlk=aG9pdWl4ZGw2cmpj)
@@ -81,7 +81,7 @@ flowchart LR
 ### Step 1: Hook — ₹50,000/Month Clinic Automation Earning Proof
 
 
-![₹50,000 Earned by Selling Clinic Automation](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-notes-assets/clinic_automation_whatsapp_business_guide/scene_01_earnings_hook_50k.jpg)
+![₹50,000 Earned by Selling Clinic Automation](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/clinic_automation_whatsapp_business_guide/scene_01_earnings_hook_50k.jpg)
 
 
 - **🗣️ Speaker ने क्या कहा (`00:00 – 00:05`):**
@@ -101,10 +101,10 @@ flowchart LR
 ### Step 2: The Problem — Har Clinic Ka Roz Ka Scene
 
 
-![Reception Incoming Calls and Unread Messages](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-notes-assets/clinic_automation_whatsapp_business_guide/scene_02_reception_missed_calls.jpg)
+![Reception Incoming Calls and Unread Messages](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/clinic_automation_whatsapp_business_guide/scene_02_reception_missed_calls.jpg)
 
 
-![Missed Calls and Patient Lost to Another Doctor](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-notes-assets/clinic_automation_whatsapp_business_guide/scene_03_patient_lost.jpg)
+![Missed Calls and Patient Lost to Another Doctor](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/clinic_automation_whatsapp_business_guide/scene_03_patient_lost.jpg)
 
 
 - **🗣️ Speaker ने क्या कहा (`00:06 – 00:13`):**
@@ -126,7 +126,7 @@ flowchart LR
 ### Step 3: The Solution — WhatsApp Booking & Auto Reminder
 
 
-![WhatsApp Self-Service Booking and 1-Hour Reminder](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-notes-assets/clinic_automation_whatsapp_business_guide/scene_04_whatsapp_booking_reminder.jpg)
+![WhatsApp Self-Service Booking and 1-Hour Reminder](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/clinic_automation_whatsapp_business_guide/scene_04_whatsapp_booking_reminder.jpg)
 
 
 - **🗣️ Speaker ने क्या कहा (`00:14 – 00:19`):**
@@ -153,7 +153,7 @@ flowchart LR
 ### Step 4: Automatic Reports, Prescriptions & 7-Day Follow-Ups
 
 
-![Automatic Lab Report, Prescription and 7-Day Follow-Up](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-notes-assets/clinic_automation_whatsapp_business_guide/scene_05_reports_prescriptions_followup.jpg)
+![Automatic Lab Report, Prescription and 7-Day Follow-Up](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/clinic_automation_whatsapp_business_guide/scene_05_reports_prescriptions_followup.jpg)
 
 
 - **🗣️ Speaker ने क्या कहा (`00:20 – 00:23`):**
@@ -176,7 +176,7 @@ flowchart LR
 ### Step 5: Every Night — Doctor Ko 9:00 PM Daily Report
 
 
-![Doctor Daily Summary Report at 9:00 PM](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-notes-assets/clinic_automation_whatsapp_business_guide/scene_06_doctor_daily_report.jpg)
+![Doctor Daily Summary Report at 9:00 PM](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/clinic_automation_whatsapp_business_guide/scene_06_doctor_daily_report.jpg)
 
 
 - **🗣️ Speaker ने क्या कहा (`00:24 – 00:26`):**
@@ -198,7 +198,7 @@ flowchart LR
 ### Step 6: Your Offer to Doctors — ₹20,000–₹25,000/Month Package
 
 
-![Monthly Automation Package Pricing ₹20,000 to ₹25,000](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-notes-assets/clinic_automation_whatsapp_business_guide/scene_07_monthly_package_pricing.jpg)
+![Monthly Automation Package Pricing ₹20,000 to ₹25,000](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/clinic_automation_whatsapp_business_guide/scene_07_monthly_package_pricing.jpg)
 
 
 - **🗣️ Speaker ने क्या कहा (`00:26 – 00:30`):**
@@ -216,10 +216,10 @@ flowchart LR
 ### Step 7: CTA — Poora System Kaise Banayein (`COMMENT "CLINIC"`)
 
 
-![Build + Sell to Doctors CTA](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-notes-assets/clinic_automation_whatsapp_business_guide/scene_08_build_and_sell_cta.jpg)
+![Build + Sell to Doctors CTA](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/clinic_automation_whatsapp_business_guide/scene_08_build_and_sell_cta.jpg)
 
 
-![Outro Card Follow + Comment CLINIC](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-notes-assets/clinic_automation_whatsapp_business_guide/scene_09_outro_follow_comment.jpg)
+![Outro Card Follow + Comment CLINIC](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/clinic_automation_whatsapp_business_guide/scene_09_outro_follow_comment.jpg)
 
 
 - **🗣️ Speaker ने क्या कहा (`00:31 – 00:37`):**

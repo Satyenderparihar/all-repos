@@ -6,4 +6,5 @@ All guides published by [@videolinktonoteseverything_bot](https://t.me/videolink
 
 | Topic Folder | Open Guide |
 | :--- | :--- |
+| `clinic_automation_whatsapp_business_guide` | [clinic_automation_whatsapp_business_guide.md](clinic_automation_whatsapp_business_guide/clinic_automation_whatsapp_business_guide.md) |
 | `maru_app_telegram_torrent_cloud_guide` | [maru_app_telegram_torrent_cloud_guide.md](maru_app_telegram_torrent_cloud_guide/maru_app_telegram_torrent_cloud_guide.md) |
