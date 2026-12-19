@@ -2,14 +2,13 @@
 
 # 📚 Video Notes Guides — Master Index
 
-All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `3` · **Dipeshkyd:** `2` · **Others:** `1`
+All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `14` · **Dipeshkyd:** `13` · **Others:** `1`
 
-## 🎬 Dipeshkyd — AI Automation & Documentary Series
+## 🎬 Dedicated Creator Folders
 
-| Topic Folder | Platform & Time | Channel | Creator | Open Guide |
-| :--- | :--- | :--- | :--- | :--- |
-| `Dipeshkyd` | 🎬 Video | — | — | [Dipeshkyd.md](Dipeshkyd/Dipeshkyd.md) |
-| `google_gemini_2026_4_big_updates_argon_guide` | 📺 YouTube · `04:26` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [google_gemini_2026_4_big_updates_argon_guide.md](google_gemini_2026_4_big_updates_argon_guide/google_gemini_2026_4_big_updates_argon_guide.md) |
+| Creator Folder | Channel | Creator | Videos | Open Folder |
+| :--- | :--- | :--- | :---: | :--- |
+| 📁 `Dipeshkyd/` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | `13` | [Dipeshkyd/README.md](Dipeshkyd/README.md) |
 
 ## 📱 Other Creators & Tech Guides
 
