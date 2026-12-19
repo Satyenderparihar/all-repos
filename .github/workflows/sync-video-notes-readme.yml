@@ -27,10 +27,32 @@ jobs:
           sparse-checkout-cone-mode: true
           fetch-depth: 1
 
-      - name: Rebuild README.md from live folders
+      - name: Rebuild README.md from live folders (with Channel / Creator)
         run: |
           python3 - <<'PY'
-          import pathlib
+          import pathlib, re
+
+          def extract_channel(md_text: str) -> str:
+              for ln in md_text.splitlines()[:45]:
+                  m_tbl = re.match(
+                      r"^\|\s*\*?\*?[^|]*(?:Creator|Channel)[^|]*\*?\*?\s*\|\s*(.+?)\s*\|",
+                      ln,
+                      re.I,
+                  )
+                  if m_tbl:
+                      val = m_tbl.group(1).strip()
+                      if val and val != ":---":
+                          return val.replace("|", "\\|")
+                  m_ln = re.match(
+                      r"^(?:[>-]\s*)+\*?\*?[^:\n]*(?:Creator|Channel)\*?\*?\s*:?\s*\*?\*?\s*:?\s*(.+)$",
+                      ln.strip(),
+                      re.I,
+                  )
+                  if m_ln:
+                      val = m_ln.group(1).strip().strip("*").strip()
+                      if val:
+                          return val.replace("|", "\\|")
+              return "—"
 
           root = pathlib.Path("video-link-to-notes-everything")
           root.mkdir(parents=True, exist_ok=True)
@@ -47,13 +69,15 @@ jobs:
               "",
               "All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) with exact matching topic names on both **Telegram** and **GitHub**.",
               "",
-              "| Topic Folder | Open Guide |",
-              "| :--- | :--- |",
+              "| Topic Folder | Channel / Creator | Open Guide |",
+              "| :--- | :--- | :--- |",
           ]
           for fslug in folders:
               md_files = sorted((root / fslug).glob("*.md"))
-              md_name = md_files[0].name if md_files else f"{fslug}.md"
-              lines.append(f"| `{fslug}` | [{md_name}]({fslug}/{md_name}) |")
+              md_file = md_files[0] if md_files else None
+              md_name = md_file.name if md_file else f"{fslug}.md"
+              ch = extract_channel(md_file.read_text(encoding="utf-8", errors="ignore")) if md_file else "—"
+              lines.append(f"| `{fslug}` | {ch} | [{md_name}]({fslug}/{md_name}) |")
           lines.append("")
 
           (root / "README.md").write_text("\n".join(lines), encoding="utf-8")
