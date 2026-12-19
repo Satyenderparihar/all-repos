@@ -2,7 +2,7 @@
 
 # 📦 All Repositories & Video Notes Archive
 
-Auto-synced directory index (**17 folders**). Any folder added or deleted updates this README automatically.
+Auto-synced directory index (**18 folders**). Any folder added or deleted updates this README automatically.
 
 | # | Folder | Open |
 | :-: | :--- | :--- |
@@ -22,4 +22,5 @@ Auto-synced directory index (**17 folders**). Any folder added or deleted update
 | 14 | `instagram-reels-notifier` | [Browse](instagram-reels-notifier/) |
 | 15 | `openreply` | [Browse](openreply/) |
 | 16 | 🎬 Video Notes Guides | [Browse](video-link-to-notes-everything/) |
-| 17 | `ytb-edit-kit` | [Browse](ytb-edit-kit/) |
+| 17 | `video-link-to-notes-everything-bot` | [Browse](video-link-to-notes-everything-bot/) |
+| 18 | `ytb-edit-kit` | [Browse](ytb-edit-kit/) |
