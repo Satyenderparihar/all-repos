@@ -12,6 +12,7 @@ case "${1:-start}" in
       exit 0
     fi
     cd "$DIR"
+    python3 "$DIR/sync_bot_to_github.py" >> "$LOG_FILE" 2>&1 || true
     if command -v setsid >/dev/null 2>&1; then
       nohup setsid python3 "$DIR/bot.py" </dev/null >> "$LOG_FILE" 2>&1 &
     else
@@ -58,8 +59,12 @@ case "${1:-start}" in
   logs)
     tail -f "$LOG_FILE"
     ;;
+  backup)
+    cd "$DIR"
+    python3 "$DIR/sync_bot_to_github.py"
+    ;;
   *)
-    echo "Usage: $0 {start|stop|restart|status|logs}"
+    echo "Usage: $0 {start|stop|restart|status|logs|backup}"
     exit 1
     ;;
 esac
