@@ -2,9 +2,16 @@
 
 # 📚 Video Notes Guides — Master Index
 
-All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) with exact matching topic names on both **Telegram** and **GitHub**.
+All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `2` · **Dipeshkyd:** `1` · **Others:** `1`
 
-| Topic Folder | Channel | Creator | Open Guide |
-| :--- | :--- | :--- | :--- |
-| `glass_dock_windows_liquid_glass_guide` | [PS Tech and AI](https://www.instagram.com/ps.tech.ai/) | `@ps.tech.ai` | [glass_dock_windows_liquid_glass_guide.md](glass_dock_windows_liquid_glass_guide/glass_dock_windows_liquid_glass_guide.md) |
-| `vox_style_ai_documentaries_antigravity_guide` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [vox_style_ai_documentaries_antigravity_guide.md](vox_style_ai_documentaries_antigravity_guide/vox_style_ai_documentaries_antigravity_guide.md) |
+## 🎬 Dipeshkyd — AI Automation & Documentary Series
+
+| Topic Folder | Platform & Time | Channel | Creator | Open Guide |
+| :--- | :--- | :--- | :--- | :--- |
+| `vox_style_ai_documentaries_antigravity_guide` | 📺 YouTube · `16:10` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [vox_style_ai_documentaries_antigravity_guide.md](vox_style_ai_documentaries_antigravity_guide/vox_style_ai_documentaries_antigravity_guide.md) |
+
+## 📱 Other Creators & Tech Guides
+
+| Topic Folder | Platform & Time | Channel | Creator | Open Guide |
+| :--- | :--- | :--- | :--- | :--- |
+| `glass_dock_windows_liquid_glass_guide` | 📱 IG Reel · `00:30` | [PS Tech and AI](https://www.instagram.com/ps.tech.ai/) | `@ps.tech.ai` | [glass_dock_windows_liquid_glass_guide.md](glass_dock_windows_liquid_glass_guide/glass_dock_windows_liquid_glass_guide.md) |
