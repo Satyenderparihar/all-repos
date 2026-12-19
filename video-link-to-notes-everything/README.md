@@ -7,4 +7,3 @@ All guides published by **Genius Trading Wallah** via [@videolinktonoteseverythi
 | Topic Folder | Open Guide |
 | :--- | :--- |
 | `clinic_automation_whatsapp_business_guide` | [clinic_automation_whatsapp_business_guide.md](clinic_automation_whatsapp_business_guide/clinic_automation_whatsapp_business_guide.md) |
-| `glass_dock_windows_liquid_glass_guide` | [glass_dock_windows_liquid_glass_guide.md](glass_dock_windows_liquid_glass_guide/glass_dock_windows_liquid_glass_guide.md) |
