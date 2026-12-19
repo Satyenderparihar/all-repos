@@ -27,7 +27,7 @@ jobs:
           sparse-checkout-cone-mode: true
           fetch-depth: 1
 
-      - name: Rebuild README.md from live folders (separate Channel & Creator columns)
+      - name: Rebuild README.md with clickable Channel links & Creator column
         run: |
           python3 - <<'PY'
           import pathlib, re
@@ -99,6 +99,40 @@ jobs:
                               channel = s.replace(m_any.group(1), "").strip(" ()`•-") or creator
 
               channel = (channel or "—").strip().strip("`") if channel.startswith("`") and channel.endswith("`") else (channel or "—").strip()
+
+              if not re.search(r"\[[^\]]+\]\(https?://[^)]+\)", channel):
+                  ch_url = ""
+                  m_cr_url = re.search(r"\((https?://[^)]+)\)", creator)
+                  if m_cr_url:
+                      ch_url = m_cr_url.group(1)
+                      creator = re.sub(r"\[(`?@[A-Za-z0-9._-]+`?)\]\([^)]+\)", r"\1", creator)
+                  if not ch_url:
+                      header_text = "\n".join(md_text.splitlines()[:50])
+                      m_handle = re.search(r"@([A-Za-z0-9._-]+)", creator)
+                      handle = m_handle.group(1) if m_handle else ""
+                      if handle:
+                          low_hdr = header_text.lower()
+                          if "instagram.com" in low_hdr:
+                              ch_url = f"https://www.instagram.com/{handle}/"
+                          elif "youtube.com" in low_hdr or "youtu.be" in low_hdr:
+                              ch_url = f"https://www.youtube.com/@{handle}"
+                          elif "x.com" in low_hdr or "twitter.com" in low_hdr:
+                              ch_url = f"https://x.com/{handle}"
+                          elif "tiktok.com" in low_hdr:
+                              ch_url = f"https://www.tiktok.com/@{handle}"
+                  if not ch_url:
+                      header_text = "\n".join(md_text.splitlines()[:60])
+                      m_prof = re.search(
+                          r"https?://(?:www\.)?(?:youtube\.com/(?:@[A-Za-z0-9._-]+|channel/[A-Za-z0-9_-]+)|instagram\.com/[A-Za-z0-9._-]+/?|x\.com/[A-Za-z0-9_]+|tiktok\.com/@[A-Za-z0-9._-]+)",
+                          header_text,
+                      )
+                      if m_prof and not any(x in m_prof.group(0).lower() for x in ("/reel/", "/p/", "/tv/", "/watch")):
+                          ch_url = m_prof.group(0)
+                  if ch_url and channel != "—":
+                      clean_label = channel.replace("|", "\\|").replace("[", "\\[").replace("]", "\\]")
+                      channel = f"[{clean_label}]({ch_url})"
+                      return channel, creator.replace("|", "\\|")
+
               return channel.replace("|", "\\|"), creator.replace("|", "\\|")
 
           root = pathlib.Path("video-link-to-notes-everything")
