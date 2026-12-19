@@ -27,12 +27,13 @@ jobs:
           sparse-checkout-cone-mode: true
           fetch-depth: 1
 
-      - name: Rebuild README.md from live folders (with Channel / Creator)
+      - name: Rebuild README.md from live folders (separate Channel & Creator columns)
         run: |
           python3 - <<'PY'
           import pathlib, re
 
-          def extract_channel(md_text: str) -> str:
+          def split_channel_and_creator(md_text: str) -> tuple[str, str]:
+              raw = ""
               for ln in md_text.splitlines()[:45]:
                   m_tbl = re.match(
                       r"^\|\s*\*?\*?[^|]*(?:Creator|Channel)[^|]*\*?\*?\s*\|\s*(.+?)\s*\|",
@@ -42,7 +43,8 @@ jobs:
                   if m_tbl:
                       val = m_tbl.group(1).strip()
                       if val and val != ":---":
-                          return val.replace("|", "\\|")
+                          raw = val
+                          break
                   m_ln = re.match(
                       r"^(?:[>-]\s*)+\*?\*?[^:\n]*(?:Creator|Channel)\*?\*?\s*:?\s*\*?\*?\s*:?\s*(.+)$",
                       ln.strip(),
@@ -51,8 +53,53 @@ jobs:
                   if m_ln:
                       val = m_ln.group(1).strip().strip("*").strip()
                       if val:
-                          return val.replace("|", "\\|")
-              return "—"
+                          raw = val
+                          break
+              if not raw:
+                  return "—", "—"
+
+              s = raw.replace("\\|", "|").strip()
+              channel = s
+              creator = "—"
+
+              m_full = re.fullmatch(r"\[([^\]]+)\]\((https?://[^)]+)\)", s)
+              if m_full:
+                  label, url = m_full.group(1).strip(), m_full.group(2).strip()
+                  m_h = re.search(r"\((@[A-Za-z0-9._-]+)\)", label)
+                  if m_h:
+                      handle = m_h.group(1)
+                      ch_name = re.sub(r"\s*\(@[A-Za-z0-9._-]+\)\s*", "", label).strip() or handle
+                      channel = f"[{ch_name}]({url})"
+                      creator = f"`{handle}`"
+                  else:
+                      channel = s
+                      creator = f"`@{url.rstrip('/').split('/')[-1].lstrip('@')}`" if "@" in url or "instagram.com" in url else "—"
+              else:
+                  m_paren = re.search(
+                      r"\(\s*(?:\[(`?@[A-Za-z0-9._-]+`?)\]\((https?://[^)]+)\)|(`?@[A-Za-z0-9._-]+`?))\s*\)",
+                      s,
+                  )
+                  if m_paren:
+                      if m_paren.group(2):
+                          h_txt = m_paren.group(1).strip("`")
+                          creator = f"[`{h_txt}`]({m_paren.group(2)})"
+                      else:
+                          h_txt = m_paren.group(3).strip("`")
+                          creator = f"`{h_txt}`"
+                      channel = (s[: m_paren.start()] + s[m_paren.end() :]).strip(" -•")
+                  else:
+                      m_lead = re.match(r"^(`?@[A-Za-z0-9._-]+`?)\s*\(([^)]+)\)", s)
+                      if m_lead:
+                          creator = f"`{m_lead.group(1).strip('`')}`"
+                          channel = m_lead.group(2).strip().strip("*").strip()
+                      else:
+                          m_any = re.search(r"(@[A-Za-z0-9._-]+)", s)
+                          if m_any:
+                              creator = f"`{m_any.group(1)}`"
+                              channel = s.replace(m_any.group(1), "").strip(" ()`•-") or creator
+
+              channel = (channel or "—").strip().strip("`") if channel.startswith("`") and channel.endswith("`") else (channel or "—").strip()
+              return channel.replace("|", "\\|"), creator.replace("|", "\\|")
 
           root = pathlib.Path("video-link-to-notes-everything")
           root.mkdir(parents=True, exist_ok=True)
@@ -69,15 +116,15 @@ jobs:
               "",
               "All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) with exact matching topic names on both **Telegram** and **GitHub**.",
               "",
-              "| Topic Folder | Channel / Creator | Open Guide |",
-              "| :--- | :--- | :--- |",
+              "| Topic Folder | Channel | Creator | Open Guide |",
+              "| :--- | :--- | :--- | :--- |",
           ]
           for fslug in folders:
               md_files = sorted((root / fslug).glob("*.md"))
               md_file = md_files[0] if md_files else None
               md_name = md_file.name if md_file else f"{fslug}.md"
-              ch = extract_channel(md_file.read_text(encoding="utf-8", errors="ignore")) if md_file else "—"
-              lines.append(f"| `{fslug}` | {ch} | [{md_name}]({fslug}/{md_name}) |")
+              ch, cr = split_channel_and_creator(md_file.read_text(encoding="utf-8", errors="ignore")) if md_file else ("—", "—")
+              lines.append(f"| `{fslug}` | {ch} | {cr} | [{md_name}]({fslug}/{md_name}) |")
           lines.append("")
 
           (root / "README.md").write_text("\n".join(lines), encoding="utf-8")
