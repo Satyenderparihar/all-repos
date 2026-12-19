@@ -2,11 +2,12 @@
 
 # 🎬 Dipeshkyd — AI Automation & Documentary Series
 
-Dedicated folder for [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) (`@Dipeshkyd`) guides · **Total Videos:** `7` · [⬅️ Back to Master Index](../README.md)
+Dedicated folder for [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) (`@Dipeshkyd`) guides · **Total Videos:** `8` · [⬅️ Back to Master Index](../README.md)
 
 | Topic Folder | Platform & Time | Channel | Creator | Open Guide |
 | :--- | :--- | :--- | :--- | :--- |
 | `ai_2d_documentary_antigravity_flow_guide` | 📺 YouTube · `11:55` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [ai_2d_documentary_antigravity_flow_guide.md](ai_2d_documentary_antigravity_flow_guide/ai_2d_documentary_antigravity_flow_guide.md) |
+| `antigravity_android_2d_animation_flow_guide` | 📺 YouTube · `22:16` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [antigravity_android_2d_animation_flow_guide.md](antigravity_android_2d_animation_flow_guide/antigravity_android_2d_animation_flow_guide.md) |
 | `automate_2d_finance_videos_android_guide` | 📺 YouTube · `12:55` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [automate_2d_finance_videos_android_guide.md](automate_2d_finance_videos_android_guide/automate_2d_finance_videos_android_guide.md) |
 | `facebook_automation_antigravity_android_guide` | 📺 YouTube · `19:00` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [facebook_automation_antigravity_android_guide.md](facebook_automation_antigravity_android_guide/facebook_automation_antigravity_android_guide.md) |
 | `meta_business_suite_android_automation_guide` | 📺 YouTube · `21:30` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [meta_business_suite_android_automation_guide.md](meta_business_suite_android_automation_guide/meta_business_suite_android_automation_guide.md) |
