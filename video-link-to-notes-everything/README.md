@@ -1,6 +1,8 @@
+🤖 **Telegram Bot:** [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) — Send any video link to generate a full guide!
+
 # 📚 Video Notes Guides — Master Index
 
-All guides published by `@videolinktonoteseverything_bot` (exact same topic name on Telegram & GitHub).
+All guides published by [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) with exact matching topic names on both **Telegram** and **GitHub**.
 
 | Topic Folder | Open Guide |
 | :--- | :--- |
