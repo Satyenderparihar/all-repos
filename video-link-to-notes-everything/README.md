@@ -2,14 +2,13 @@
 
 # 📚 Video Notes Guides — Master Index
 
-All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `3` · **Dipeshkyd:** `2` · **Others:** `1`
+All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `8` · **Dipeshkyd:** `7` · **Others:** `1`
 
-## 🎬 Dipeshkyd — AI Automation & Documentary Series
+## 🎬 Dedicated Creator Folders
 
-| Topic Folder | Platform & Time | Channel | Creator | Open Guide |
-| :--- | :--- | :--- | :--- | :--- |
-| `Dipeshkyd` | 🎬 Video | — | — | [Dipeshkyd.md](Dipeshkyd/Dipeshkyd.md) |
-| `facebook_automation_antigravity_android_guide` | 📺 YouTube · `19:00` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [facebook_automation_antigravity_android_guide.md](facebook_automation_antigravity_android_guide/facebook_automation_antigravity_android_guide.md) |
+| Creator Folder | Channel | Creator | Videos | Open Folder |
+| :--- | :--- | :--- | :---: | :--- |
+| 📁 `Dipeshkyd/` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | `7` | [Dipeshkyd/README.md](Dipeshkyd/README.md) |
 
 ## 📱 Other Creators & Tech Guides
 
