@@ -2,13 +2,14 @@
 
 # 📚 Video Notes Guides — Master Index
 
-All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `4` · **Dipeshkyd:** `3` · **Others:** `1`
+All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `3` · **Dipeshkyd:** `2` · **Others:** `1`
 
-## 🎬 Dedicated Creator Folders
+## 🎬 Dipeshkyd — AI Automation & Documentary Series
 
-| Creator Folder | Channel | Creator | Videos | Open Folder |
-| :--- | :--- | :--- | :---: | :--- |
-| 📁 `Dipeshkyd/` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | `3` | [Dipeshkyd/README.md](Dipeshkyd/README.md) |
+| Topic Folder | Platform & Time | Channel | Creator | Open Guide |
+| :--- | :--- | :--- | :--- | :--- |
+| `Dipeshkyd` | 🎬 Video | — | — | [Dipeshkyd.md](Dipeshkyd/Dipeshkyd.md) |
+| `roblox_2d_3d_ai_automation_phone_guide` | 📺 YouTube · `19:59` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [roblox_2d_3d_ai_automation_phone_guide.md](roblox_2d_3d_ai_automation_phone_guide/roblox_2d_3d_ai_automation_phone_guide.md) |
 
 ## 📱 Other Creators & Tech Guides
 
