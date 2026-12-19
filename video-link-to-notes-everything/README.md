@@ -7,3 +7,4 @@ All guides published by **Genius Trading Wallah** via [@videolinktonoteseverythi
 | Topic Folder | Open Guide |
 | :--- | :--- |
 | `glass_dock_windows_liquid_glass_guide` | [glass_dock_windows_liquid_glass_guide.md](glass_dock_windows_liquid_glass_guide/glass_dock_windows_liquid_glass_guide.md) |
+| `vox_style_ai_documentaries_antigravity_guide` | [vox_style_ai_documentaries_antigravity_guide.md](vox_style_ai_documentaries_antigravity_guide/vox_style_ai_documentaries_antigravity_guide.md) |
