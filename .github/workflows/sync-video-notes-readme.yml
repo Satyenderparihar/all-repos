@@ -27,10 +27,14 @@ jobs:
           sparse-checkout-cone-mode: true
           fetch-depth: 1
 
-      - name: Rebuild README.md (Separate Dipeshkyd Table + Platform & Time + Clickable Channels)
+      - name: Organize Dipeshkyd folder & rebuild Dipeshkyd/README.md + Master README.md
         run: |
           python3 - <<'PY'
-          import pathlib, re
+          import pathlib, re, shutil
+
+          def is_dipeshkyd(slug: str, md_text: str) -> bool:
+              head = "\n".join(md_text.splitlines()[:45]).lower()
+              return "dipeshkyd" in slug.lower() or "dipeshkyd" in head
 
           def split_channel_and_creator(md_text: str) -> tuple[str, str]:
               raw = ""
@@ -165,70 +169,106 @@ jobs:
               return f"{plat} · `{dur}`" if dur else plat
 
           root = pathlib.Path("video-link-to-notes-everything")
+          dip_root = root / "Dipeshkyd"
           root.mkdir(parents=True, exist_ok=True)
-          folders = sorted(
-              p.name
-              for p in root.iterdir()
-              if p.is_dir() and not p.name.startswith(".") and any(p.glob("*.md"))
-          )
+          dip_root.mkdir(parents=True, exist_ok=True)
 
-          dipesh_rows = []
-          other_rows = []
-          for fslug in folders:
-              md_files = sorted((root / fslug).glob("*.md"))
-              md_file = md_files[0] if md_files else None
-              md_name = md_file.name if md_file else f"{fslug}.md"
-              md_text = md_file.read_text(encoding="utf-8", errors="ignore") if md_file else ""
-              ch, cr = split_channel_and_creator(md_text) if md_text else ("—", "—")
-              plat_dur = extract_platform_and_duration(md_text) if md_text else "🎬 Video"
-              row = f"| `{fslug}` | {plat_dur} | {ch} | {cr} | [{md_name}]({fslug}/{md_name}) |"
-              if "dipeshkyd" in fslug.lower() or "dipeshkyd" in ch.lower() or "dipeshkyd" in cr.lower():
-                  dipesh_rows.append(row)
-              else:
-                  other_rows.append(row)
+          # Auto-move any top-level Dipeshkyd folder into Dipeshkyd/ and update URLs
+          for p in sorted(list(root.iterdir())):
+              if not p.is_dir() or p.name in {"Dipeshkyd"} or p.name.startswith("."):
+                  continue
+              mds = sorted(p.glob("*.md"))
+              if not mds:
+                  continue
+              txt = mds[0].read_text(encoding="utf-8", errors="ignore")
+              if is_dipeshkyd(p.name, txt):
+                  dest = dip_root / p.name
+                  if dest.exists():
+                      shutil.rmtree(dest)
+                  shutil.move(str(p), str(dest))
+                  for m in dest.glob("*.md"):
+                      mt = m.read_text(encoding="utf-8", errors="ignore")
+                      mt = mt.replace(f"/video-link-to-notes-everything/{p.name}/", f"/video-link-to-notes-everything/Dipeshkyd/{p.name}/")
+                      m.write_text(mt, encoding="utf-8")
 
-          total = len(dipesh_rows) + len(other_rows)
-          lines = [
+          dip_rows = []
+          for p in sorted(dip_root.iterdir()):
+              if not p.is_dir() or p.name.startswith("."):
+                  continue
+              mds = sorted(p.glob("*.md"))
+              if not mds:
+                  continue
+              md_file = mds[0]
+              md_text = md_file.read_text(encoding="utf-8", errors="ignore")
+              ch, cr = split_channel_and_creator(md_text)
+              plat_dur = extract_platform_and_duration(md_text)
+              dip_rows.append(f"| `{p.name}` | {plat_dur} | {ch} | {cr} | [{md_file.name}]({p.name}/{md_file.name}) |")
+
+          dip_lines = [
               "🚀 **Powered by Genius Trading Wallah** | 🤖 **Telegram Bot:** [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot)",
               "",
-              "# 📚 Video Notes Guides — Master Index",
+              "# 🎬 Dipeshkyd — AI Automation & Documentary Series",
               "",
-              f"All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `{total}` · **Dipeshkyd:** `{len(dipesh_rows)}` · **Others:** `{len(other_rows)}`",
-              "",
-              "## 🎬 Dipeshkyd — AI Automation & Documentary Series",
+              f"Dedicated folder for [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) (`@Dipeshkyd`) guides · **Total Videos:** `{len(dip_rows)}` · [⬅️ Back to Master Index](../README.md)",
               "",
               "| Topic Folder | Platform & Time | Channel | Creator | Open Guide |",
               "| :--- | :--- | :--- | :--- | :--- |",
           ]
-          if dipesh_rows:
-              lines.extend(dipesh_rows)
+          if dip_rows:
+              dip_lines.extend(dip_rows)
           else:
-              lines.append("| — | — | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | *No guides yet* |")
+              dip_lines.append("| — | — | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | *No guides yet* |")
+          dip_lines.append("")
+          (dip_root / "README.md").write_text("\n".join(dip_lines), encoding="utf-8")
 
-          lines.extend([
+          other_rows = []
+          for p in sorted(root.iterdir()):
+              if not p.is_dir() or p.name == "Dipeshkyd" or p.name.startswith("."):
+                  continue
+              mds = sorted(p.glob("*.md"))
+              if not mds:
+                  continue
+              md_file = mds[0]
+              md_text = md_file.read_text(encoding="utf-8", errors="ignore")
+              ch, cr = split_channel_and_creator(md_text)
+              plat_dur = extract_platform_and_duration(md_text)
+              other_rows.append(f"| `{p.name}` | {plat_dur} | {ch} | {cr} | [{md_file.name}]({p.name}/{md_file.name}) |")
+
+          total = len(dip_rows) + len(other_rows)
+          master_lines = [
+              "🚀 **Powered by Genius Trading Wallah** | 🤖 **Telegram Bot:** [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot)",
+              "",
+              "# 📚 Video Notes Guides — Master Index",
+              "",
+              f"All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `{total}` · **Dipeshkyd:** `{len(dip_rows)}` · **Others:** `{len(other_rows)}`",
+              "",
+              "## 🎬 Dedicated Creator Folders",
+              "",
+              "| Creator Folder | Channel | Creator | Videos | Open Folder |",
+              "| :--- | :--- | :--- | :---: | :--- |",
+              f"| 📁 `Dipeshkyd/` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | `{len(dip_rows)}` | [Dipeshkyd/README.md](Dipeshkyd/README.md) |",
               "",
               "## 📱 Other Creators & Tech Guides",
               "",
               "| Topic Folder | Platform & Time | Channel | Creator | Open Guide |",
               "| :--- | :--- | :--- | :--- | :--- |",
-          ])
+          ]
           if other_rows:
-              lines.extend(other_rows)
+              master_lines.extend(other_rows)
           else:
-              lines.append("| — | — | — | — | *No other guides yet* |")
-          lines.append("")
-
-          (root / "README.md").write_text("\n".join(lines), encoding="utf-8")
+              master_lines.append("| — | — | — | — | *No other guides yet* |")
+          master_lines.append("")
+          (root / "README.md").write_text("\n".join(master_lines), encoding="utf-8")
           PY
 
-      - name: Commit & push if README changed
+      - name: Commit & push if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add video-link-to-notes-everything/README.md
+          git add video-link-to-notes-everything
           if git diff --cached --quiet; then
-            echo "README already up to date."
+            echo "Already organized and up to date."
             exit 0
           fi
-          git commit -m "chore(readme): sync video-link-to-notes-everything README"
+          git commit -m "chore(readme): organize Dipeshkyd folder and sync READMEs"
           git push
