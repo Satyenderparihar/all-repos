@@ -2,7 +2,7 @@
 
 # 🎬 Dipeshkyd — AI Automation & Documentary Series
 
-Dedicated folder for [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) (`@Dipeshkyd`) guides · **Total Videos:** `13` · [⬅️ Back to Master Index](../README.md)
+Dedicated folder for [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) (`@Dipeshkyd`) guides · **Total Videos:** `14` · [⬅️ Back to Master Index](../README.md)
 
 | Topic Folder | Platform & Time | Channel | Creator | Open Guide |
 | :--- | :--- | :--- | :--- | :--- |
@@ -12,6 +12,7 @@ Dedicated folder for [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) (`@Dipeshky
 | `deepx_google_flow_antigravity_ai_video_guide` | 📺 YouTube · `09:55` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [deepx_google_flow_antigravity_ai_video_guide.md](deepx_google_flow_antigravity_ai_video_guide/deepx_google_flow_antigravity_ai_video_guide.md) |
 | `facebook_automation_antigravity_android_guide` | 📺 YouTube · `19:00` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [facebook_automation_antigravity_android_guide.md](facebook_automation_antigravity_android_guide/facebook_automation_antigravity_android_guide.md) |
 | `google_antigravity_android_antigem_setup_guide` | 📺 YouTube · `08:00` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [google_antigravity_android_antigem_setup_guide.md](google_antigravity_android_antigem_setup_guide/google_antigravity_android_antigem_setup_guide.md) |
+| `google_antigravity_android_no_laptop_guide` | 📺 YouTube · `05:13` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [google_antigravity_android_no_laptop_guide.md](google_antigravity_android_no_laptop_guide/google_antigravity_android_no_laptop_guide.md) |
 | `google_flow_antigravity_deepx_setup_guide` | 📺 YouTube · `06:33` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [google_flow_antigravity_deepx_setup_guide.md](google_flow_antigravity_deepx_setup_guide/google_flow_antigravity_deepx_setup_guide.md) |
 | `google_gemini_2026_4_big_updates_argon_guide` | 📺 YouTube · `04:26` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [google_gemini_2026_4_big_updates_argon_guide.md](google_gemini_2026_4_big_updates_argon_guide/google_gemini_2026_4_big_updates_argon_guide.md) |
 | `meta_business_suite_android_automation_guide` | 📺 YouTube · `21:30` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [meta_business_suite_android_automation_guide.md](meta_business_suite_android_automation_guide/meta_business_suite_android_automation_guide.md) |
