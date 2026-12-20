@@ -652,7 +652,8 @@ Follow EVERY instruction of the skill below with ZERO skips — produce the exac
 === IMPORTANT EXECUTION RULES (GOLD-STANDARD QUALITY) ===
 1. Create the dedicated folder `yt_guide_<VIDEO_ID_OR_SLUG>/` INSIDE `{OUTPUT_ROOT}` (do not save outside `{OUTPUT_ROOT}`).
    - If Source type is `local_file`, read the source video strictly in place (NEVER modify, move, rename, overwrite, or delete the original file). If no platform upload date exists, use the date from filename/mtime (`YYYY-MM-DD`).
-2. **Complete Audio + Visual Understanding (Zero-Skip):**
+2. **Complete Audio + Visual Understanding (Zero-Skip) — OR Google Docs Prompt Link:**
+   - **If Video source is a Google Docs link (`https://docs.google.com/document/d/<DOC_ID>/...`)**: Skip `yt-dlp`/`ffmpeg` and fetch the full document verbatim via `curl -sL "https://docs.google.com/document/d/<DOC_ID>/export?format=txt"`. Do NOT summarize or omit any prompt/command: include EVERY category and EVERY prompt/command verbatim, add clear Devanagari Hindi step-by-step usage instructions (technical words in English), include a Mermaid workflow diagram, Searchable Tags, Upload Date (today's date in `YYYY-MM-DD`), clickable `Source URL`, and save raw doc text as `full_transcript.txt` (or `full_prompt_doc.txt`) plus `<slug>_guide.md`.
    - For short/medium videos (≤ ~10 min), download the best quality video to `{TMPDIR}` and read it with `read_file` (`VideoOptions`: `ContentLayers=["frames", "audio"]`, appropriate `FPS` like `0.5`) so you catch EVERY spoken sentence AND every on-screen card/command/URL.
    - For YouTube videos (especially > 10 min), fetch subtitles FIRST via `youtube-transcript-api` v1.x (`YouTubeTranscriptApi().fetch(video_id, languages=['hi','en'])`, fallback `get_transcript(...)`) or `yt-dlp --write-auto-sub --write-sub`, capture key chapter/moment screenshots via `ffmpeg`, and inspect EVERY screenshot with `read_file` (do not feed huge >10 min video files into `read_file` VideoOptions).
    - For long videos without subtitles, extract 16kHz mono WAV with `ffmpeg`, split into 45s chunks, and transcribe with `SpeechRecognition`.
@@ -1103,6 +1104,20 @@ DEDICATED_CREATORS: dict[str, dict[str, Any]] = {
             "warpinator",
         ),
     },
+    "Prompts": {
+        "title": "✨ Prompts — AI Video, Image & Flow Command Libraries",
+        "channel_link": "✨ Prompt Library",
+        "handle": "`Multi-Creator`",
+        "keywords": (
+            "docs.google.com/document",
+            "viral_shop_reveal",
+            "flow_video_commands",
+            "prompt_pack",
+            "prompt_library",
+            "prompts_guide",
+            "mj_techmind",
+        ),
+    },
 }
 
 
@@ -1322,6 +1337,8 @@ def _extract_platform_and_duration(md_text: str) -> str:
         plat = "📘 Facebook"
     elif "drive.google.com" in low:
         plat = "📁 Drive"
+    elif "docs.google.com/document" in low:
+        plat = "📄 Google Doc"
     else:
         plat = "🎬 Video"
 
@@ -1676,7 +1693,7 @@ def compress_and_upload_short_to_github_release(
                 "-c:v",
                 "libx264",
                 "-preset",
-                "medium",
+                "veryfast",
                 "-crf",
                 "24",
                 "-pix_fmt",
@@ -1690,7 +1707,7 @@ def compress_and_upload_short_to_github_release(
                 str(tmp_mp4),
             ],
             check=True,
-            timeout=240,
+            timeout=600,
         )
         # If unusually large (>45 MB), re-encode more compactly at 540p CRF 28
         if tmp_mp4.exists() and tmp_mp4.stat().st_size > 45 * 1024 * 1024:
@@ -1708,7 +1725,7 @@ def compress_and_upload_short_to_github_release(
                     "-c:v",
                     "libx264",
                     "-preset",
-                    "medium",
+                    "veryfast",
                     "-crf",
                     "28",
                     "-pix_fmt",
@@ -1722,7 +1739,7 @@ def compress_and_upload_short_to_github_release(
                     str(tmp_mp4_small),
                 ],
                 check=True,
-                timeout=240,
+                timeout=600,
             )
             tmp_mp4_small.replace(tmp_mp4)
 
