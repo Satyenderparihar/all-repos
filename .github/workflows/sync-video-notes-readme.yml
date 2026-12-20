@@ -27,14 +27,73 @@ jobs:
           sparse-checkout-cone-mode: true
           fetch-depth: 1
 
-      - name: Organize Dipeshkyd folder & rebuild Dipeshkyd/README.md + Master README.md
+      - name: Organize Dedicated Creator Folders & Rebuild Chronological READMEs
         run: |
           python3 - <<'PY'
           import pathlib, re, shutil
+          from datetime import datetime
 
-          def is_dipeshkyd(slug: str, md_text: str) -> bool:
+          DEDICATED_CREATORS = {
+              "Dipeshkyd": {
+                  "title": "🎬 Dipeshkyd — AI Automation & Documentary Series",
+                  "channel_link": "[Dipeshkyd](https://www.youtube.com/@Dipeshkyd)",
+                  "handle": "`@Dipeshkyd`",
+                  "keywords": ("dipeshkyd",),
+              },
+              "Bypass_Earning": {
+                  "title": "💰 Bypass Earning — Ads & App Automation Series",
+                  "channel_link": "[Bypass Earning](https://www.youtube.com/@BypassEranig-f3k)",
+                  "handle": "`@BypassEranig-f3k`",
+                  "keywords": ("bypass earning", "bypass_earning", "bypasseranig", "bypass eranig"),
+              },
+          }
+
+          def detect_creator_dir(slug: str, md_text: str) -> str:
               head = "\n".join(md_text.splitlines()[:45]).lower()
-              return "dipeshkyd" in slug.lower() or "dipeshkyd" in head
+              slug_low = slug.lower()
+              for folder_name, cfg in DEDICATED_CREATORS.items():
+                  if any(kw in slug_low or kw in head for kw in cfg["keywords"]):
+                      return folder_name
+              return ""
+
+          def extract_upload_date(md_text: str) -> tuple[str, str]:
+              for ln in md_text.splitlines()[:45]:
+                  if "upload date" not in ln.lower() and "uploaded" not in ln.lower():
+                      continue
+                  clean = ln.replace("`", " ")
+                  m_iso = re.search(r"\b(20\d{2})[-/](\d{1,2})[-/](\d{1,2})\b", clean)
+                  if m_iso:
+                      try:
+                          dt = datetime(int(m_iso.group(1)), int(m_iso.group(2)), int(m_iso.group(3)))
+                          return dt.strftime("%Y-%m-%d"), dt.strftime("%d %b %Y")
+                      except ValueError:
+                          pass
+                  m_num = re.search(r"\b(20\d{2})(\d{2})(\d{2})\b", clean)
+                  if m_num:
+                      try:
+                          dt = datetime(int(m_num.group(1)), int(m_num.group(2)), int(m_num.group(3)))
+                          return dt.strftime("%Y-%m-%d"), dt.strftime("%d %b %Y")
+                      except ValueError:
+                          pass
+                  m_dmy = re.search(r"\b(\d{1,2})\s+([A-Za-z]{3,9})\s+(20\d{2})\b", clean)
+                  if m_dmy:
+                      raw_d = f"{m_dmy.group(1)} {m_dmy.group(2)} {m_dmy.group(3)}"
+                      for fmt in ("%d %B %Y", "%d %b %Y"):
+                          try:
+                              dt = datetime.strptime(raw_d, fmt)
+                              return dt.strftime("%Y-%m-%d"), dt.strftime("%d %b %Y")
+                          except ValueError:
+                              pass
+                  m_mdy = re.search(r"\b([A-Za-z]{3,9})\s+(\d{1,2}),?\s+(20\d{2})\b", clean)
+                  if m_mdy:
+                      raw_d = f"{m_mdy.group(1)} {m_mdy.group(2)} {m_mdy.group(3)}"
+                      for fmt in ("%B %d %Y", "%b %d %Y"):
+                          try:
+                              dt = datetime.strptime(raw_d, fmt)
+                              return dt.strftime("%Y-%m-%d"), dt.strftime("%d %b %Y")
+                          except ValueError:
+                              pass
+              return "9999-99-99", "—"
 
           def split_channel_and_creator(md_text: str) -> tuple[str, str]:
               raw = ""
@@ -169,94 +228,129 @@ jobs:
               return f"{plat} · `{dur}`" if dur else plat
 
           root = pathlib.Path("video-link-to-notes-everything")
-          dip_root = root / "Dipeshkyd"
           root.mkdir(parents=True, exist_ok=True)
-          dip_root.mkdir(parents=True, exist_ok=True)
+          for cdir in DEDICATED_CREATORS:
+              (root / cdir).mkdir(parents=True, exist_ok=True)
 
-          # Auto-move any top-level Dipeshkyd folder into Dipeshkyd/ and update URLs
+          # Auto-move any stray top-level dedicated creator folder into its Creator folder
+          reserved = set(DEDICATED_CREATORS.keys())
           for p in sorted(list(root.iterdir())):
-              if not p.is_dir() or p.name in {"Dipeshkyd"} or p.name.startswith("."):
+              if not p.is_dir() or p.name in reserved or p.name.startswith("."):
                   continue
               mds = sorted(p.glob("*.md"))
               if not mds:
                   continue
               txt = mds[0].read_text(encoding="utf-8", errors="ignore")
-              if is_dipeshkyd(p.name, txt):
-                  dest = dip_root / p.name
+              cdir = detect_creator_dir(p.name, txt)
+              if cdir:
+                  dest = root / cdir / p.name
                   if dest.exists():
                       shutil.rmtree(dest)
                   shutil.move(str(p), str(dest))
                   for m in dest.glob("*.md"):
                       mt = m.read_text(encoding="utf-8", errors="ignore")
-                      mt = mt.replace(f"/video-link-to-notes-everything/{p.name}/", f"/video-link-to-notes-everything/Dipeshkyd/{p.name}/")
+                      mt = mt.replace(
+                          f"/video-link-to-notes-everything/{p.name}/",
+                          f"/video-link-to-notes-everything/{cdir}/{p.name}/",
+                      )
                       m.write_text(mt, encoding="utf-8")
 
-          dip_rows = []
-          for p in sorted(dip_root.iterdir()):
-              if not p.is_dir() or p.name.startswith("."):
-                  continue
-              mds = sorted(p.glob("*.md"))
-              if not mds:
-                  continue
-              md_file = mds[0]
-              md_text = md_file.read_text(encoding="utf-8", errors="ignore")
-              ch, cr = split_channel_and_creator(md_text)
-              plat_dur = extract_platform_and_duration(md_text)
-              dip_rows.append(f"| `{p.name}` | {plat_dur} | {ch} | {cr} | [{md_file.name}]({p.name}/{md_file.name}) |")
+          creator_counts = {}
+          for cdir, cfg in DEDICATED_CREATORS.items():
+              croot = root / cdir
+              parsed = []
+              for p in sorted(croot.iterdir()):
+                  if not p.is_dir() or p.name.startswith("."):
+                      continue
+                  mds = sorted(p.glob("*.md"))
+                  if not mds:
+                      continue
+                  md_file = mds[0]
+                  md_text = md_file.read_text(encoding="utf-8", errors="ignore")
+                  iso_dt, disp_dt = extract_upload_date(md_text)
+                  ch, cr = split_channel_and_creator(md_text)
+                  plat_dur = extract_platform_and_duration(md_text)
+                  parsed.append((iso_dt, p.name, disp_dt, plat_dur, ch, cr, md_file.name))
 
-          dip_lines = [
-              "🚀 **Powered by Genius Trading Wallah** | 🤖 **Telegram Bot:** [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot)",
-              "",
-              "# 🎬 Dipeshkyd — AI Automation & Documentary Series",
-              "",
-              f"Dedicated folder for [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) (`@Dipeshkyd`) guides · **Total Videos:** `{len(dip_rows)}` · [⬅️ Back to Master Index](../README.md)",
-              "",
-              "| Topic Folder | Platform & Time | Channel | Creator | Open Guide |",
-              "| :--- | :--- | :--- | :--- | :--- |",
-          ]
-          if dip_rows:
-              dip_lines.extend(dip_rows)
-          else:
-              dip_lines.append("| — | — | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | *No guides yet* |")
-          dip_lines.append("")
-          (dip_root / "README.md").write_text("\n".join(dip_lines), encoding="utf-8")
+              # Chronological: Oldest (Step 1) on top -> Latest at bottom
+              parsed.sort(key=lambda x: (x[0], x[1]))
+              creator_counts[cdir] = len(parsed)
 
-          other_rows = []
+              clines = [
+                  "🚀 **Powered by Genius Trading Wallah** | 🤖 **Telegram Bot:** [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot)",
+                  "",
+                  f"# {cfg['title']}",
+                  "",
+                  f"Dedicated folder for {cfg['channel_link']} ({cfg['handle']}) guides · **Total Videos:** `{len(parsed)}` · **Order:** Oldest → Latest (Step-by-Step) · [⬅️ Back to Master Index](../README.md)",
+                  "",
+                  "| # | Topic Folder | Upload Date | Platform & Time | Channel | Creator | Open Guide |",
+                  "| :-: | :--- | :---: | :--- | :--- | :--- | :--- |",
+              ]
+              if parsed:
+                  for idx, (_iso, fslug, disp_dt, plat_dur, ch, cr, md_name) in enumerate(parsed, 1):
+                      clines.append(
+                          f"| {idx} | `{fslug}` | `{disp_dt}` | {plat_dur} | {ch} | {cr} | [{md_name}]({fslug}/{md_name}) |"
+                      )
+              else:
+                  clines.append(
+                      f"| — | — | — | — | {cfg['channel_link']} | {cfg['handle']} | *No guides yet* |"
+                  )
+              clines.append("")
+              (croot / "README.md").write_text("\n".join(clines), encoding="utf-8")
+
+          parsed_other = []
           for p in sorted(root.iterdir()):
-              if not p.is_dir() or p.name == "Dipeshkyd" or p.name.startswith("."):
+              if not p.is_dir() or p.name in reserved or p.name.startswith("."):
                   continue
               mds = sorted(p.glob("*.md"))
               if not mds:
                   continue
               md_file = mds[0]
               md_text = md_file.read_text(encoding="utf-8", errors="ignore")
+              iso_dt, disp_dt = extract_upload_date(md_text)
               ch, cr = split_channel_and_creator(md_text)
               plat_dur = extract_platform_and_duration(md_text)
-              other_rows.append(f"| `{p.name}` | {plat_dur} | {ch} | {cr} | [{md_file.name}]({p.name}/{md_file.name}) |")
+              parsed_other.append((iso_dt, p.name, disp_dt, plat_dur, ch, cr, md_file.name))
 
-          total = len(dip_rows) + len(other_rows)
+          parsed_other.sort(key=lambda x: (x[0], x[1]))
+          ded_total = sum(creator_counts.values())
+          total = ded_total + len(parsed_other)
+          counts_summary = " · ".join(
+              f"**{cdir}:** `{creator_counts.get(cdir, 0)}`" for cdir in DEDICATED_CREATORS
+          )
+
           master_lines = [
               "🚀 **Powered by Genius Trading Wallah** | 🤖 **Telegram Bot:** [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot)",
               "",
               "# 📚 Video Notes Guides — Master Index",
               "",
-              f"All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `{total}` · **Dipeshkyd:** `{len(dip_rows)}` · **Others:** `{len(other_rows)}`",
+              f"All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `{total}` · {counts_summary} · **Others:** `{len(parsed_other)}`",
               "",
               "## 🎬 Dedicated Creator Folders",
               "",
               "| Creator Folder | Channel | Creator | Videos | Open Folder |",
               "| :--- | :--- | :--- | :---: | :--- |",
-              f"| 📁 `Dipeshkyd/` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | `{len(dip_rows)}` | [Dipeshkyd/README.md](Dipeshkyd/README.md) |",
+          ]
+          for cdir, cfg in DEDICATED_CREATORS.items():
+              cnt = creator_counts.get(cdir, 0)
+              master_lines.append(
+                  f"| 📁 `{cdir}/` | {cfg['channel_link']} | {cfg['handle']} | `{cnt}` | [{cdir}/README.md]({cdir}/README.md) |"
+              )
+
+          master_lines.extend([
               "",
               "## 📱 Other Creators & Tech Guides",
               "",
-              "| Topic Folder | Platform & Time | Channel | Creator | Open Guide |",
-              "| :--- | :--- | :--- | :--- | :--- |",
-          ]
-          if other_rows:
-              master_lines.extend(other_rows)
+              "| # | Topic Folder | Upload Date | Platform & Time | Channel | Creator | Open Guide |",
+              "| :-: | :--- | :---: | :--- | :--- | :--- | :--- |",
+          ])
+          if parsed_other:
+              for idx, (_iso, fslug, disp_dt, plat_dur, ch, cr, md_name) in enumerate(parsed_other, 1):
+                  master_lines.append(
+                      f"| {idx} | `{fslug}` | `{disp_dt}` | {plat_dur} | {ch} | {cr} | [{md_name}]({fslug}/{md_name}) |"
+                  )
           else:
-              master_lines.append("| — | — | — | — | *No other guides yet* |")
+              master_lines.append("| — | — | — | — | — | — | *No other guides yet* |")
           master_lines.append("")
           (root / "README.md").write_text("\n".join(master_lines), encoding="utf-8")
           PY
@@ -270,5 +364,5 @@ jobs:
             echo "Already organized and up to date."
             exit 0
           fi
-          git commit -m "chore(readme): organize Dipeshkyd folder and sync READMEs"
+          git commit -m "chore(readme): sort by upload date oldest->latest and sync creator folders"
           git push
