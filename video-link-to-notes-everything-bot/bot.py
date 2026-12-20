@@ -1315,7 +1315,19 @@ def _extract_video_link(md_text: str) -> str:
         low = ln.lower()
         if "source file" in low or "open formatted guide on github" in low:
             continue
-        if any(k in low for k in ("source url", "video url", "watch url", "original video")):
+        if any(
+            k in low
+            for k in (
+                "source url",
+                "source video",
+                "watch video",
+                "video url",
+                "watch url",
+                "original video",
+                "youtube url",
+                "reel url",
+            )
+        ):
             m_md = re.search(r"\((https?://[^)\s]+)\)", ln)
             url = m_md.group(1).strip() if m_md else ""
             if not url:
