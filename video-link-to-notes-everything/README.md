@@ -15,5 +15,5 @@ All guides published by **Genius Trading Wallah** via [@videolinktonoteseverythi
 
 | # | Topic Folder | Upload Date | Platform & Time | Channel | Creator | Open Guide |
 | :-: | :--- | :---: | :--- | :--- | :--- | :--- |
-| 1 | `glass_dock_windows_liquid_glass_guide` | `19 Dec 2026` | 📱 IG Reel · `00:30` | [PS Tech and AI](https://www.instagram.com/ps.tech.ai/) | `@ps.tech.ai` | [glass_dock_windows_liquid_glass_guide.md](glass_dock_windows_liquid_glass_guide/glass_dock_windows_liquid_glass_guide.md) |
-| 2 | `syncthing_phone_to_laptop_auto_sync_guide` | `20 Dec 2026` | 🎬 Video · `00:29` | — | — | [syncthing_phone_to_laptop_auto_sync_guide.md](syncthing_phone_to_laptop_auto_sync_guide/syncthing_phone_to_laptop_auto_sync_guide.md) |
+| 1 | `syncthing_phone_to_laptop_auto_sync_guide` | `20 Dec 2026` | 🎬 Video · `00:29` | — | — | [syncthing_phone_to_laptop_auto_sync_guide.md](syncthing_phone_to_laptop_auto_sync_guide/syncthing_phone_to_laptop_auto_sync_guide.md) |
+| 2 | `glass_dock_windows_liquid_glass_guide` | `19 Dec 2026` | 📱 IG Reel · `00:30` | [PS Tech and AI](https://www.instagram.com/ps.tech.ai/) | `@ps.tech.ai` | [glass_dock_windows_liquid_glass_guide.md](glass_dock_windows_liquid_glass_guide/glass_dock_windows_liquid_glass_guide.md) |

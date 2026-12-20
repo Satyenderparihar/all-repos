@@ -2,7 +2,7 @@
 
 # 💰 Bypass Earning — Ads & App Automation Series
 
-Dedicated folder for [Bypass Earning](https://www.youtube.com/@BypassEranig-f3k) (`@BypassEranig-f3k`) guides · **Total Videos:** `1` · **Order:** Oldest → Latest (Step-by-Step) · [⬅️ Back to Master Index](../README.md)
+Dedicated folder for [Bypass Earning](https://www.youtube.com/@BypassEranig-f3k) (`@BypassEranig-f3k`) guides · **Total Videos:** `1` · **Order:** Latest → Oldest (Newest First) · [⬅️ Back to Master Index](../README.md)
 
 | # | Topic Folder | Upload Date | Platform & Time | Channel | Creator | Open Guide |
 | :-: | :--- | :---: | :--- | :--- | :--- | :--- |
