@@ -14,6 +14,6 @@ All guides published by **Genius Trading Wallah** via [@videolinktonoteseverythi
 
 ## 📱 Other Creators & Tech Guides
 
-| # | Topic Folder | Upload Date | Platform & Time | Channel | Creator | Open Guide |
-| :-: | :--- | :---: | :--- | :--- | :--- | :--- |
-| 1 | `glass_dock_windows_liquid_glass_guide` | `19 Dec 2026` | 📱 IG Reel · `00:30` | [PS Tech and AI](https://www.instagram.com/ps.tech.ai/) | `@ps.tech.ai` | [glass_dock_windows_liquid_glass_guide.md](glass_dock_windows_liquid_glass_guide/glass_dock_windows_liquid_glass_guide.md) |
+| # | Topic Folder | Upload Date | Platform & Time | Video | Channel | Creator | Open Guide |
+| :-: | :--- | :---: | :--- | :---: | :--- | :--- | :--- |
+| 1 | `glass_dock_windows_liquid_glass_guide` | `19 Dec 2026` | 📱 IG Reel · `00:30` | [▶️ Watch](https://www.instagram.com/reel/DhHXEcBSzbZ/?hvrq=MXE4bDZnZnQ1ejd0OQ==) | [PS Tech and AI](https://www.instagram.com/ps.tech.ai/) | `@ps.tech.ai` | [glass_dock_windows_liquid_glass_guide.md](glass_dock_windows_liquid_glass_guide/glass_dock_windows_liquid_glass_guide.md) |
