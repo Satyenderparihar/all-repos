@@ -28,6 +28,11 @@ DEDICATED_META = {
         "desc": "Zero-cloud phone-to-laptop sync & wireless transfer tools",
         "badge": "🔄 Tool Guides",
     },
+    "Prompts": {
+        "title": "✨ Prompts — AI Video, Image & Flow Command Libraries",
+        "desc": "Google Flow, shop reveal & AI video/automation prompt packs",
+        "badge": "✨ Prompt Library",
+    },
 }
 
 COMMON_CSS = """
@@ -573,8 +578,11 @@ def render_cards(items: list[dict]) -> str:
         return "<p style='color:var(--muted)'>No guides yet.</p>"
     cards = []
     for it in items:
-        badge = "🎬 Inline MP4" if it["has_mp4"] else ("📺 YouTube Embed" if it["has_yt"] else "📱 Reel / Guide")
-        thumb_html = f'<img class="thumb" loading="lazy" src="{html.escape(it["thumb"])}" alt="{html.escape(it["title"])}" />' if it["thumb"] else ""
+        badge = "🎬 Inline MP4" if it["has_mp4"] else ("📺 YouTube Embed" if it["has_yt"] else ("✨ Prompt Pack" if it["category"] == "Prompts" else "📱 Reel / Guide"))
+        if it["thumb"]:
+            thumb_html = f'<img class="thumb" loading="lazy" src="{html.escape(it["thumb"])}" alt="{html.escape(it["title"])}" />'
+        else:
+            thumb_html = f'<div class="thumb" style="display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#1e3a8a,#312e81);color:#e0e7ff;font-weight:700;font-size:15px;padding:12px;text-align:center;">{badge}</div>'
         dur_html = f'<span>⏱️ {html.escape(it["dur"])}</span>' if it["dur"] else ""
         cards.append(f"""
 <div class="card" data-search="{html.escape((it['title'] + ' ' + it['slug'] + ' ' + it['category']).lower())}">
