@@ -1364,6 +1364,15 @@ def _extract_video_link(md_text: str) -> str:
     return "—"
 
 
+def _github_pages_guide_url(prefix: str) -> str:
+    """Return the GitHub Pages Blog URL for a published guide prefix."""
+    if not GITHUB_ASSETS_REPO or "/" not in GITHUB_ASSETS_REPO:
+        return ""
+    owner, repo_name = GITHUB_ASSETS_REPO.split("/", 1)
+    clean_prefix = prefix.strip("/")
+    return f"https://{owner.lower()}.github.io/{repo_name}/{clean_prefix}/"
+
+
 def _build_creator_readme_text(
     creator_dir: str, entries: list[tuple[str, str, str]]
 ) -> str:
@@ -1396,8 +1405,14 @@ def _build_creator_readme_text(
     if parsed:
         for idx, (_iso, fslug, disp_dt, plat_dur, vid_link, ch, cr, md_name) in enumerate(parsed):
             num = len(parsed) - idx
+            blog_u = _github_pages_guide_url(_assets_repo_prefix(fslug, creator_dir))
+            guide_cell = (
+                f"[🌐 Blog]({blog_u}) · [📄 MD]({fslug}/{md_name})"
+                if blog_u
+                else f"[{md_name}]({fslug}/{md_name})"
+            )
             lines.append(
-                f"| {num} | `{fslug}` | `{disp_dt}` | {plat_dur} | {vid_link} | {ch} | {cr} | [{md_name}]({fslug}/{md_name}) |"
+                f"| {num} | `{fslug}` | `{disp_dt}` | {plat_dur} | {vid_link} | {ch} | {cr} | {guide_cell} |"
             )
     else:
         lines.append(
@@ -1453,8 +1468,14 @@ def _build_master_readme_text(
     ])
     if parsed_other:
         for idx, (_iso, fslug, disp_dt, plat_dur, vid_link, ch, cr, md_name) in enumerate(parsed_other, 1):
+            blog_u = _github_pages_guide_url(_assets_repo_prefix(fslug, ""))
+            guide_cell = (
+                f"[🌐 Blog]({blog_u}) · [📄 MD]({fslug}/{md_name})"
+                if blog_u
+                else f"[{md_name}]({fslug}/{md_name})"
+            )
             lines.append(
-                f"| {idx} | `{fslug}` | `{disp_dt}` | {plat_dur} | {vid_link} | {ch} | {cr} | [{md_name}]({fslug}/{md_name}) |"
+                f"| {idx} | `{fslug}` | `{disp_dt}` | {plat_dur} | {vid_link} | {ch} | {cr} | {guide_cell} |"
             )
     else:
         lines.append("| — | — | — | — | — | — | — | *No other guides yet* |")
@@ -1766,26 +1787,27 @@ def compress_and_upload_short_to_github_release(
 
 
 def _inject_video_watch_link(md_text: str, video_url: str) -> str:
-    """Inject a clickable Source Video row into the guide header if missing."""
+    """Inject a clickable inline Blog video player row into the guide header if missing."""
     if not video_url or video_url in md_text:
         return md_text
+    link_label = f"[▶️ Watch Inline on Blog (Zero Download)]({video_url})"
     lines = md_text.splitlines()
     for i, ln in enumerate(lines[:45]):
         low = ln.lower()
         if "source file" in low:
             if ln.lstrip().startswith("|"):
-                lines.insert(i + 1, f"| **🎬 Source Video** | [▶️ Watch Compressed Video (MP4)]({video_url}) |")
+                lines.insert(i + 1, f"| **🎬 Source Video** | {link_label} |")
             else:
-                lines.insert(i + 1, f"- **🎬 Source Video:** [▶️ Watch Compressed Video (MP4)]({video_url})")
+                lines.insert(i + 1, f"- **🎬 Source Video:** {link_label}")
             return "\n".join(lines) + ("\n" if md_text.endswith("\n") else "")
     for i, ln in enumerate(lines[:45]):
         if "upload date" in ln.lower():
             if ln.lstrip().startswith("|"):
-                lines.insert(i + 1, f"| **🎬 Source Video** | [▶️ Watch Compressed Video (MP4)]({video_url}) |")
+                lines.insert(i + 1, f"| **🎬 Source Video** | {link_label} |")
             else:
-                lines.insert(i + 1, f"- **🎬 Source Video:** [▶️ Watch Compressed Video (MP4)]({video_url})")
+                lines.insert(i + 1, f"- **🎬 Source Video:** {link_label}")
             return "\n".join(lines) + ("\n" if md_text.endswith("\n") else "")
-    return f"> **🎬 Source Video:** [▶️ Watch Compressed Video (MP4)]({video_url})\n\n" + md_text
+    return f"> **🎬 Source Video:** {link_label}\n\n" + md_text
 
 
 def build_self_contained_md(
@@ -1817,19 +1839,23 @@ def build_self_contained_md(
     safe_slug = re.sub(r"[^A-Za-z0-9._-]", "_", md_path.stem)
     safe_md = f"{safe_slug}.md"
 
+    creator_dir = _detect_creator_dir(safe_slug, content)
+    prefix = _assets_repo_prefix(safe_slug, creator_dir=creator_dir)
+    raw_base = f"https://raw.githubusercontent.com/{GITHUB_ASSETS_REPO}/{GITHUB_ASSETS_BRANCH}/{prefix}/screenshots"
+    web_url = f"https://github.com/{GITHUB_ASSETS_REPO}/blob/{GITHUB_ASSETS_BRANCH}/{prefix}/{safe_md}"
+    blog_url = _github_pages_guide_url(prefix)
+
     video_archive_url: Optional[str] = None
     if source_video and source_video.exists() and GITHUB_ASSETS_REPO:
-        video_archive_url = compress_and_upload_short_to_github_release(source_video, safe_slug)
-        if video_archive_url:
+        uploaded_asset_url = compress_and_upload_short_to_github_release(source_video, safe_slug)
+        if uploaded_asset_url:
+            video_archive_url = f"{blog_url}#video" if blog_url else uploaded_asset_url
             content = _inject_video_watch_link(content, video_archive_url)
             try:
                 md_path.write_text(content, encoding="utf-8")
             except Exception:
                 pass
-    creator_dir = _detect_creator_dir(safe_slug, content)
-    prefix = _assets_repo_prefix(safe_slug, creator_dir=creator_dir)
-    raw_base = f"https://raw.githubusercontent.com/{GITHUB_ASSETS_REPO}/{GITHUB_ASSETS_BRANCH}/{prefix}/screenshots"
-    web_url = f"https://github.com/{GITHUB_ASSETS_REPO}/blob/{GITHUB_ASSETS_BRANCH}/{prefix}/{safe_md}"
+    inline_watch_url = video_archive_url or blog_url
 
     # Collect referenced + extra screenshots once
     ref_names: set[str] = set()
@@ -1914,7 +1940,8 @@ def build_self_contained_md(
             transcript_embedded = True
 
     if GITHUB_ASSETS_REPO and web_url not in updated_fast:
-        banner = f"> 🚀 **Genius Trading Wallah** • 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub]({web_url})\n\n"
+        blog_part = f"🌐 **Blog & Inline Player:** [Open Blog View]({blog_url}) • " if blog_url else ""
+        banner = f"> 🚀 **Genius Trading Wallah** • {blog_part}📄 **Best View (GitHub MD):** [Open formatted guide on GitHub]({web_url})\n\n"
         lines = updated_fast.splitlines(keepends=True)
         if lines and lines[0].lstrip().startswith("#"):
             updated_fast = lines[0] + "\n" + banner + "".join(lines[1:])
@@ -1937,7 +1964,7 @@ def build_self_contained_md(
                     pass
             out_path = TMPDIR / safe_md
             out_path.write_text(updated_fast, encoding="utf-8")
-            return out_path, embedded_count, transcript_embedded, published_url, video_archive_url
+            return out_path, embedded_count, transcript_embedded, published_url, inline_watch_url
 
     # Fallback: per-file gh api / Base64 if git push failed
     fb_count = 0
@@ -1991,7 +2018,7 @@ def build_self_contained_md(
     out_path = TMPDIR / safe_md
     out_path.write_text(updated_fb, encoding="utf-8")
     published_url = publish_md_to_github(out_path, safe_slug)
-    return out_path, fb_count, transcript_embedded, published_url, video_archive_url
+    return out_path, fb_count, transcript_embedded, published_url, inline_watch_url
 
 
 def parse_agy_output(raw_stdout: str) -> tuple[str, Optional[str]]:
@@ -2461,10 +2488,10 @@ class VideoNotesBot:
                         extras.append("full transcript")
                     if extras:
                         caption_parts.append("Includes: " + " + ".join(extras))
-                    if gh_url:
-                        caption_parts.append(f"🌐 View with images: {gh_url}")
                     if vid_url:
-                        caption_parts.append(f"🎬 Watch compressed video: {vid_url}")
+                        caption_parts.append(f"▶️ Blog & Inline Video: {vid_url}")
+                    if gh_url:
+                        caption_parts.append(f"📄 GitHub MD: {gh_url}")
                     self.api.send_chat_action(chat_id, "upload_document")
                     self.api.send_document(
                         chat_id, bundled, caption="\n".join(caption_parts)
