@@ -651,6 +651,7 @@ Follow EVERY instruction of the skill below with ZERO skips — produce the exac
 {extra}
 === IMPORTANT EXECUTION RULES (GOLD-STANDARD QUALITY) ===
 1. Create the dedicated folder `yt_guide_<VIDEO_ID_OR_SLUG>/` INSIDE `{OUTPUT_ROOT}` (do not save outside `{OUTPUT_ROOT}`).
+   - If Source type is `local_file`, read the source video strictly in place (NEVER modify, move, rename, overwrite, or delete the original file). If no platform upload date exists, use the date from filename/mtime (`YYYY-MM-DD`).
 2. **Complete Audio + Visual Understanding (Zero-Skip):**
    - For short/medium videos (≤ ~10 min), download the best quality video to `{TMPDIR}` and read it with `read_file` (`VideoOptions`: `ContentLayers=["frames", "audio"]`, appropriate `FPS` like `0.5`) so you catch EVERY spoken sentence AND every on-screen card/command/URL.
    - For YouTube videos (especially > 10 min), fetch subtitles FIRST via `youtube-transcript-api` v1.x (`YouTubeTranscriptApi().fetch(video_id, languages=['hi','en'])`, fallback `get_transcript(...)`) or `yt-dlp --write-auto-sub --write-sub`, capture key chapter/moment screenshots via `ffmpeg`, and inspect EVERY screenshot with `read_file` (do not feed huge >10 min video files into `read_file` VideoOptions).
@@ -2519,14 +2520,16 @@ class VideoNotesBot:
                         except Exception as e:
                             log(f"Inbox banner send warning: {e}")
                     total = len(urls)
+                    explicit_stype = str(data.get("source_type") or "").strip()
                     for idx, u in enumerate(urls, 1):
                         lbl = f"[{idx}/{total}] " if total > 1 else ""
+                        stype = explicit_stype or ("local_file" if u.startswith("/") else "url")
                         self._enqueue_job(
                             chat_id=chat_id,
                             user_id=chat_id,
                             message_id=0,
                             source=u,
-                            source_type="url",
+                            source_type=stype,
                             user_note=note,
                             batch_label=lbl,
                         )
