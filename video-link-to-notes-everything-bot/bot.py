@@ -663,7 +663,7 @@ Follow EVERY instruction of the skill below with ZERO skips — produce the exac
    - If the video mentions ANY GitHub repo, CLI, skill, tool, or website — especially when an install command is missing, shortened, or cut off — verify it LIVE using `gh api repos/<owner>/<repo>` (stars, license, description) and fetch its official README install/usage section (or use `search_web` for non-GitHub tools).
    - Clearly note whenever the video's command differs from the latest official README (and include both when helpful).
 5. **Exact `.md` Guide Blueprint (match `10_secret_github_repos_for_claude_guide.md` quality):**
-   - Header Metadata (Video Title, Creator/Channel, Duration, Resolution, Upload Date, clickable Source URL, `full_transcript.txt` link, Difficulty & Setup Time, `#Tags`)
+   - Header Metadata (Video Title, Creator/Channel with clickable profile link, Duration, Resolution, Upload Date in `YYYY-MM-DD` format from yt-dlp `upload_date`, clickable Source URL, `full_transcript.txt` link, Difficulty & Setup Time, `#Tags`)
    - `⚡ 1-Minute Quick Summary (TL;DR)` (3–4 punchy bullets)
    - `⏱️ Timestamp Index` (table; for Reels/non-`?t=` platforms link local `#section` anchors + note timestamps)
    - `🧰 Overview & All Tools Table` (with Category, live GitHub Stars/License when applicable, Purpose, Official Links) + **Mermaid Workflow Diagram** (`flowchart LR` / `flowchart TD`)
@@ -1065,9 +1065,77 @@ def _gh_api_json(endpoint: str, method: str = "GET", payload: Optional[dict[str,
     return json.loads(p.stdout) if p.stdout.strip() else {}
 
 
-def _is_dipeshkyd_guide(topic_slug: str, md_text: str) -> bool:
+DEDICATED_CREATORS: dict[str, dict[str, Any]] = {
+    "Dipeshkyd": {
+        "title": "🎬 Dipeshkyd — AI Automation & Documentary Series",
+        "channel_link": "[Dipeshkyd](https://www.youtube.com/@Dipeshkyd)",
+        "handle": "`@Dipeshkyd`",
+        "keywords": ("dipeshkyd",),
+    },
+    "Bypass_Earning": {
+        "title": "💰 Bypass Earning — Ads & App Automation Series",
+        "channel_link": "[Bypass Earning](https://www.youtube.com/@BypassEranig-f3k)",
+        "handle": "`@BypassEranig-f3k`",
+        "keywords": (
+            "bypass earning",
+            "bypass_earning",
+            "bypasseranig",
+            "bypass eranig",
+        ),
+    },
+}
+
+
+def _detect_creator_dir(topic_slug: str, md_text: str) -> str:
     head = "\n".join(md_text.splitlines()[:45]).lower()
-    return "dipeshkyd" in topic_slug.lower() or "dipeshkyd" in head
+    slug_low = topic_slug.lower()
+    for folder_name, cfg in DEDICATED_CREATORS.items():
+        if any(kw in slug_low or kw in head for kw in cfg["keywords"]):
+            return folder_name
+    return ""
+
+
+def _extract_upload_date(md_text: str) -> tuple[str, str]:
+    """Return (sort_iso 'YYYY-MM-DD', display_date 'DD Mon YYYY') from guide header."""
+    for ln in md_text.splitlines()[:45]:
+        if "upload date" not in ln.lower() and "uploaded" not in ln.lower():
+            continue
+        clean = ln.replace("`", " ")
+        m_iso = re.search(r"\b(20\d{2})[-/](\d{1,2})[-/](\d{1,2})\b", clean)
+        if m_iso:
+            y, m, d = int(m_iso.group(1)), int(m_iso.group(2)), int(m_iso.group(3))
+            try:
+                dt = datetime(y, m, d)
+                return dt.strftime("%Y-%m-%d"), dt.strftime("%d %b %Y")
+            except ValueError:
+                pass
+        m_num = re.search(r"\b(20\d{2})(\d{2})(\d{2})\b", clean)
+        if m_num:
+            y, m, d = int(m_num.group(1)), int(m_num.group(2)), int(m_num.group(3))
+            try:
+                dt = datetime(y, m, d)
+                return dt.strftime("%Y-%m-%d"), dt.strftime("%d %b %Y")
+            except ValueError:
+                pass
+        m_dmy = re.search(r"\b(\d{1,2})\s+([A-Za-z]{3,9})\s+(20\d{2})\b", clean)
+        if m_dmy:
+            raw_d = f"{m_dmy.group(1)} {m_dmy.group(2)} {m_dmy.group(3)}"
+            for fmt in ("%d %B %Y", "%d %b %Y"):
+                try:
+                    dt = datetime.strptime(raw_d, fmt)
+                    return dt.strftime("%Y-%m-%d"), dt.strftime("%d %b %Y")
+                except ValueError:
+                    pass
+        m_mdy = re.search(r"\b([A-Za-z]{3,9})\s+(\d{1,2}),?\s+(20\d{2})\b", clean)
+        if m_mdy:
+            raw_d = f"{m_mdy.group(1)} {m_mdy.group(2)} {m_mdy.group(3)}"
+            for fmt in ("%B %d %Y", "%b %d %Y"):
+                try:
+                    dt = datetime.strptime(raw_d, fmt)
+                    return dt.strftime("%Y-%m-%d"), dt.strftime("%d %b %Y")
+                except ValueError:
+                    pass
+    return "9999-99-99", "—"
 
 
 def _assets_repo_prefix(topic_slug: str, creator_dir: str = "") -> str:
@@ -1221,65 +1289,98 @@ def _extract_platform_and_duration(md_text: str) -> str:
     return f"{plat} · `{dur}`" if dur else plat
 
 
-def _build_dipeshkyd_readme_text(entries: list[tuple[str, str, str]]) -> str:
-    """Build dedicated Dipeshkyd/README.md with Platform & Time, clickable Channel, Creator."""
-    rows: list[str] = []
-    for fslug, md_name, md_text in sorted(entries, key=lambda x: x[0]):
-        ch, cr = _split_channel_and_creator(md_text) if md_text else ("[Dipeshkyd](https://www.youtube.com/@Dipeshkyd)", "`@Dipeshkyd`")
+def _build_creator_readme_text(
+    creator_dir: str, entries: list[tuple[str, str, str]]
+) -> str:
+    """Build dedicated Creator/README.md sorted oldest -> newest with Upload Date column."""
+    cfg = DEDICATED_CREATORS[creator_dir]
+    parsed = []
+    for fslug, md_name, md_text in entries:
+        iso_dt, disp_dt = _extract_upload_date(md_text) if md_text else ("9999-99-99", "—")
+        ch, cr = (
+            _split_channel_and_creator(md_text)
+            if md_text
+            else (cfg["channel_link"], cfg["handle"])
+        )
         plat_dur = _extract_platform_and_duration(md_text) if md_text else "📺 YouTube"
-        rows.append(f"| `{fslug}` | {plat_dur} | {ch} | {cr} | [{md_name}]({fslug}/{md_name}) |")
+        parsed.append((iso_dt, fslug, disp_dt, plat_dur, ch, cr, md_name))
+
+    # Chronological order: oldest (Step 1) at TOP -> newest (today) at BOTTOM
+    parsed.sort(key=lambda x: (x[0], x[1]))
 
     lines = [
         "🚀 **Powered by Genius Trading Wallah** | 🤖 **Telegram Bot:** [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot)",
         "",
-        "# 🎬 Dipeshkyd — AI Automation & Documentary Series",
+        f"# {cfg['title']}",
         "",
-        f"Dedicated folder for [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) (`@Dipeshkyd`) guides · **Total Videos:** `{len(rows)}` · [⬅️ Back to Master Index](../README.md)",
+        f"Dedicated folder for {cfg['channel_link']} ({cfg['handle']}) guides · **Total Videos:** `{len(parsed)}` · **Order:** Oldest → Latest (Step-by-Step) · [⬅️ Back to Master Index](../README.md)",
         "",
-        "| Topic Folder | Platform & Time | Channel | Creator | Open Guide |",
-        "| :--- | :--- | :--- | :--- | :--- |",
+        "| # | Topic Folder | Upload Date | Platform & Time | Channel | Creator | Open Guide |",
+        "| :-: | :--- | :---: | :--- | :--- | :--- | :--- |",
     ]
-    if rows:
-        lines.extend(rows)
+    if parsed:
+        for idx, (_iso, fslug, disp_dt, plat_dur, ch, cr, md_name) in enumerate(parsed, 1):
+            lines.append(
+                f"| {idx} | `{fslug}` | `{disp_dt}` | {plat_dur} | {ch} | {cr} | [{md_name}]({fslug}/{md_name}) |"
+            )
     else:
-        lines.append("| — | — | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | *No guides yet* |")
+        lines.append(
+            f"| — | — | — | — | {cfg['channel_link']} | {cfg['handle']} | *No guides yet* |"
+        )
     lines.append("")
     return "\n".join(lines)
 
 
 def _build_master_readme_text(
-    dipesh_count: int, other_entries: list[tuple[str, str, str]]
+    creator_counts: dict[str, int], other_entries: list[tuple[str, str, str]]
 ) -> str:
-    """Build root video-link-to-notes-everything/README.md pointing to Dipeshkyd/ + other creators."""
-    other_rows: list[str] = []
-    for fslug, md_name, md_text in sorted(other_entries, key=lambda x: x[0]):
+    """Build root video-link-to-notes-everything/README.md with dedicated Creator folders + sorted Others."""
+    parsed_other = []
+    for fslug, md_name, md_text in other_entries:
+        iso_dt, disp_dt = _extract_upload_date(md_text) if md_text else ("9999-99-99", "—")
         ch, cr = _split_channel_and_creator(md_text) if md_text else ("—", "—")
         plat_dur = _extract_platform_and_duration(md_text) if md_text else "🎬 Video"
-        other_rows.append(f"| `{fslug}` | {plat_dur} | {ch} | {cr} | [{md_name}]({fslug}/{md_name}) |")
+        parsed_other.append((iso_dt, fslug, disp_dt, plat_dur, ch, cr, md_name))
 
-    total = dipesh_count + len(other_rows)
+    parsed_other.sort(key=lambda x: (x[0], x[1]))
+
+    ded_total = sum(creator_counts.values())
+    total = ded_total + len(parsed_other)
+    counts_summary = " · ".join(
+        f"**{cdir}:** `{creator_counts.get(cdir, 0)}`" for cdir in DEDICATED_CREATORS
+    )
     lines = [
         "🚀 **Powered by Genius Trading Wallah** | 🤖 **Telegram Bot:** [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot)",
         "",
         "# 📚 Video Notes Guides — Master Index",
         "",
-        f"All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `{total}` · **Dipeshkyd:** `{dipesh_count}` · **Others:** `{len(other_rows)}`",
+        f"All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `{total}` · {counts_summary} · **Others:** `{len(parsed_other)}`",
         "",
         "## 🎬 Dedicated Creator Folders",
         "",
         "| Creator Folder | Channel | Creator | Videos | Open Folder |",
         "| :--- | :--- | :--- | :---: | :--- |",
-        f"| 📁 `Dipeshkyd/` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | `{dipesh_count}` | [Dipeshkyd/README.md](Dipeshkyd/README.md) |",
+    ]
+    for cdir, cfg in DEDICATED_CREATORS.items():
+        cnt = creator_counts.get(cdir, 0)
+        lines.append(
+            f"| 📁 `{cdir}/` | {cfg['channel_link']} | {cfg['handle']} | `{cnt}` | [{cdir}/README.md]({cdir}/README.md) |"
+        )
+
+    lines.extend([
         "",
         "## 📱 Other Creators & Tech Guides",
         "",
-        "| Topic Folder | Platform & Time | Channel | Creator | Open Guide |",
-        "| :--- | :--- | :--- | :--- | :--- |",
-    ]
-    if other_rows:
-        lines.extend(other_rows)
+        "| # | Topic Folder | Upload Date | Platform & Time | Channel | Creator | Open Guide |",
+        "| :-: | :--- | :---: | :--- | :--- | :--- | :--- |",
+    ])
+    if parsed_other:
+        for idx, (_iso, fslug, disp_dt, plat_dur, ch, cr, md_name) in enumerate(parsed_other, 1):
+            lines.append(
+                f"| {idx} | `{fslug}` | `{disp_dt}` | {plat_dur} | {ch} | {cr} | [{md_name}]({fslug}/{md_name}) |"
+            )
     else:
-        lines.append("| — | — | — | — | *No other guides yet* |")
+        lines.append("| — | — | — | — | — | — | *No other guides yet* |")
     lines.append("")
     return "\n".join(lines)
 
@@ -1296,8 +1397,8 @@ def fast_publish_bundle_to_github(
         return False, None
     safe_slug = re.sub(r"[^A-Za-z0-9._-]", "_", topic_slug)
     safe_md = re.sub(r"[^A-Za-z0-9._-]", "_", md_name)
-    if not creator_dir and _is_dipeshkyd_guide(safe_slug, md_text):
-        creator_dir = "Dipeshkyd"
+    if not creator_dir:
+        creator_dir = _detect_creator_dir(safe_slug, md_text)
     prefix = _assets_repo_prefix(safe_slug, creator_dir=creator_dir)
     with _ASSETS_LOCK:
         try:
@@ -1340,12 +1441,10 @@ def fast_publish_bundle_to_github(
             with ThreadPoolExecutor(max_workers=6) as pool:
                 tree_entries = list(pool.map(_make_blob, upload_items))
 
-            # 3) Update BOTH Dipeshkyd/README.md and root subdir README.md
+            # 3) Update ALL dedicated Creator READMEs + root subdir README.md
             try:
                 base_sub = GITHUB_ASSETS_SUBDIR
-                dip_sub = f"{base_sub}/Dipeshkyd" if base_sub else "Dipeshkyd"
                 readme_path = f"{base_sub}/README.md" if base_sub else "README.md"
-                dip_readme_path = f"{dip_sub}/README.md"
 
                 def _list_dirs(sub: str) -> set[str]:
                     try:
@@ -1362,11 +1461,8 @@ def fast_publish_bundle_to_github(
                     except Exception:
                         return set()
 
-                def _fetch_md_text(sub: str, fslug: str) -> str:
-                    if fslug == safe_slug and (
-                        (creator_dir == "Dipeshkyd" and sub == dip_sub)
-                        or (not creator_dir and sub == base_sub)
-                    ):
+                def _fetch_md_text(sub: str, fslug: str, cdir: str) -> str:
+                    if fslug == safe_slug and cdir == creator_dir:
                         return md_text
                     try:
                         p = f"{sub}/{fslug}/{fslug}.md" if sub else f"{fslug}/{fslug}.md"
@@ -1377,27 +1473,31 @@ def fast_publish_bundle_to_github(
                     except Exception:
                         return ""
 
-                dip_folders = _list_dirs(dip_sub)
-                other_folders = _list_dirs(base_sub) - {"Dipeshkyd"}
-                if creator_dir == "Dipeshkyd":
-                    dip_folders.add(safe_slug)
-                else:
+                creator_counts: dict[str, int] = {}
+                for cdir in DEDICATED_CREATORS:
+                    c_sub = f"{base_sub}/{cdir}" if base_sub else cdir
+                    c_folders = _list_dirs(c_sub)
+                    if creator_dir == cdir:
+                        c_folders.add(safe_slug)
+                    c_entries = [(s, f"{s}.md", _fetch_md_text(c_sub, s, cdir)) for s in sorted(c_folders)]
+                    creator_counts[cdir] = len(c_entries)
+                    if c_entries or creator_dir == cdir:
+                        c_text = _build_creator_readme_text(cdir, c_entries)
+                        c_blob = _gh_api_json(
+                            f"repos/{GITHUB_ASSETS_REPO}/git/blobs",
+                            "POST",
+                            {"content": base64.b64encode(c_text.encode("utf-8")).decode("ascii"), "encoding": "base64"},
+                        )
+                        tree_entries.append(
+                            {"path": f"{c_sub}/README.md", "mode": "100644", "type": "blob", "sha": c_blob["sha"]}
+                        )
+
+                other_folders = _list_dirs(base_sub) - set(DEDICATED_CREATORS.keys())
+                if not creator_dir:
                     other_folders.add(safe_slug)
+                other_entries = [(s, f"{s}.md", _fetch_md_text(base_sub, s, "")) for s in sorted(other_folders)]
 
-                dip_entries = [(s, f"{s}.md", _fetch_md_text(dip_sub, s)) for s in sorted(dip_folders)]
-                other_entries = [(s, f"{s}.md", _fetch_md_text(base_sub, s)) for s in sorted(other_folders)]
-
-                dip_text = _build_dipeshkyd_readme_text(dip_entries)
-                dip_blob = _gh_api_json(
-                    f"repos/{GITHUB_ASSETS_REPO}/git/blobs",
-                    "POST",
-                    {"content": base64.b64encode(dip_text.encode("utf-8")).decode("ascii"), "encoding": "base64"},
-                )
-                tree_entries.append(
-                    {"path": dip_readme_path, "mode": "100644", "type": "blob", "sha": dip_blob["sha"]}
-                )
-
-                idx_text = _build_master_readme_text(len(dip_entries), other_entries)
+                idx_text = _build_master_readme_text(creator_counts, other_entries)
                 idx_b64 = base64.b64encode(idx_text.encode("utf-8")).decode("ascii")
                 idx_blob = _gh_api_json(
                     f"repos/{GITHUB_ASSETS_REPO}/git/blobs",
@@ -1472,7 +1572,7 @@ def build_self_contained_md(
     # Use exact topic name (md_path.stem) for BOTH GitHub folder & Telegram filename!
     safe_slug = re.sub(r"[^A-Za-z0-9._-]", "_", md_path.stem)
     safe_md = f"{safe_slug}.md"
-    creator_dir = "Dipeshkyd" if _is_dipeshkyd_guide(safe_slug, content) else ""
+    creator_dir = _detect_creator_dir(safe_slug, content)
     prefix = _assets_repo_prefix(safe_slug, creator_dir=creator_dir)
     raw_base = f"https://raw.githubusercontent.com/{GITHUB_ASSETS_REPO}/{GITHUB_ASSETS_BRANCH}/{prefix}/screenshots"
     web_url = f"https://github.com/{GITHUB_ASSETS_REPO}/blob/{GITHUB_ASSETS_BRANCH}/{prefix}/{safe_md}"
