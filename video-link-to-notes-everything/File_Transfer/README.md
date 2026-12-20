@@ -6,4 +6,4 @@ Dedicated folder for 📁 File Transfer (`Multi-Creator`) guides · **Total Vide
 
 | # | Topic Folder | Upload Date | Platform & Time | Video | Channel | Creator | Open Guide |
 | :-: | :--- | :---: | :--- | :---: | :--- | :--- | :--- |
-| 1 | `syncthing_phone_to_laptop_auto_sync_guide` | `20 Dec 2026` | 🎬 Video · `00:29` | — | — | — | [syncthing_phone_to_laptop_auto_sync_guide.md](syncthing_phone_to_laptop_auto_sync_guide/syncthing_phone_to_laptop_auto_sync_guide.md) |
+| 1 | `syncthing_phone_to_laptop_auto_sync_guide` | `20 Dec 2026` | 🎬 Video · `00:29` | [▶️ Watch](https://github.com/Satyenderparihar/all-repos/releases/download/video-archive/syncthing_phone_to_laptop_auto_sync_guide.mp4) | — | — | [syncthing_phone_to_laptop_auto_sync_guide.md](syncthing_phone_to_laptop_auto_sync_guide/syncthing_phone_to_laptop_auto_sync_guide.md) |
