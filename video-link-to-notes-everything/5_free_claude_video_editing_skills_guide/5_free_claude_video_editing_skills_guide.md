@@ -8,7 +8,7 @@
 | **Video Title** | Editors ye paanch Claude skills tumse chhupa rahe hain (5 Free Claude Video Editing Skills) |
 | **Creator / Watermark** | [`@LEARN.WITHMEAI`](https://www.instagram.com/learn.withmeai/) (Instagram Reel) |
 | **Source File** | Local Reel — `VID_20261220_115338_455.mp4` (`720×1280`, 30 fps, H.264 / AAC stereo) |
-| **🎬 Source Video** | [▶️ Watch Compressed Video (MP4)](https://github.com/Satyenderparihar/all-repos/releases/download/video-archive/5_free_claude_video_editing_skills_guide.mp4) |
+| **🎬 Source Video** | [▶️ Watch Inline on Blog (Zero Download)](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/5_free_claude_video_editing_skills_guide/#video) |
 | **Duration** | `00:49` (49.13 seconds) |
 | **Resolution** | `720×1280` (9:16 Vertical Short) |
 | **Upload Date** | `2026-12-20` |
