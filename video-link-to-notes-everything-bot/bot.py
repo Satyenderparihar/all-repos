@@ -1596,12 +1596,179 @@ def fast_publish_bundle_to_github(
             return False, None
 
 
+GITHUB_VIDEO_RELEASE_TAG = os.environ.get(
+    "GITHUB_VIDEO_RELEASE_TAG", "video-archive"
+).strip()
+
+
+def compress_and_upload_short_to_github_release(
+    src_video: Path, safe_slug: str
+) -> Optional[str]:
+    """Compress local video (CRF 24 + faststart) & upload to GitHub Releases without repo bloat."""
+    if not GITHUB_ASSETS_REPO or not src_video.exists():
+        return None
+    ffmpeg_bin = shutil.which("ffmpeg")
+    gh_bin = shutil.which("gh")
+    if not ffmpeg_bin or not gh_bin:
+        log("Compressed video archive skipped: ffmpeg or gh missing")
+        return None
+
+    asset_name = f"{safe_slug}.mp4"
+    tmp_mp4 = TMPDIR / asset_name
+    try:
+        subprocess.run(
+            [
+                ffmpeg_bin,
+                "-y",
+                "-loglevel",
+                "error",
+                "-i",
+                str(src_video),
+                "-vf",
+                "scale='min(720,iw)':-2",
+                "-c:v",
+                "libx264",
+                "-preset",
+                "medium",
+                "-crf",
+                "24",
+                "-pix_fmt",
+                "yuv420p",
+                "-c:a",
+                "aac",
+                "-b:a",
+                "96k",
+                "-movflags",
+                "+faststart",
+                str(tmp_mp4),
+            ],
+            check=True,
+            timeout=240,
+        )
+        # If unusually large (>45 MB), re-encode more compactly at 540p CRF 28
+        if tmp_mp4.exists() and tmp_mp4.stat().st_size > 45 * 1024 * 1024:
+            tmp_mp4_small = TMPDIR / f"{safe_slug}_540p.mp4"
+            subprocess.run(
+                [
+                    ffmpeg_bin,
+                    "-y",
+                    "-loglevel",
+                    "error",
+                    "-i",
+                    str(src_video),
+                    "-vf",
+                    "scale='min(540,iw)':-2",
+                    "-c:v",
+                    "libx264",
+                    "-preset",
+                    "medium",
+                    "-crf",
+                    "28",
+                    "-pix_fmt",
+                    "yuv420p",
+                    "-c:a",
+                    "aac",
+                    "-b:a",
+                    "64k",
+                    "-movflags",
+                    "+faststart",
+                    str(tmp_mp4_small),
+                ],
+                check=True,
+                timeout=240,
+            )
+            tmp_mp4_small.replace(tmp_mp4)
+
+        if not tmp_mp4.exists() or tmp_mp4.stat().st_size < 1024:
+            return None
+
+        view = subprocess.run(
+            [gh_bin, "release", "view", GITHUB_VIDEO_RELEASE_TAG, "--repo", GITHUB_ASSETS_REPO],
+            capture_output=True,
+            text=True,
+            timeout=30,
+        )
+        if view.returncode != 0:
+            subprocess.run(
+                [
+                    gh_bin,
+                    "release",
+                    "create",
+                    GITHUB_VIDEO_RELEASE_TAG,
+                    "--repo",
+                    GITHUB_ASSETS_REPO,
+                    "--title",
+                    "Video Notes — Compressed Shorts Archive",
+                    "--notes",
+                    "Compressed faststart MP4 videos for local uploads in video-link-to-notes-everything (Zero repo bloat).",
+                ],
+                check=True,
+                capture_output=True,
+                text=True,
+                timeout=30,
+            )
+
+        subprocess.run(
+            [
+                gh_bin,
+                "release",
+                "upload",
+                GITHUB_VIDEO_RELEASE_TAG,
+                str(tmp_mp4),
+                "--repo",
+                GITHUB_ASSETS_REPO,
+                "--clobber",
+            ],
+            check=True,
+            capture_output=True,
+            text=True,
+            timeout=180,
+        )
+        size_mb = tmp_mp4.stat().st_size / (1024 * 1024)
+        url = f"https://github.com/{GITHUB_ASSETS_REPO}/releases/download/{GITHUB_VIDEO_RELEASE_TAG}/{asset_name}"
+        log(f"Uploaded compressed video asset {asset_name} ({size_mb:.1f} MB) -> {GITHUB_VIDEO_RELEASE_TAG}")
+        return url
+    except Exception as e:
+        log(f"Compressed video upload warning for {safe_slug}: {e}")
+        return None
+    finally:
+        if tmp_mp4.exists():
+            try:
+                tmp_mp4.unlink()
+            except Exception:
+                pass
+
+
+def _inject_video_watch_link(md_text: str, video_url: str) -> str:
+    """Inject a clickable Source Video row into the guide header if missing."""
+    if not video_url or video_url in md_text:
+        return md_text
+    lines = md_text.splitlines()
+    for i, ln in enumerate(lines[:45]):
+        low = ln.lower()
+        if "source file" in low:
+            if ln.lstrip().startswith("|"):
+                lines.insert(i + 1, f"| **🎬 Source Video** | [▶️ Watch Compressed Video (MP4)]({video_url}) |")
+            else:
+                lines.insert(i + 1, f"- **🎬 Source Video:** [▶️ Watch Compressed Video (MP4)]({video_url})")
+            return "\n".join(lines) + ("\n" if md_text.endswith("\n") else "")
+    for i, ln in enumerate(lines[:45]):
+        if "upload date" in ln.lower():
+            if ln.lstrip().startswith("|"):
+                lines.insert(i + 1, f"| **🎬 Source Video** | [▶️ Watch Compressed Video (MP4)]({video_url}) |")
+            else:
+                lines.insert(i + 1, f"- **🎬 Source Video:** [▶️ Watch Compressed Video (MP4)]({video_url})")
+            return "\n".join(lines) + ("\n" if md_text.endswith("\n") else "")
+    return f"> **🎬 Source Video:** [▶️ Watch Compressed Video (MP4)]({video_url})\n\n" + md_text
+
+
 def build_self_contained_md(
     md_path: Path,
     guide_dir: Path,
     on_progress: Optional[Callable[[int, int], None]] = None,
-) -> tuple[Path, int, bool, Optional[str]]:
-    """Bundle formatted Markdown + fast GitHub-hosted screenshots + transcript + web URL."""
+    source_video: Optional[Path] = None,
+) -> tuple[Path, int, bool, Optional[str], Optional[str]]:
+    """Bundle formatted Markdown + fast GitHub-hosted screenshots + transcript + web URL + compressed video."""
     content = md_path.read_text(encoding="utf-8", errors="ignore")
     # Strip raw HTML anchor tags (<a id="..."></a>) that render visibly in mobile MD viewers
     content = re.sub(r"<a\s+(?:id|name)=[\"'][^\"']*[\"'][^>]*>\s*</a>\s*", "", content, flags=re.I)
@@ -1623,6 +1790,16 @@ def build_self_contained_md(
     # Use exact topic name (md_path.stem) for BOTH GitHub folder & Telegram filename!
     safe_slug = re.sub(r"[^A-Za-z0-9._-]", "_", md_path.stem)
     safe_md = f"{safe_slug}.md"
+
+    video_archive_url: Optional[str] = None
+    if source_video and source_video.exists() and GITHUB_ASSETS_REPO:
+        video_archive_url = compress_and_upload_short_to_github_release(source_video, safe_slug)
+        if video_archive_url:
+            content = _inject_video_watch_link(content, video_archive_url)
+            try:
+                md_path.write_text(content, encoding="utf-8")
+            except Exception:
+                pass
     creator_dir = _detect_creator_dir(safe_slug, content)
     prefix = _assets_repo_prefix(safe_slug, creator_dir=creator_dir)
     raw_base = f"https://raw.githubusercontent.com/{GITHUB_ASSETS_REPO}/{GITHUB_ASSETS_BRANCH}/{prefix}/screenshots"
@@ -1734,7 +1911,7 @@ def build_self_contained_md(
                     pass
             out_path = TMPDIR / safe_md
             out_path.write_text(updated_fast, encoding="utf-8")
-            return out_path, embedded_count, transcript_embedded, published_url
+            return out_path, embedded_count, transcript_embedded, published_url, video_archive_url
 
     # Fallback: per-file gh api / Base64 if git push failed
     fb_count = 0
@@ -1788,7 +1965,7 @@ def build_self_contained_md(
     out_path = TMPDIR / safe_md
     out_path.write_text(updated_fb, encoding="utf-8")
     published_url = publish_md_to_github(out_path, safe_slug)
-    return out_path, fb_count, transcript_embedded, published_url
+    return out_path, fb_count, transcript_embedded, published_url, video_archive_url
 
 
 def parse_agy_output(raw_stdout: str) -> tuple[str, Optional[str]]:
@@ -2183,14 +2360,22 @@ class VideoNotesBot:
                         f"📍 {done}/{total} screenshots ready for .md",
                     )
 
+                src_vid: Optional[Path] = None
+                if job.source_type in ("local_file", "telegram_video"):
+                    cand = Path(job.source)
+                    if cand.exists():
+                        src_vid = cand
                 self.api.edit_message(
                     job.chat_id,
                     job.status_message_id,
                     f"📦 {job.batch_label}Packing .md file... [{render_progress_bar(85)}] 85% ({mins}m {secs:02d}s)\n"
-                    f"📍 Preparing GitHub image links...",
+                    f"📍 {'Compressing video & uploading to GitHub...' if src_vid else 'Preparing GitHub image links...'}",
                 )
                 self._send_guide_artifacts(
-                    job.chat_id, guide_dir, on_progress=_on_upload_progress
+                    job.chat_id,
+                    guide_dir,
+                    on_progress=_on_upload_progress,
+                    source_video=src_vid,
                 )
                 total_elapsed = int(time.time() - started_at)
                 tm, ts = divmod(total_elapsed, 60)
@@ -2223,6 +2408,7 @@ class VideoNotesBot:
         chat_id: int,
         guide_dir: Path,
         on_progress: Optional[Callable[[int, int], None]] = None,
+        source_video: Optional[Path] = None,
     ) -> None:
         # Send ONLY single self-contained formatted .md file(s) with embedded screenshots + transcript
         md_files = sorted(
@@ -2233,8 +2419,8 @@ class VideoNotesBot:
             try:
                 if md.stat().st_size == 0:
                     continue
-                bundled, img_count, has_tr, gh_url = build_self_contained_md(
-                    md, guide_dir, on_progress=on_progress
+                bundled, img_count, has_tr, gh_url, vid_url = build_self_contained_md(
+                    md, guide_dir, on_progress=on_progress, source_video=source_video
                 )
                 size_str = format_file_size(bundled.stat().st_size)
                 if bundled.stat().st_size <= TELEGRAM_MAX_FILE_BYTES:
@@ -2251,6 +2437,8 @@ class VideoNotesBot:
                         caption_parts.append("Includes: " + " + ".join(extras))
                     if gh_url:
                         caption_parts.append(f"🌐 View with images: {gh_url}")
+                    if vid_url:
+                        caption_parts.append(f"🎬 Watch compressed video: {vid_url}")
                     self.api.send_chat_action(chat_id, "upload_document")
                     self.api.send_document(
                         chat_id, bundled, caption="\n".join(caption_parts)
