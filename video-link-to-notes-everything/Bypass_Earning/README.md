@@ -2,8 +2,8 @@
 
 # 💰 Bypass Earning — Ads & App Automation Series
 
-Dedicated folder for [Bypass Earning](https://www.youtube.com/@BypassEranig-f3k) (`@BypassEranig-f3k`) guides · **Total Videos:** `0` · **Order:** Oldest → Latest (Step-by-Step) · [⬅️ Back to Master Index](../README.md)
+Dedicated folder for [Bypass Earning](https://www.youtube.com/@BypassEranig-f3k) (`@BypassEranig-f3k`) guides · **Total Videos:** `1` · **Order:** Oldest → Latest (Step-by-Step) · [⬅️ Back to Master Index](../README.md)
 
 | # | Topic Folder | Upload Date | Platform & Time | Channel | Creator | Open Guide |
 | :-: | :--- | :---: | :--- | :--- | :--- | :--- |
-| — | — | — | — | [Bypass Earning](https://www.youtube.com/@BypassEranig-f3k) | `@BypassEranig-f3k` | *No guides yet* |
+| 1 | `unity_ads_free_automation_unityorbit_guide` | `19 Dec 2026` | 📺 YouTube · `07:58` | [Bypass Earning](https://www.youtube.com/@BypassEranig-f3k) | `@BypassEranig-f3k` | [unity_ads_free_automation_unityorbit_guide.md](unity_ads_free_automation_unityorbit_guide/unity_ads_free_automation_unityorbit_guide.md) |

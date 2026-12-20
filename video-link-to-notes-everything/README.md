@@ -2,14 +2,14 @@
 
 # 📚 Video Notes Guides — Master Index
 
-All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `15` · **Dipeshkyd:** `14` · **Bypass_Earning:** `0` · **Others:** `1`
+All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `16` · **Dipeshkyd:** `14` · **Bypass_Earning:** `1` · **Others:** `1`
 
 ## 🎬 Dedicated Creator Folders
 
 | Creator Folder | Channel | Creator | Videos | Open Folder |
 | :--- | :--- | :--- | :---: | :--- |
 | 📁 `Dipeshkyd/` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | `14` | [Dipeshkyd/README.md](Dipeshkyd/README.md) |
-| 📁 `Bypass_Earning/` | [Bypass Earning](https://www.youtube.com/@BypassEranig-f3k) | `@BypassEranig-f3k` | `0` | [Bypass_Earning/README.md](Bypass_Earning/README.md) |
+| 📁 `Bypass_Earning/` | [Bypass Earning](https://www.youtube.com/@BypassEranig-f3k) | `@BypassEranig-f3k` | `1` | [Bypass_Earning/README.md](Bypass_Earning/README.md) |
 
 ## 📱 Other Creators & Tech Guides
 
