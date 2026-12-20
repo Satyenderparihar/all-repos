@@ -10,7 +10,7 @@
 | **⏱️ Duration** | `00:57` (57.61 seconds) |
 | **📐 Resolution** | `720×1280` (9:16 Vertical Reel, 30 fps, H.264 / AAC Stereo) |
 | **📅 Upload Date** | `2026-12-20` |
-| **🎬 Source Video** | [▶️ Watch Compressed Video (MP4)](https://github.com/Satyenderparihar/all-repos/releases/download/video-archive/claude_3_repos_ai_video_studio_guide.mp4) |
+| **🎬 Source Video** | [▶️ Watch Inline on Blog (Zero Download)](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/claude_3_repos_ai_video_studio_guide/#video) |
 | **📂 Source Video** | [VID_20261220_115040_915.mp4](file:///data/user/0/ai.antialp/files/home/.antigem/uploads/ce9626b6d9604d15/VID_20261220_115040_915.mp4) *(Local File — Untouched)* |
 | **📝 Full Transcript** | [full_transcript.txt](file:///data/user/0/ai.antialp/files/home/projects/video-link-to-notes-bot/output/yt_guide_local_claude_3_repos_video_studio/full_transcript.txt) |
 | **⚡ Difficulty & Setup Time** | **Beginner → Intermediate** · लगभग **15–30 मिनट** (प्रत्येक tool के first-time model download सहित) |
