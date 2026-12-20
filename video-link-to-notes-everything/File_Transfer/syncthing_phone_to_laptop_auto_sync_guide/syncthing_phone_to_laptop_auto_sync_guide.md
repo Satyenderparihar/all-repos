@@ -1,6 +1,6 @@
 # 🔄 Phone to Laptop Auto-Sync Free — Syncthing Complete Setup Guide (PC • Android • iPhone)
 
-> 🚀 **Genius Trading Wallah** • 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/all-repos/blob/main/video-link-to-notes-everything/syncthing_phone_to_laptop_auto_sync_guide/syncthing_phone_to_laptop_auto_sync_guide.md)
+> 🚀 **Genius Trading Wallah** • 🌐 **Best View (All Images & Diagrams):** [Open formatted guide on GitHub](https://github.com/Satyenderparihar/all-repos/blob/main/video-link-to-notes-everything/File_Transfer/syncthing_phone_to_laptop_auto_sync_guide/syncthing_phone_to_laptop_auto_sync_guide.md)
 
 
 | Metadata | Details |
@@ -93,7 +93,7 @@ flowchart LR
   - यह setup एक बार कर देने के बाद phone से laptop पर file **अपने आप** पहुंचती रहेगी।
 
 
-![Intro Hook — Phone to Laptop Auto-Sync Free](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/syncthing_phone_to_laptop_auto_sync_guide/screenshots/scene_01_intro_hook.jpg)
+![Intro Hook — Phone to Laptop Auto-Sync Free](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/File_Transfer/syncthing_phone_to_laptop_auto_sync_guide/screenshots/scene_01_intro_hook.jpg)
 
 
 ---
@@ -110,7 +110,7 @@ flowchart LR
   - यह आपके files को किसी third-party server पर store **नहीं** करता।
 
 
-![Meet Syncthing — Free and Open Source](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/syncthing_phone_to_laptop_auto_sync_guide/screenshots/scene_02_meet_syncthing.jpg)
+![Meet Syncthing — Free and Open Source](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/File_Transfer/syncthing_phone_to_laptop_auto_sync_guide/screenshots/scene_02_meet_syncthing.jpg)
 
 
 ---
@@ -130,7 +130,7 @@ flowchart LR
   5. Install होते ही browser में Syncthing Web GUI खुल जाएगा (default local address: `http://127.0.0.1:8384`)।
 
 
-![Step 1 — Laptop syncthing.net Download and Install](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/syncthing_phone_to_laptop_auto_sync_guide/screenshots/scene_03_step1_laptop.jpg)
+![Step 1 — Laptop syncthing.net Download and Install](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/File_Transfer/syncthing_phone_to_laptop_auto_sync_guide/screenshots/scene_03_step1_laptop.jpg)
 
 
 > 💡 **TIP:** 
@@ -154,7 +154,7 @@ flowchart LR
   3. App खोलते समय **All Files Access** (Storage permission) और **Battery Optimization → Unrestricted** allow करें ताकि background में sync रुके नहीं।
 
 
-![Step 2A — Android Syncthing-Fork](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/syncthing_phone_to_laptop_auto_sync_guide/screenshots/scene_04_step2_android.jpg)
+![Step 2A — Android Syncthing-Fork](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/File_Transfer/syncthing_phone_to_laptop_auto_sync_guide/screenshots/scene_04_step2_android.jpg)
 
 
 > ⚠️ **WARNING:** 
@@ -179,7 +179,7 @@ flowchart LR
      - **Remote Thumbnails**: Laptop पर बने previews phone पर दिखते हैं।
 
 
-![Step 2B — iPhone Synctrain](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/syncthing_phone_to_laptop_auto_sync_guide/screenshots/scene_05_step2_iphone.jpg)
+![Step 2B — iPhone Synctrain](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/File_Transfer/syncthing_phone_to_laptop_auto_sync_guide/screenshots/scene_05_step2_iphone.jpg)
 
 
 > ℹ️ **NOTE:** 
@@ -201,10 +201,10 @@ flowchart LR
   4. **Zaroori Step (Jo Reel mein chhota dikhta hai!)**: Phone से scan करने के कुछ सेकंड बाद laptop के Syncthing Web GUI में ऊपर yellow popup आएगा: *"Device wants to connect"* → उस पर **`Add Device`** और **`Save`** क्लिक करें, तभी दोनों devices एक-दूसरे को trust करेंगी!
 
 
-![Step 3A — Laptop Actions Show ID and Phone Scanning](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/syncthing_phone_to_laptop_auto_sync_guide/screenshots/scene_06_show_id_qr.jpg)
+![Step 3A — Laptop Actions Show ID and Phone Scanning](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/File_Transfer/syncthing_phone_to_laptop_auto_sync_guide/screenshots/scene_06_show_id_qr.jpg)
 
 
-![Step 3B — Scan QR Code 1-Tap Connected](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/syncthing_phone_to_laptop_auto_sync_guide/screenshots/scene_07_scan_qr_paired.jpg)
+![Step 3B — Scan QR Code 1-Tap Connected](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/File_Transfer/syncthing_phone_to_laptop_auto_sync_guide/screenshots/scene_07_scan_qr_paired.jpg)
 
 
 ---
@@ -227,7 +227,7 @@ flowchart LR
   4. अब laptop के Web GUI में folder share notification आएगी → **`Add`** दबाएँ → चुनें कि laptop पर वह folder कहाँ save होना चाहिए (जैसे `D:\PhoneSync\Downloads` या `~/Sync/Downloads`) → **`Save`**।
 
 
-![Step 4 — Pick Any Folder and Share With Laptop](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/syncthing_phone_to_laptop_auto_sync_guide/screenshots/scene_08_pick_folder.jpg)
+![Step 4 — Pick Any Folder and Share With Laptop](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/File_Transfer/syncthing_phone_to_laptop_auto_sync_guide/screenshots/scene_08_pick_folder.jpg)
 
 
 > 💡 **TIP:** 
@@ -251,7 +251,7 @@ flowchart LR
   - कोई storage limit नहीं (जितनी आपकी laptop SSD/HDD में जगह है, उतना sync करो!)।
 
 
-![Step 5 — Zero Cloud 100 Percent Private P2P Sync](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/syncthing_phone_to_laptop_auto_sync_guide/screenshots/scene_09_zero_cloud_p2p.jpg)
+![Step 5 — Zero Cloud 100 Percent Private P2P Sync](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/File_Transfer/syncthing_phone_to_laptop_auto_sync_guide/screenshots/scene_09_zero_cloud_p2p.jpg)
 
 
 ---
@@ -270,7 +270,7 @@ flowchart LR
   - **iPhone / iPad**: [Apple App Store (`Synctrain`)](https://apps.apple.com/us/app/synctrain/id6553985316) • [GitHub (`pixelspark/sushitrain`)](https://github.com/pixelspark/sushitrain)
 
 
-![Outro CTA — Get All 3 Links Comment AUTO SYNC](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/syncthing_phone_to_laptop_auto_sync_guide/screenshots/scene_10_comment_auto_sync.jpg)
+![Outro CTA — Get All 3 Links Comment AUTO SYNC](https://raw.githubusercontent.com/Satyenderparihar/all-repos/main/video-link-to-notes-everything/File_Transfer/syncthing_phone_to_laptop_auto_sync_guide/screenshots/scene_10_comment_auto_sync.jpg)
 
 
 ---
