@@ -11,7 +11,7 @@
 > - **Resolution & Format:** `720×1280` (9:16 Vertical), `30 fps`, H.264 + AAC Stereo (`16.26 MB`)
 > - **Upload Date:** `2026-12-20`
 > - **Original Source File:** [VID_20261220_102756_908.mp4](file:///data/user/0/ai.antialp/files/home/.antigem/uploads/d2f809068f0e4039/VID_20261220_102756_908.mp4)
-- **🎬 Source Video:** [▶️ Watch Compressed Video (MP4)](https://github.com/Satyenderparihar/all-repos/releases/download/video-archive/chatgpt_remotion_descript_video_edit_guide.mp4)
+- **🎬 Source Video:** [▶️ Watch Inline on Blog (Zero Download)](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/chatgpt_remotion_descript_video_edit_guide/#video)
 > - **Full Verbatim Transcript:** [full_transcript.txt](file:///data/user/0/ai.antialp/files/home/projects/video-link-to-notes-bot/output/yt_guide_local_chatgpt_remotion_video_edit/full_transcript.txt)
 > - **⚡ Difficulty & Setup Time:** **Beginner Friendly** • Setup: `2–3 मिनट` • Video Render/Export: `~15 मिनट` *(real phone clock proof: `09:59` → `10:14`)*
 > - **🏷️ Tags:** `#ChatGPT` `#Remotion` `#Descript` `#AIVideoEditing` `#MobileEditing` `#HinglishCaptions` `#MotionGraphics` `#FreeAI` `#ReelsAutomation` `#MCP`
