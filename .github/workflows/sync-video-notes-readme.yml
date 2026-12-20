@@ -164,8 +164,18 @@ jobs:
                       else:
                           m_any = re.search(r"(@[A-Za-z0-9._-]+)", s)
                           if m_any:
-                              creator = f"`{m_any.group(1)}`"
-                              channel = s.replace(m_any.group(1), "").strip(" ()`•-") or creator
+                              handle = m_any.group(1)
+                              creator = f"`{handle}`"
+                              m_hurl = re.search(r"\[[^\]]*" + re.escape(handle) + r"[^\]]*\]\((https?://[^)]+)\)", s)
+                              pre_url = m_hurl.group(1) if m_hurl else ""
+                              cleaned = re.sub(r"\[[^\]]*" + re.escape(handle) + r"[^\]]*\]\([^)]+\)", "", s)
+                              cleaned = cleaned.replace(handle, "")
+                              cleaned = re.sub(r"\*?\([^)]*(?:watermark|instagram\s+reel|youtube\s+short)[^)]*\)\*?", "", cleaned, flags=re.I)
+                              cleaned = re.sub(r"\*+", "", cleaned).strip(" ()`•—-")
+                              channel = cleaned or handle.lstrip("@")
+                              if pre_url:
+                                  clean_lbl = channel.replace("|", "\\|").replace("[", "\\[").replace("]", "\\]")
+                                  return f"[{clean_lbl}]({pre_url})", creator.replace("|", "\\|")
 
               channel = (channel or "—").strip().strip("`") if channel.startswith("`") and channel.endswith("`") else (channel or "—").strip()
 
