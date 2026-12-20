@@ -11,6 +11,7 @@
 | **📐 Resolution** | `720×1280` (Vertical 9:16 • 30 fps • AAC Stereo) |
 | **📅 Upload Date** | `2026-12-20` |
 | **🔗 Source File** | [VID_20261220_195827_705.mp4](file:///data/user/0/ai.antialp/files/home/.antigem/uploads/587876c559a141a6/VID_20261220_195827_705.mp4) |
+| **🎬 Source Video** | [▶️ Watch Inline on Blog (Zero Download)](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/30_best_claude_github_plugins_guide/#video) |
 | **📝 Full Transcript** | [full_transcript.txt](file:///data/user/0/ai.antialp/files/home/projects/video-link-to-notes-bot/output/yt_guide_local_30_claude_plugins/full_transcript.txt) |
 | **⚡ Difficulty & Setup Time** | Beginner to Intermediate • **2–5 मिनट** (प्रति plugin) |
 | **🏷️ Tags** | `#ClaudeCode` `#GitHub` `#AIPlugins` `#ClaudeSkills` `#MCP` `#CodingAgents` `#FreeOpenSource` `#Productivity` |
