@@ -15,6 +15,7 @@ import re
 import shutil
 import subprocess
 import sys
+import time
 
 BOT_DIR = pathlib.Path(__file__).resolve().parent
 SKILL_FILE = pathlib.Path(
@@ -32,6 +33,10 @@ BRANCH = os.environ.get("GITHUB_ASSETS_BRANCH", "main").strip()
 DEST = "video-link-to-notes-everything-bot"
 
 SECRET_RE = re.compile(r"(gh[pous]_[A-Za-z0-9_]{10,}|[0-9]{8,12}:AA[A-Za-z0-9_-]{20,})")
+EXCLUDED_DIRS = {"tmp", "output", "queue_inbox", "__pycache__", ".git", ".venv", "venv", "node_modules"}
+EXCLUDED_FILES = {".env", "bot.pid", "bot.log", ".DS_Store"}
+EXCLUDED_EXTS = {".pyc", ".pyo", ".log", ".pid", ".mp4", ".mov", ".mkv", ".webm", ".avi", ".png", ".jpg", ".jpeg", ".webp", ".zip"}
+MAX_FILE_BYTES = 1024 * 1024  # 1 MB max per code/config file
 
 
 def _load_env_token() -> str:
@@ -65,43 +70,67 @@ def _gh_api(endpoint: str, method: str = "GET", payload: dict | None = None) -> 
     return json.loads(p.stdout) if p.stdout.strip() else {}
 
 
-def main() -> int:
+def _collect_candidates() -> list[tuple[str, pathlib.Path, str]]:
+    """Collect all safe source/config files in BOT_DIR plus SKILL.md."""
+    found: list[tuple[str, pathlib.Path, str]] = []
+    for p in sorted(BOT_DIR.rglob("*")):
+        if not p.is_file():
+            continue
+        rel_parts = p.relative_to(BOT_DIR).parts
+        if any(part in EXCLUDED_DIRS for part in rel_parts):
+            continue
+        if p.name in EXCLUDED_FILES or p.suffix.lower() in EXCLUDED_EXTS:
+            continue
+        if p.name.endswith("~") or p.name.startswith("nohup."):
+            continue
+        try:
+            if p.stat().st_size > MAX_FILE_BYTES:
+                continue
+        except OSError:
+            continue
+        rel = p.relative_to(BOT_DIR).as_posix()
+        mode = "100755" if (p.suffix in {".py", ".sh"} or os.access(p, os.X_OK)) else "100644"
+        found.append((rel, p, mode))
+    if SKILL_FILE.exists():
+        found.append(("SKILL.md", SKILL_FILE, "100644"))
+    return found
+
+
+def sync_once(quiet: bool = False) -> int:
     if not REPO or not shutil.which("gh"):
-        print("[auto-backup] Skipped (missing repo config or gh CLI).")
+        if not quiet:
+            print("[auto-backup] Skipped (missing repo config or gh CLI).")
         return 0
 
-    candidates: list[tuple[str, pathlib.Path, str]] = [
-        ("bot.py", BOT_DIR / "bot.py", "100755"),
-        ("start.sh", BOT_DIR / "start.sh", "100755"),
-        ("sync_bot_to_github.py", BOT_DIR / "sync_bot_to_github.py", "100755"),
-        (".env.example", BOT_DIR / ".env.example", "100644"),
-        ("README.md", BOT_DIR / "README.md", "100644"),
-        (".gitignore", BOT_DIR / ".gitignore", "100644"),
-        ("SKILL.md", SKILL_FILE, "100644"),
-    ]
-
+    candidates = _collect_candidates()
     env_tok = _load_env_token()
     hasher = hashlib.sha256()
     items: list[tuple[str, str, bytes]] = []
 
     for rel, path, mode in candidates:
-        if not path.exists():
+        try:
+            data = path.read_bytes()
+        except OSError:
             continue
-        txt = path.read_text(encoding="utf-8", errors="ignore")
+        txt = data.decode("utf-8", errors="ignore")
         if env_tok and env_tok in txt:
-            print(f"[auto-backup] ABORT: BOT_TOKEN found inside {rel}!", file=sys.stderr)
-            return 1
+            print(f"[auto-backup] SKIP secret leak in {rel} (contains BOT_TOKEN)!", file=sys.stderr, flush=True)
+            continue
         if SECRET_RE.search(txt):
-            print(f"[auto-backup] ABORT: Secret pattern matched in {rel}!", file=sys.stderr)
-            return 1
-        data = txt.encode("utf-8")
+            print(f"[auto-backup] SKIP secret pattern in {rel}!", file=sys.stderr, flush=True)
+            continue
         hasher.update(rel.encode("utf-8"))
+        hasher.update(b"\0")
         hasher.update(data)
         items.append((f"{DEST}/{rel}", mode, data))
 
+    if not items:
+        return 0
+
     digest = hasher.hexdigest()
     if HASH_FILE.exists() and HASH_FILE.read_text(encoding="utf-8").strip() == digest:
-        print("[auto-backup] No code changes since last backup — skipped.")
+        if not quiet:
+            print("[auto-backup] No code changes since last backup — skipped.")
         return 0
 
     tree_entries = []
@@ -115,31 +144,61 @@ def main() -> int:
             {"path": repo_path, "mode": mode, "type": "blob", "sha": blob["sha"]}
         )
 
-    ref = _gh_api(f"repos/{REPO}/git/ref/heads/{BRANCH}")
-    parent_sha = ref["object"]["sha"]
-    parent_commit = _gh_api(f"repos/{REPO}/git/commits/{parent_sha}")
-    new_tree = _gh_api(
-        f"repos/{REPO}/git/trees",
-        "POST",
-        {"base_tree": parent_commit["tree"]["sha"], "tree": tree_entries},
-    )
-    new_commit = _gh_api(
-        f"repos/{REPO}/git/commits",
-        "POST",
-        {
-            "message": f"chore(bot): auto-backup {DEST} ({len(items)} files)",
-            "tree": new_tree["sha"],
-            "parents": [parent_sha],
-        },
-    )
-    _gh_api(
-        f"repos/{REPO}/git/refs/heads/{BRANCH}",
-        "PATCH",
-        {"sha": new_commit["sha"], "force": False},
-    )
-    HASH_FILE.write_text(digest, encoding="utf-8")
-    print(f"[auto-backup] Backed up {len(items)} files -> {REPO}/{DEST}/ ({new_commit['sha'][:8]})")
+    for attempt in range(2):
+        ref = _gh_api(f"repos/{REPO}/git/ref/heads/{BRANCH}")
+        parent_sha = ref["object"]["sha"]
+        parent_commit = _gh_api(f"repos/{REPO}/git/commits/{parent_sha}")
+        new_tree = _gh_api(
+            f"repos/{REPO}/git/trees",
+            "POST",
+            {"base_tree": parent_commit["tree"]["sha"], "tree": tree_entries},
+        )
+        new_commit = _gh_api(
+            f"repos/{REPO}/git/commits",
+            "POST",
+            {
+                "message": f"chore(bot): auto-backup {DEST} ({len(items)} files)",
+                "tree": new_tree["sha"],
+                "parents": [parent_sha],
+            },
+        )
+        try:
+            _gh_api(
+                f"repos/{REPO}/git/refs/heads/{BRANCH}",
+                "PATCH",
+                {"sha": new_commit["sha"], "force": False},
+            )
+            HASH_FILE.write_text(digest, encoding="utf-8")
+            print(
+                f"[auto-backup] Backed up {len(items)} files -> {REPO}/{DEST}/ ({new_commit['sha'][:8]})",
+                flush=True,
+            )
+            return 0
+        except Exception as e:
+            if attempt == 0 and "422" in str(e):
+                time.sleep(1)
+                continue
+            raise
     return 0
+
+
+def watch_loop(interval: float = 10.0) -> int:
+    print(f"[auto-backup] Realtime watcher active on {BOT_DIR} (every {interval:.0f}s) -> {REPO}/{DEST}/", flush=True)
+    while True:
+        try:
+            sync_once(quiet=True)
+        except KeyboardInterrupt:
+            break
+        except Exception as e:
+            print(f"[auto-backup] Watcher retry warning: {e}", file=sys.stderr, flush=True)
+        time.sleep(interval)
+    return 0
+
+
+def main() -> int:
+    if "--watch" in sys.argv[1:]:
+        return watch_loop(10.0)
+    return sync_once(quiet=False)
 
 
 if __name__ == "__main__":

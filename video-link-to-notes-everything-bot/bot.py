@@ -2667,7 +2667,7 @@ class VideoNotesBot:
                 latest = guides[0]
                 bundled: Optional[Path] = None
                 try:
-                    bundled, img_count, has_tr, gh_url = build_self_contained_md(
+                    bundled, img_count, has_tr, gh_url, _vid_url = build_self_contained_md(
                         latest, latest.parent
                     )
                     size_str = format_file_size(bundled.stat().st_size)
@@ -2845,6 +2845,23 @@ class VideoNotesBot:
                 log(f"Inbox loop warning: {e}")
             time.sleep(3)
 
+    def _code_backup_loop(self) -> None:
+        """Realtime watcher: push safe bot folder + SKILL.md changes to GitHub every 12s."""
+        try:
+            import sync_bot_to_github  # local helper in BASE_DIR
+        except Exception as e:
+            log(f"Realtime code backup unavailable: {e}")
+            return
+        while self.running:
+            try:
+                sync_bot_to_github.sync_once(quiet=True)
+            except Exception as e:
+                log(f"Realtime code backup warning: {e}")
+            for _ in range(12):
+                if not self.running:
+                    break
+                time.sleep(1)
+
     def run(self) -> None:
         me = self.api.call("getMe", timeout=15)
         result = me.get("result") or {}
@@ -2863,6 +2880,7 @@ class VideoNotesBot:
         self.register_commands()
         self.start_workers()
         threading.Thread(target=self._inbox_loop, name="inbox-watcher", daemon=True).start()
+        threading.Thread(target=self._code_backup_loop, name="github-code-sync", daemon=True).start()
 
         offset: Optional[int] = None
         last_409_log = 0.0

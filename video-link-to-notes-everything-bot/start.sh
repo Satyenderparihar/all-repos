@@ -63,8 +63,12 @@ case "${1:-start}" in
     cd "$DIR"
     python3 "$DIR/sync_bot_to_github.py"
     ;;
+  watch)
+    cd "$DIR"
+    python3 "$DIR/sync_bot_to_github.py" --watch
+    ;;
   *)
-    echo "Usage: $0 {start|stop|restart|status|logs|backup}"
+    echo "Usage: $0 {start|stop|restart|status|logs|backup|watch}"
     exit 1
     ;;
 esac
