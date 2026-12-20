@@ -2,15 +2,16 @@
 
 # 📚 Video Notes Guides — Master Index
 
-All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `25` · **Dipeshkyd:** `14` · **Bypass_Earning:** `1` · **File_Transfer:** `1` · **Others:** `9`
+All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `26` · **Dipeshkyd:** `14` · **Bypass_Earning:** `1` · **File_Transfer:** `1` · **Prompts:** `1` · **Others:** `9`
 
 ## 🎬 Dedicated Creator Folders
 
 | Creator Folder | Channel | Creator | Videos | Open Folder |
 | :--- | :--- | :--- | :---: | :--- |
-| 📁 `Dipeshkyd/` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | `14` | [🌐 Blog](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/Dipeshkyd/) · [📄 Index](Dipeshkyd/README.md) |
-| 📁 `Bypass_Earning/` | [Bypass Earning](https://www.youtube.com/@BypassEranig-f3k) | `@BypassEranig-f3k` | `1` | [🌐 Blog](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/Bypass_Earning/) · [📄 Index](Bypass_Earning/README.md) |
-| 📁 `File_Transfer/` | 📁 File Transfer | `Multi-Creator` | `1` | [🌐 Blog](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/File_Transfer/) · [📄 Index](File_Transfer/README.md) |
+| 📁 `Dipeshkyd/` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | `14` | [Dipeshkyd/README.md](Dipeshkyd/README.md) |
+| 📁 `Bypass_Earning/` | [Bypass Earning](https://www.youtube.com/@BypassEranig-f3k) | `@BypassEranig-f3k` | `1` | [Bypass_Earning/README.md](Bypass_Earning/README.md) |
+| 📁 `File_Transfer/` | 📁 File Transfer | `Multi-Creator` | `1` | [File_Transfer/README.md](File_Transfer/README.md) |
+| 📁 `Prompts/` | ✨ Prompt Library | `Multi-Creator` | `1` | [Prompts/README.md](Prompts/README.md) |
 
 ## 📱 Other Creators & Tech Guides
 
