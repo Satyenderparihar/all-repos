@@ -10,6 +10,7 @@
 | ⏱️ **Duration** | `01:14` (`74.89s`) |
 | 📐 **Resolution** | `720×1280` (Vertical 9:16 • `30 fps` • H.264/AAC) |
 | 📅 **Upload Date** | `2026-12-20` |
+| **🎬 Source Video** | [▶️ Watch Inline on Blog (Zero Download)](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/claude_7_motion_designer_repos_guide/#video) |
 | 📁 **Source Type** | Local Video File (`VID_20261220_195757_420.mp4`, read-only in place) |
 | 📝 **Full Transcript** | [full_transcript.txt](file:///data/user/0/ai.antialp/files/home/projects/video-link-to-notes-bot/output/yt_guide_local_claude_7_motion_repos/full_transcript.txt) |
 | ⚡ **Difficulty & Setup Time** | **Beginner to Intermediate** • ~15–25 minutes (individual repo setup takes 2–5 min each) |
