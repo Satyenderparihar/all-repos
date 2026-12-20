@@ -1084,6 +1084,25 @@ DEDICATED_CREATORS: dict[str, dict[str, Any]] = {
             "bypass eranig",
         ),
     },
+    "File_Transfer": {
+        "title": "📁 File Transfer — Wireless & Auto-Sync Guides",
+        "channel_link": "📁 File Transfer",
+        "handle": "`Multi-Creator`",
+        "keywords": (
+            "syncthing",
+            "file transfer",
+            "file_transfer",
+            "localsend",
+            "snapdrop",
+            "pairdrop",
+            "kde connect",
+            "kdeconnect",
+            "quick share",
+            "nearby share",
+            "send anywhere",
+            "warpinator",
+        ),
+    },
 }
 
 
