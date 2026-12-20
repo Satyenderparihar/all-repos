@@ -1309,10 +1309,27 @@ def _extract_platform_and_duration(md_text: str) -> str:
     return f"{plat} · `{dur}`" if dur else plat
 
 
+def _extract_video_link(md_text: str) -> str:
+    """Return clickable '[▶️ Watch](url)' for web Source URLs, or '—' for local uploads."""
+    for ln in md_text.splitlines()[:45]:
+        low = ln.lower()
+        if "source file" in low or "open formatted guide on github" in low:
+            continue
+        if any(k in low for k in ("source url", "video url", "watch url", "original video")):
+            m_md = re.search(r"\((https?://[^)\s]+)\)", ln)
+            url = m_md.group(1).strip() if m_md else ""
+            if not url:
+                m_raw = re.search(r"(https?://[^\s|)>]+)", ln)
+                url = m_raw.group(1).strip() if m_raw else ""
+            if url:
+                return f"[▶️ Watch]({url.replace('|', '%7C')})"
+    return "—"
+
+
 def _build_creator_readme_text(
     creator_dir: str, entries: list[tuple[str, str, str]]
 ) -> str:
-    """Build dedicated Creator/README.md sorted oldest -> newest with Upload Date column."""
+    """Build dedicated Creator/README.md sorted newest -> oldest with Video Watch link & Upload Date."""
     cfg = DEDICATED_CREATORS[creator_dir]
     parsed = []
     for fslug, md_name, md_text in entries:
@@ -1323,29 +1340,30 @@ def _build_creator_readme_text(
             else (cfg["channel_link"], cfg["handle"])
         )
         plat_dur = _extract_platform_and_duration(md_text) if md_text else "📺 YouTube"
-        parsed.append((iso_dt, fslug, disp_dt, plat_dur, ch, cr, md_name))
+        vid_link = _extract_video_link(md_text) if md_text else "—"
+        parsed.append((iso_dt, fslug, disp_dt, plat_dur, vid_link, ch, cr, md_name))
 
-    # Chronological order: oldest (Step 1) at TOP -> newest (today) at BOTTOM
-    parsed.sort(key=lambda x: (x[0], x[1]))
+    parsed.sort(key=lambda x: (x[0], x[1]), reverse=True)
 
     lines = [
         "🚀 **Powered by Genius Trading Wallah** | 🤖 **Telegram Bot:** [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot)",
         "",
         f"# {cfg['title']}",
         "",
-        f"Dedicated folder for {cfg['channel_link']} ({cfg['handle']}) guides · **Total Videos:** `{len(parsed)}` · **Order:** Oldest → Latest (Step-by-Step) · [⬅️ Back to Master Index](../README.md)",
+        f"Dedicated folder for {cfg['channel_link']} ({cfg['handle']}) guides · **Total Videos:** `{len(parsed)}` · **Order:** Latest → Oldest (Newest First) · [⬅️ Back to Master Index](../README.md)",
         "",
-        "| # | Topic Folder | Upload Date | Platform & Time | Channel | Creator | Open Guide |",
-        "| :-: | :--- | :---: | :--- | :--- | :--- | :--- |",
+        "| # | Topic Folder | Upload Date | Platform & Time | Video | Channel | Creator | Open Guide |",
+        "| :-: | :--- | :---: | :--- | :---: | :--- | :--- | :--- |",
     ]
     if parsed:
-        for idx, (_iso, fslug, disp_dt, plat_dur, ch, cr, md_name) in enumerate(parsed, 1):
+        for idx, (_iso, fslug, disp_dt, plat_dur, vid_link, ch, cr, md_name) in enumerate(parsed):
+            num = len(parsed) - idx
             lines.append(
-                f"| {idx} | `{fslug}` | `{disp_dt}` | {plat_dur} | {ch} | {cr} | [{md_name}]({fslug}/{md_name}) |"
+                f"| {num} | `{fslug}` | `{disp_dt}` | {plat_dur} | {vid_link} | {ch} | {cr} | [{md_name}]({fslug}/{md_name}) |"
             )
     else:
         lines.append(
-            f"| — | — | — | — | {cfg['channel_link']} | {cfg['handle']} | *No guides yet* |"
+            f"| — | — | — | — | — | {cfg['channel_link']} | {cfg['handle']} | *No guides yet* |"
         )
     lines.append("")
     return "\n".join(lines)
@@ -1360,9 +1378,10 @@ def _build_master_readme_text(
         iso_dt, disp_dt = _extract_upload_date(md_text) if md_text else ("9999-99-99", "—")
         ch, cr = _split_channel_and_creator(md_text) if md_text else ("—", "—")
         plat_dur = _extract_platform_and_duration(md_text) if md_text else "🎬 Video"
-        parsed_other.append((iso_dt, fslug, disp_dt, plat_dur, ch, cr, md_name))
+        vid_link = _extract_video_link(md_text) if md_text else "—"
+        parsed_other.append((iso_dt, fslug, disp_dt, plat_dur, vid_link, ch, cr, md_name))
 
-    parsed_other.sort(key=lambda x: (x[0], x[1]))
+    parsed_other.sort(key=lambda x: (x[0], x[1]), reverse=True)
 
     ded_total = sum(creator_counts.values())
     total = ded_total + len(parsed_other)
@@ -1391,16 +1410,16 @@ def _build_master_readme_text(
         "",
         "## 📱 Other Creators & Tech Guides",
         "",
-        "| # | Topic Folder | Upload Date | Platform & Time | Channel | Creator | Open Guide |",
-        "| :-: | :--- | :---: | :--- | :--- | :--- | :--- |",
+        "| # | Topic Folder | Upload Date | Platform & Time | Video | Channel | Creator | Open Guide |",
+        "| :-: | :--- | :---: | :--- | :---: | :--- | :--- | :--- |",
     ])
     if parsed_other:
-        for idx, (_iso, fslug, disp_dt, plat_dur, ch, cr, md_name) in enumerate(parsed_other, 1):
+        for idx, (_iso, fslug, disp_dt, plat_dur, vid_link, ch, cr, md_name) in enumerate(parsed_other, 1):
             lines.append(
-                f"| {idx} | `{fslug}` | `{disp_dt}` | {plat_dur} | {ch} | {cr} | [{md_name}]({fslug}/{md_name}) |"
+                f"| {idx} | `{fslug}` | `{disp_dt}` | {plat_dur} | {vid_link} | {ch} | {cr} | [{md_name}]({fslug}/{md_name}) |"
             )
     else:
-        lines.append("| — | — | — | — | — | — | *No other guides yet* |")
+        lines.append("| — | — | — | — | — | — | — | *No other guides yet* |")
     lines.append("")
     return "\n".join(lines)
 
