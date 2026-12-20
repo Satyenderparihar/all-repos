@@ -365,4 +365,5 @@ jobs:
             exit 0
           fi
           git commit -m "chore(readme): sort by upload date oldest->latest and sync creator folders"
+          git pull --rebase origin main
           git push
