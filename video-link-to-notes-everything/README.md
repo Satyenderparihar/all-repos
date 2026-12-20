@@ -2,7 +2,7 @@
 
 # 📚 Video Notes Guides — Master Index
 
-All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `17` · **Dipeshkyd:** `14` · **Bypass_Earning:** `1` · **File_Transfer:** `1` · **Others:** `1`
+All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `18` · **Dipeshkyd:** `14` · **Bypass_Earning:** `1` · **File_Transfer:** `1` · **Others:** `2`
 
 ## 🎬 Dedicated Creator Folders
 
@@ -16,4 +16,5 @@ All guides published by **Genius Trading Wallah** via [@videolinktonoteseverythi
 
 | # | Topic Folder | Upload Date | Platform & Time | Video | Channel | Creator | Open Guide |
 | :-: | :--- | :---: | :--- | :---: | :--- | :--- | :--- |
-| 1 | `glass_dock_windows_liquid_glass_guide` | `19 Dec 2026` | 📱 IG Reel · `00:30` | [▶️ Watch](https://www.instagram.com/reel/DhHXEcBSzbZ/?hvrq=MXE4bDZnZnQ1ejd0OQ==) | [PS Tech and AI](https://www.instagram.com/ps.tech.ai/) | `@ps.tech.ai` | [glass_dock_windows_liquid_glass_guide.md](glass_dock_windows_liquid_glass_guide/glass_dock_windows_liquid_glass_guide.md) |
+| 1 | `chatgpt_remotion_descript_video_edit_guide` | `20 Dec 2026` | 📱 IG Reel · `00:41` | [▶️ Watch](https://github.com/Satyenderparihar/all-repos/releases/download/video-archive/chatgpt_remotion_descript_video_edit_guide.mp4) | [\[\](https://www.instagram.com/aiplus_tech/) *(Instagram Reel watermark](https://www.instagram.com/AIPLUS_TECH/) | `@AIPLUS_TECH` | [chatgpt_remotion_descript_video_edit_guide.md](chatgpt_remotion_descript_video_edit_guide/chatgpt_remotion_descript_video_edit_guide.md) |
+| 2 | `glass_dock_windows_liquid_glass_guide` | `19 Dec 2026` | 📱 IG Reel · `00:30` | [▶️ Watch](https://www.instagram.com/reel/DhHXEcBSzbZ/?hvrq=MXE4bDZnZnQ1ejd0OQ==) | [PS Tech and AI](https://www.instagram.com/ps.tech.ai/) | `@ps.tech.ai` | [glass_dock_windows_liquid_glass_guide.md](glass_dock_windows_liquid_glass_guide/glass_dock_windows_liquid_glass_guide.md) |
