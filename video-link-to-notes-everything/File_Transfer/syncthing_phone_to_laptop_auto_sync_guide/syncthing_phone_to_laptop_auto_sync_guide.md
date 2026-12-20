@@ -11,6 +11,7 @@
 | **🖥️ Resolution & FPS** | `720 × 1280` (Vertical 9:16 • H.264 + AAC 48 kHz Stereo • 30 fps • 1.89 MB) |
 | **📅 Upload Date** | `2026-12-20` |
 | **🔗 Source File** | [VID_20261220_101542_660.mp4](file:///data/user/0/ai.antialp/files/home/.antigem/uploads/8b11784f41b64ee0/VID_20261220_101542_660.mp4) |
+| **🎬 Source Video** | [▶️ Watch Compressed Video (MP4)](https://github.com/Satyenderparihar/all-repos/releases/download/video-archive/syncthing_phone_to_laptop_auto_sync_guide.mp4) |
 | **📄 Full Transcript** | [full_transcript.txt](file:///data/user/0/ai.antialp/files/home/projects/video-link-to-notes-bot/output/yt_guide_local_syncthing_auto_sync/full_transcript.txt) |
 | **⚡ Difficulty & Setup Time** | **Beginner** • ~3–5 Minutes (Zero coding, zero cloud account, zero subscription) |
 | **🏷️ Searchable Tags** | `#Syncthing` `#AutoSync` `#PhoneToLaptop` `#OpenSource` `#ZeroCloud` `#P2P` `#SyncthingFork` `#Synctrain` `#Android` `#iPhone` `#Windows` `#Mac` `#Linux` `#Productivity` |
