@@ -320,8 +320,9 @@ jobs:
               if parsed:
                   for idx, (_iso, fslug, disp_dt, plat_dur, vid_link, ch, cr, md_name) in enumerate(parsed):
                       num = len(parsed) - idx
+                      blog_u = f"https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/{cdir}/{fslug}/"
                       clines.append(
-                          f"| {num} | `{fslug}` | `{disp_dt}` | {plat_dur} | {vid_link} | {ch} | {cr} | [{md_name}]({fslug}/{md_name}) |"
+                          f"| {num} | `{fslug}` | `{disp_dt}` | {plat_dur} | {vid_link} | {ch} | {cr} | [🌐 Blog]({blog_u}) · [📄 MD]({fslug}/{md_name}) |"
                       )
               else:
                   clines.append(
@@ -366,8 +367,9 @@ jobs:
           ]
           for cdir, cfg in DEDICATED_CREATORS.items():
               cnt = creator_counts.get(cdir, 0)
+              blog_c = f"https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/{cdir}/"
               master_lines.append(
-                  f"| 📁 `{cdir}/` | {cfg['channel_link']} | {cfg['handle']} | `{cnt}` | [{cdir}/README.md]({cdir}/README.md) |"
+                  f"| 📁 `{cdir}/` | {cfg['channel_link']} | {cfg['handle']} | `{cnt}` | [🌐 Blog]({blog_c}) · [📄 Index]({cdir}/README.md) |"
               )
 
           master_lines.extend([
@@ -379,8 +381,9 @@ jobs:
           ])
           if parsed_other:
               for idx, (_iso, fslug, disp_dt, plat_dur, vid_link, ch, cr, md_name) in enumerate(parsed_other, 1):
+                  blog_o = f"https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/{fslug}/"
                   master_lines.append(
-                      f"| {idx} | `{fslug}` | `{disp_dt}` | {plat_dur} | {vid_link} | {ch} | {cr} | [{md_name}]({fslug}/{md_name}) |"
+                      f"| {idx} | `{fslug}` | `{disp_dt}` | {plat_dur} | {vid_link} | {ch} | {cr} | [🌐 Blog]({blog_o}) · [📄 MD]({fslug}/{md_name}) |"
                   )
           else:
               master_lines.append("| — | — | — | — | — | — | — | *No other guides yet* |")
