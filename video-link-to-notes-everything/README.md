@@ -2,16 +2,16 @@
 
 # 📚 Video Notes Guides — Master Index
 
-All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `27` · **Dipeshkyd:** `14` · **Bypass_Earning:** `2` · **File_Transfer:** `1` · **Prompts:** `1` · **Others:** `9`
+All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `28` · **Dipeshkyd:** `14` · **Bypass_Earning:** `2` · **File_Transfer:** `1` · **Prompts:** `1` · **Others:** `10`
 
 ## 🎬 Dedicated Creator Folders
 
 | Creator Folder | Channel | Creator | Videos | Open Folder |
 | :--- | :--- | :--- | :---: | :--- |
-| 📁 `Dipeshkyd/` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | `14` | [🌐 Blog](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/Dipeshkyd/) · [📄 Index](Dipeshkyd/README.md) |
-| 📁 `Bypass_Earning/` | [Bypass Earning](https://www.youtube.com/@BypassEranig-f3k) | `@BypassEranig-f3k` | `2` | [🌐 Blog](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/Bypass_Earning/) · [📄 Index](Bypass_Earning/README.md) |
-| 📁 `File_Transfer/` | 📁 File Transfer | `Multi-Creator` | `1` | [🌐 Blog](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/File_Transfer/) · [📄 Index](File_Transfer/README.md) |
-| 📁 `Prompts/` | ✨ Prompt Library | `Multi-Creator` | `1` | [🌐 Blog](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/Prompts/) · [📄 Index](Prompts/README.md) |
+| 📁 `Dipeshkyd/` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | `14` | [Dipeshkyd/README.md](Dipeshkyd/README.md) |
+| 📁 `Bypass_Earning/` | [Bypass Earning](https://www.youtube.com/@BypassEranig-f3k) | `@BypassEranig-f3k` | `2` | [Bypass_Earning/README.md](Bypass_Earning/README.md) |
+| 📁 `File_Transfer/` | 📁 File Transfer | `Multi-Creator` | `1` | [File_Transfer/README.md](File_Transfer/README.md) |
+| 📁 `Prompts/` | ✨ Prompt Library | `Multi-Creator` | `1` | [Prompts/README.md](Prompts/README.md) |
 
 ## 📱 Other Creators & Tech Guides
 
@@ -26,3 +26,4 @@ All guides published by **Genius Trading Wallah** via [@videolinktonoteseverythi
 | 7 | `5_free_claude_video_editing_skills_guide` | `20 Dec 2026` | 📱 IG Reel · `00:49` | [▶️ Watch](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/5_free_claude_video_editing_skills_guide/#video) | [LEARN.WITHMEAI](https://www.instagram.com/learn.withmeai/) | `@LEARN.WITHMEAI` | [🌐 Blog](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/5_free_claude_video_editing_skills_guide/) · [📄 MD](5_free_claude_video_editing_skills_guide/5_free_claude_video_editing_skills_guide.md) |
 | 8 | `30_best_claude_github_plugins_guide` | `20 Dec 2026` | 📱 IG Reel · `02:10` | [▶️ Watch](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/30_best_claude_github_plugins_guide/#video) | [git.khoj](https://www.instagram.com/git.khoj/) | `@git.khoj` | [🌐 Blog](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/30_best_claude_github_plugins_guide/) · [📄 MD](30_best_claude_github_plugins_guide/30_best_claude_github_plugins_guide.md) |
 | 9 | `glass_dock_windows_liquid_glass_guide` | `19 Dec 2026` | 📱 IG Reel · `00:30` | [▶️ Watch](https://www.instagram.com/reel/DhHXEcBSzbZ/?hvrq=MXE4bDZnZnQ1ejd0OQ==) | [PS Tech and AI](https://www.instagram.com/ps.tech.ai/) | `@ps.tech.ai` | [🌐 Blog](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/glass_dock_windows_liquid_glass_guide/) · [📄 MD](glass_dock_windows_liquid_glass_guide/glass_dock_windows_liquid_glass_guide.md) |
+| 10 | `create_mcp_server_fastmcp_gitingest_guide` | `05 May 2025` | 📺 YouTube · `01:37` | [▶️ Watch](https://youtube.com/shorts/PMPrtvqrLo8) | [Aru Code](https://www.youtube.com/@Aru_code) | `@Aru_code` | [🌐 Blog](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/create_mcp_server_fastmcp_gitingest_guide/) · [📄 MD](create_mcp_server_fastmcp_gitingest_guide/create_mcp_server_fastmcp_gitingest_guide.md) |
