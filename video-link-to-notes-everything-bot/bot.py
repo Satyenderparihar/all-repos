@@ -1129,6 +1129,23 @@ DEDICATED_CREATORS: dict[str, dict[str, Any]] = {
             "mj_techmind",
         ),
     },
+    "Audio_Edits": {
+        "title": "🎙️ Audio Edits — Voice Cloning, Dubbing & AI Audio Tools",
+        "channel_link": "🎙️ Audio Edits",
+        "handle": "`Multi-Creator`",
+        "keywords": (
+            "audio_edits",
+            "audio edits",
+            "voicestudio",
+            "voice_cloning",
+            "voice cloning",
+            "elevenlabs",
+            "video_dubbing",
+            "audio_edit",
+            "tts_voice",
+            "voiceover",
+        ),
+    },
 }
 
 
