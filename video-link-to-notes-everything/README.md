@@ -2,18 +2,18 @@
 
 # 📚 Video Notes Guides — Master Index
 
-All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `29` · **Dipeshkyd:** `14` · **Bypass_Earning:** `2` · **DZ_Automation:** `1` · **File_Transfer:** `1` · **Prompts:** `1` · **Audio_Edits:** `2` · **Others:** `8`
+All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `30` · **Dipeshkyd:** `14` · **Bypass_Earning:** `2` · **DZ_Automation:** `1` · **File_Transfer:** `1` · **Prompts:** `1` · **Audio_Edits:** `3` · **Others:** `8`
 
 ## 🎬 Dedicated Creator Folders
 
 | Creator Folder | Channel | Creator | Videos | Open Folder |
 | :--- | :--- | :--- | :---: | :--- |
-| 📁 `Dipeshkyd/` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | `14` | [🌐 Blog](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/Dipeshkyd/) · [📄 Index](Dipeshkyd/README.md) |
-| 📁 `Bypass_Earning/` | [Bypass Earning](https://www.youtube.com/@BypassEranig-f3k) | `@BypassEranig-f3k` | `2` | [🌐 Blog](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/Bypass_Earning/) · [📄 Index](Bypass_Earning/README.md) |
-| 📁 `DZ_Automation/` | [DZ Automation](https://www.youtube.com/@DZAutomation1) | `@DZAutomation1` | `1` | [🌐 Blog](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/DZ_Automation/) · [📄 Index](DZ_Automation/README.md) |
-| 📁 `File_Transfer/` | 📁 File Transfer | `Multi-Creator` | `1` | [🌐 Blog](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/File_Transfer/) · [📄 Index](File_Transfer/README.md) |
-| 📁 `Prompts/` | ✨ Prompt Library | `Multi-Creator` | `1` | [🌐 Blog](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/Prompts/) · [📄 Index](Prompts/README.md) |
-| 📁 `Audio_Edits/` | 🎙️ Audio Edits | `Multi-Creator` | `2` | [🌐 Blog](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/Audio_Edits/) · [📄 Index](Audio_Edits/README.md) |
+| 📁 `Dipeshkyd/` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | `14` | [Dipeshkyd/README.md](Dipeshkyd/README.md) |
+| 📁 `Bypass_Earning/` | [Bypass Earning](https://www.youtube.com/@BypassEranig-f3k) | `@BypassEranig-f3k` | `2` | [Bypass_Earning/README.md](Bypass_Earning/README.md) |
+| 📁 `DZ_Automation/` | [DZ Automation](https://www.youtube.com/@DZAutomation1) | `@DZAutomation1` | `1` | [DZ_Automation/README.md](DZ_Automation/README.md) |
+| 📁 `File_Transfer/` | 📁 File Transfer | `Multi-Creator` | `1` | [File_Transfer/README.md](File_Transfer/README.md) |
+| 📁 `Prompts/` | ✨ Prompt Library | `Multi-Creator` | `1` | [Prompts/README.md](Prompts/README.md) |
+| 📁 `Audio_Edits/` | 🎙️ Audio Edits | `Multi-Creator` | `3` | [Audio_Edits/README.md](Audio_Edits/README.md) |
 
 ## 📱 Other Creators & Tech Guides
 
