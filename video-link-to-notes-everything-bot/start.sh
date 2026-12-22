@@ -45,8 +45,8 @@ case "${1:-start}" in
     fi
     ;;
   restart)
-    "$0" stop
-    "$0" start
+    bash "$DIR/start.sh" stop
+    bash "$DIR/start.sh" start
     ;;
   status)
     if [[ -f "$PID_FILE" ]] && kill -0 "$(cat "$PID_FILE")" 2>/dev/null; then
