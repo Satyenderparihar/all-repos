@@ -309,7 +309,7 @@ jobs:
               croot = root / cdir
               parsed = []
               for p in sorted(croot.iterdir()):
-                  if not p.is_dir() or p.name.startswith("."):
+                  if not p.is_dir() or p.name == "Library" or p.name.startswith("."):
                       continue
                   mds = sorted(p.glob("*.md"))
                   if not mds:
@@ -331,10 +331,17 @@ jobs:
                   f"# {cfg['title']}",
                   "",
                   f"Dedicated folder for {cfg['channel_link']} ({cfg['handle']}) guides · **Total Videos:** `{len(parsed)}` · **Order:** Latest → Oldest (Newest First) · [⬅️ Back to Master Index](../README.md)",
+              ]
+              if cdir == "Prompts":
+                  clines.extend([
+                      "",
+                      "> 📚 **Curated Prompt Library (`57 MD` · `Interactive HTML` · `3 DOCX` · `12 PDF Books`):** [🌐 Browse Blog Library](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/Prompts/Library/) · [🌊 Live Interactive Prompts Viewer](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/Prompts/Library/Google_Flow/Interactive_Prompts_Viewer.html) · [📂 GitHub Library Index](Library/README.md) · [📕 12 PDF Prompt Books](https://github.com/Satyenderparihar/all-repos/releases/tag/prompts-pdfs)",
+                  ])
+              clines.extend([
                   "",
                   "| # | Topic Folder | Upload Date | Platform & Time | Video | Channel | Creator | Open Guide |",
                   "| :-: | :--- | :---: | :--- | :---: | :--- | :--- | :--- |",
-              ]
+              ])
               if parsed:
                   for idx, (_iso, fslug, disp_dt, plat_dur, vid_link, ch, cr, md_name) in enumerate(parsed):
                       num = len(parsed) - idx
