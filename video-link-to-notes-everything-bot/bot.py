@@ -1443,10 +1443,19 @@ def _build_creator_readme_text(
         f"# {cfg['title']}",
         "",
         f"Dedicated folder for {cfg['channel_link']} ({cfg['handle']}) guides · **Total Videos:** `{len(parsed)}` · **Order:** Latest → Oldest (Newest First) · [⬅️ Back to Master Index](../README.md)",
+    ]
+    if creator_dir == "Prompts":
+        lib_blog = _github_pages_guide_url(f"{GITHUB_ASSETS_SUBDIR}/Prompts/Library" if GITHUB_ASSETS_SUBDIR else "Prompts/Library")
+        viewer_url = f"{lib_blog}Google_Flow/Interactive_Prompts_Viewer.html" if lib_blog else "Library/Google_Flow/Interactive_Prompts_Viewer.html"
+        lines.extend([
+            "",
+            f"> 📚 **Curated Prompt Library (`57 MD` · `Interactive HTML` · `3 DOCX` · `12 PDF Books`):** [🌐 Browse Blog Library]({lib_blog}) · [🌊 Live Interactive Prompts Viewer]({viewer_url}) · [📂 GitHub Library Index](Library/README.md) · [📕 12 PDF Prompt Books](https://github.com/{GITHUB_ASSETS_REPO}/releases/tag/prompts-pdfs)",
+        ])
+    lines.extend([
         "",
         "| # | Topic Folder | Upload Date | Platform & Time | Video | Channel | Creator | Open Guide |",
         "| :-: | :--- | :---: | :--- | :---: | :--- | :--- | :--- |",
-    ]
+    ])
     if parsed:
         for idx, (_iso, fslug, disp_dt, plat_dur, vid_link, ch, cr, md_name) in enumerate(parsed):
             num = len(parsed) - idx
@@ -1500,8 +1509,14 @@ def _build_master_readme_text(
     ]
     for cdir, cfg in DEDICATED_CREATORS.items():
         cnt = creator_counts.get(cdir, 0)
+        blog_c = _github_pages_guide_url(f"{GITHUB_ASSETS_SUBDIR}/{cdir}" if GITHUB_ASSETS_SUBDIR else cdir)
+        open_cell = (
+            f"[🌐 Blog]({blog_c}) · [📄 Index]({cdir}/README.md)"
+            if blog_c
+            else f"[{cdir}/README.md]({cdir}/README.md)"
+        )
         lines.append(
-            f"| 📁 `{cdir}/` | {cfg['channel_link']} | {cfg['handle']} | `{cnt}` | [{cdir}/README.md]({cdir}/README.md) |"
+            f"| 📁 `{cdir}/` | {cfg['channel_link']} | {cfg['handle']} | `{cnt}` | {open_cell} |"
         )
 
     lines.extend([
@@ -1619,7 +1634,10 @@ def fast_publish_bundle_to_github(
                 creator_counts: dict[str, int] = {}
                 for cdir in DEDICATED_CREATORS:
                     c_sub = f"{base_sub}/{cdir}" if base_sub else cdir
-                    c_folders = _list_dirs(c_sub)
+                    c_folders = {
+                        d for d in _list_dirs(c_sub)
+                        if d != "Library" and not d.startswith(".")
+                    }
                     if creator_dir == cdir:
                         c_folders.add(safe_slug)
                     c_entries = [(s, f"{s}.md", _fetch_md_text(c_sub, s, cdir)) for s in sorted(c_folders)]
