@@ -665,6 +665,157 @@ def render_index_page(out_file: pathlib.Path, title: str, subtitle: str, folders
     out_file.write_text(html_out, encoding="utf-8")
 
 
+def render_prompts_library(src_root: pathlib.Path, site_root: pathlib.Path) -> str:
+    """Copy Prompts/Library assets, build HTML pages for every .md prompt pack, and return a Blog card HTML."""
+    lib_src = src_root / "Prompts" / "Library"
+    if not lib_src.exists():
+        return ""
+    lib_dst = site_root / NOTES_SUBDIR / "Prompts" / "Library"
+    if lib_dst.exists():
+        shutil.rmtree(lib_dst)
+    shutil.copytree(lib_src, lib_dst)
+
+    lib_items: list[dict] = []
+    for md_p in sorted(lib_src.rglob("*.md")):
+        if md_p.name == "README.md":
+            continue
+        rel = md_p.relative_to(lib_src)
+        rel_no_ext = rel.with_suffix("").as_posix()
+        md_raw = md_p.read_text(encoding="utf-8", errors="ignore")
+        title = extract_title(md_raw, md_p.stem)
+        subcat = rel.parts[0] if len(rel.parts) > 1 else "General"
+        out_html_dir = lib_dst / rel_no_ext
+        out_html_dir.mkdir(parents=True, exist_ok=True)
+        gh_url = f"https://github.com/{REPO_SLUG}/blob/main/{NOTES_SUBDIR}/Prompts/Library/{rel.as_posix()}"
+        parent_href = f"{PAGES_BASE}/{NOTES_SUBDIR}/Prompts/Library/"
+        md_json = json.dumps(md_raw).replace("</", "<\\/")
+        page_html = f"""<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{html.escape(title)} — Prompt Library</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11.9.0/styles/github-dark.min.css" />
+  <style>{COMMON_CSS}</style>
+  {THEME_JS}
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="{PAGES_BASE}/">🚀 Genius Trading Wallah</a>
+      <div class="nav-actions">
+        <a class="btn" href="{parent_href}">⬅️ Prompt Library</a>
+        <a class="btn" href="{html.escape(gh_url)}" target="_blank" rel="noopener">📄 GitHub MD</a>
+        <button class="btn" type="button" onclick="toggleTheme()">🌓 Theme</button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="crumb"><a href="{PAGES_BASE}/">Home</a> / <a href="{PAGES_BASE}/{NOTES_SUBDIR}/Prompts/">Prompts</a> / <a href="{parent_href}">Library</a> / <span>{html.escape(md_p.stem)}</span></div>
+    <article class="article" id="content">Loading prompt...</article>
+  </main>
+  <script id="md-source" type="application/json">{md_json}</script>
+  <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/highlight.js@11.9.0/lib/highlight.min.js"></script>
+  <script>
+    (function() {{
+      const mdText = JSON.parse(document.getElementById('md-source').textContent);
+      marked.setOptions({{ breaks: false, gfm: true }});
+      const container = document.getElementById('content');
+      container.innerHTML = marked.parse(mdText);
+      container.querySelectorAll('pre code').forEach(block => {{
+        if (window.hljs) hljs.highlightElement(block);
+        const pre = block.parentElement;
+        const btn = document.createElement('button');
+        btn.className = 'copy-btn';
+        btn.textContent = 'Copy';
+        btn.onclick = async () => {{
+          try {{
+            await navigator.clipboard.writeText(block.textContent);
+            btn.textContent = 'Copied!';
+            setTimeout(() => btn.textContent = 'Copy', 1400);
+          }} catch (_) {{}}
+        }};
+        pre.appendChild(btn);
+      }});
+    }})();
+  </script>
+</body>
+</html>"""
+        (out_html_dir / "index.html").write_text(page_html, encoding="utf-8")
+        lib_items.append({
+            "slug": md_p.stem,
+            "title": title,
+            "iso_dt": "2026-12-22",
+            "disp_dt": subcat.replace("_", " "),
+            "dur": "",
+            "category": "Prompts",
+            "rel_subpath": f"Prompts/Library/{rel_no_ext}",
+            "href": f"{PAGES_BASE}/{NOTES_SUBDIR}/Prompts/Library/{rel_no_ext}/",
+            "gh_url": gh_url,
+            "thumb": "",
+            "has_mp4": False,
+            "has_yt": False,
+        })
+
+    viewer_url = f"{PAGES_BASE}/{NOTES_SUBDIR}/Prompts/Library/Google_Flow/Interactive_Prompts_Viewer.html"
+    pdfs_url = f"https://github.com/{REPO_SLUG}/releases/tag/prompts-pdfs"
+    extra_cards = f"""
+<h2 class="section-title">🧰 Interactive Tools &amp; PDF Prompt Books</h2>
+<div class="grid">
+  <div class="card">
+    <div class="card-body">
+      <div class="card-meta"><span class="pill live">🌊 Live Web App</span><span>Google Flow Master</span></div>
+      <a class="card-title" href="{viewer_url}">Interactive Prompts Viewer (Browser App)</a>
+      <p style="margin:0;font-size:13px;color:var(--muted)">1-click copy &amp; filter all Google Flow prompts directly in browser.</p>
+      <div class="card-links"><a class="btn primary" href="{viewer_url}">🚀 Open Interactive App</a></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-body">
+      <div class="card-meta"><span class="pill live">📕 12 PDF Books</span><span>~265 MB Archive</span></div>
+      <a class="card-title" href="{pdfs_url}" target="_blank" rel="noopener">All 12 AI Prompt Books (PDF Releases)</a>
+      <p style="margin:0;font-size:13px;color:var(--muted)">AI Image Prompts (108 MB), Bharat AI Books, YouTube Thumbnails &amp; more.</p>
+      <div class="card-links"><a class="btn primary" href="{pdfs_url}" target="_blank" rel="noopener">📥 Download PDFs</a></div>
+    </div>
+  </div>
+</div>"""
+    render_index_page(
+        lib_dst / "index.html",
+        "✨ Full Curated Prompt Library",
+        f"{len(lib_items)} Prompt Guides + Interactive Google Flow HTML Viewer + 12 PDF Prompt Books + 3 DOCX Playbooks.",
+        extra_cards,
+        lib_items,
+        back_href=f"{PAGES_BASE}/{NOTES_SUBDIR}/Prompts/",
+    )
+    lib_home = f"{PAGES_BASE}/{NOTES_SUBDIR}/Prompts/Library/"
+    return f"""
+<h2 class="section-title">📚 Curated Prompt Library ({len(lib_items)} Guides + 12 PDFs)</h2>
+<div class="grid">
+  <div class="card">
+    <div class="card-body">
+      <div class="card-meta"><span class="pill live">✨ {len(lib_items)} MD Guides</span><span>+ 3 DOCX</span></div>
+      <a class="card-title" href="{lib_home}">Browse Full Prompt Library</a>
+      <div class="card-links"><a class="btn primary" href="{lib_home}">📂 Open {len(lib_items)} Guides</a></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-body">
+      <div class="card-meta"><span class="pill live">🌊 Interactive HTML</span><span>Google Flow</span></div>
+      <a class="card-title" href="{viewer_url}">Interactive Prompts Viewer</a>
+      <div class="card-links"><a class="btn primary" href="{viewer_url}">🚀 Launch Viewer</a></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-body">
+      <div class="card-meta"><span class="pill live">📕 12 PDF Books</span><span>GitHub Releases</span></div>
+      <a class="card-title" href="{pdfs_url}" target="_blank" rel="noopener">Download 12 Prompt PDF Books</a>
+      <div class="card-links"><a class="btn primary" href="{pdfs_url}" target="_blank" rel="noopener">📥 Open PDFs</a></div>
+    </div>
+  </div>
+</div>"""
+
+
 def main() -> None:
     src_root = pathlib.Path(NOTES_SUBDIR)
     site_root = pathlib.Path("_site")
@@ -680,7 +831,7 @@ def main() -> None:
         if not cpath.exists():
             continue
         for gdir in sorted(cpath.iterdir()):
-            if not gdir.is_dir() or not list(gdir.glob("*.md")):
+            if not gdir.is_dir() or gdir.name == "Library" or not list(gdir.glob("*.md")):
                 continue
             rel = f"{cdir}/{gdir.name}"
             out_g = site_root / NOTES_SUBDIR / rel
@@ -701,6 +852,8 @@ def main() -> None:
     for lst in [*folder_items.values(), other_items, all_items]:
         lst.sort(key=lambda x: (x["iso_dt"], x["slug"]), reverse=True)
 
+    prompts_extra_html = render_prompts_library(src_root, site_root)
+
     # Dedicated folder pages
     folder_cards = []
     for cdir, meta in DEDICATED_META.items():
@@ -709,7 +862,7 @@ def main() -> None:
             site_root / NOTES_SUBDIR / cdir / "index.html",
             meta["title"],
             meta["desc"],
-            "",
+            prompts_extra_html if cdir == "Prompts" else "",
             folder_items[cdir],
             back_href=f"{PAGES_BASE}/",
         )
