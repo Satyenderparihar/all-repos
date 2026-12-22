@@ -1085,6 +1085,17 @@ DEDICATED_CREATORS: dict[str, dict[str, Any]] = {
             "bypass eranig",
         ),
     },
+    "DZ_Automation": {
+        "title": "🤖 DZ Automation — AI Video & Documentary Systems",
+        "channel_link": "[DZ Automation](https://www.youtube.com/@DZAutomation1)",
+        "handle": "`@DZAutomation1`",
+        "keywords": (
+            "dz automation",
+            "dz_automation",
+            "dzautomation1",
+            "ucidrkvhhnvuuzwwjlin0rsq",
+        ),
+    },
     "File_Transfer": {
         "title": "📁 File Transfer — Wireless & Auto-Sync Guides",
         "channel_link": "📁 File Transfer",
