@@ -21,7 +21,7 @@ BOT_DIR = pathlib.Path(__file__).resolve().parent
 SKILL_FILE = pathlib.Path(
     os.environ.get(
         "SKILL_PATH",
-        "/data/user/0/ai.antialp/files/home/projects/video-link-to-notes-everything/SKILL.md",
+        "/data/user/0/ai.antigem/files/home/projects/video-link-to-notes-everything/SKILL.md",
     )
 )
 TMPDIR = BOT_DIR / "tmp"

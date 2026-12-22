@@ -92,7 +92,7 @@ BOT_TOKEN = os.environ.get("BOT_TOKEN", "").strip()
 SKILL_PATH = Path(
     os.environ.get(
         "SKILL_PATH",
-        "/data/user/0/ai.antialp/files/home/projects/video-link-to-notes-everything/SKILL.md",
+        "/data/user/0/ai.antigem/files/home/projects/video-link-to-notes-everything/SKILL.md",
     )
 )
 ALLOWED_USER_IDS = {
