@@ -2184,7 +2184,7 @@ def pick_key_screenshots(guide_dir: Path, max_count: int) -> list[Path]:
     return selected
 
 
-WATCHED_CHANNELS_STATE_FILE = TMPDIR / "watched_channels.json"
+WATCHED_CHANNELS_STATE_FILE = BASE_DIR / "tmp" / "watched_channels.json"
 WATCHED_YT_CHANNELS: dict[str, dict[str, Any]] = {
     "UCyf1KP1w4XVNKHAGmeEhx1w": {
         "name": "Dipeshkyd",
