@@ -2,10 +2,11 @@
 
 # 🎬 Dipeshkyd — AI Automation & Documentary Series
 
-Dedicated folder for [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) (`@Dipeshkyd`) guides · **Total Videos:** `14` · **Order:** Latest → Oldest (Newest First) · [⬅️ Back to Master Index](../README.md)
+Dedicated folder for [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) (`@Dipeshkyd`) guides · **Total Videos:** `15` · **Order:** Latest → Oldest (Newest First) · [⬅️ Back to Master Index](../README.md)
 
 | # | Topic Folder | Upload Date | Platform & Time | Video | Channel | Creator | Open Guide |
 | :-: | :--- | :---: | :--- | :---: | :--- | :--- | :--- |
+| 15 | `cloud_gpu_colab_mcp_antigravity_guide` | `22 Dec 2026` | 📺 YouTube · `7:48` | [▶️ Watch](https://youtu.be/PG7EgRX1B-M) | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [🌐 Blog](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/Dipeshkyd/cloud_gpu_colab_mcp_antigravity_guide/) · [📄 MD](cloud_gpu_colab_mcp_antigravity_guide/cloud_gpu_colab_mcp_antigravity_guide.md) |
 | 14 | `vox_style_ai_documentaries_antigravity_guide` | `19 Dec 2026` | 📺 YouTube · `16:10` | [▶️ Watch](https://youtu.be/lTsAdEYRyd8?si=rhj8vS6egtmJYTn9) | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [🌐 Blog](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/Dipeshkyd/vox_style_ai_documentaries_antigravity_guide/) · [📄 MD](vox_style_ai_documentaries_antigravity_guide/vox_style_ai_documentaries_antigravity_guide.md) |
 | 13 | `automate_2d_finance_videos_android_guide` | `17 Dec 2026` | 📺 YouTube · `12:55` | [▶️ Watch](https://youtu.be/JzkQYCSm070) | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [🌐 Blog](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/Dipeshkyd/automate_2d_finance_videos_android_guide/) · [📄 MD](automate_2d_finance_videos_android_guide/automate_2d_finance_videos_android_guide.md) |
 | 12 | `youtube_automation_free_ai_antigem_guide` | `12 Dec 2026` | 📺 YouTube · `28:40` | [▶️ Watch](https://youtu.be/PRW6m7Ck4fo) | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | [🌐 Blog](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/Dipeshkyd/youtube_automation_free_ai_antigem_guide/) · [📄 MD](youtube_automation_free_ai_antigem_guide/youtube_automation_free_ai_antigem_guide.md) |

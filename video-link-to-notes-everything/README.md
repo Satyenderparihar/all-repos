@@ -2,13 +2,13 @@
 
 # 📚 Video Notes Guides — Master Index
 
-All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `33` · **Dipeshkyd:** `14` · **Bypass_Earning:** `2` · **DZ_Automation:** `1` · **File_Transfer:** `2` · **Prompts:** `1` · **Audio_Edits:** `4` · **Others:** `9`
+All guides published by **Genius Trading Wallah** via [@videolinktonoteseverything_bot](https://t.me/videolinktonoteseverything_bot) · **Total:** `34` · **Dipeshkyd:** `15` · **Bypass_Earning:** `2` · **DZ_Automation:** `1` · **File_Transfer:** `2` · **Prompts:** `1` · **Audio_Edits:** `4` · **Others:** `9`
 
 ## 🎬 Dedicated Creator Folders
 
 | Creator Folder | Channel | Creator | Videos | Open Folder |
 | :--- | :--- | :--- | :---: | :--- |
-| 📁 `Dipeshkyd/` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | `14` | [🌐 Blog](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/Dipeshkyd/) · [📄 Index](Dipeshkyd/README.md) |
+| 📁 `Dipeshkyd/` | [Dipeshkyd](https://www.youtube.com/@Dipeshkyd) | `@Dipeshkyd` | `15` | [🌐 Blog](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/Dipeshkyd/) · [📄 Index](Dipeshkyd/README.md) |
 | 📁 `Bypass_Earning/` | [Bypass Earning](https://www.youtube.com/@BypassEranig-f3k) | `@BypassEranig-f3k` | `2` | [🌐 Blog](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/Bypass_Earning/) · [📄 Index](Bypass_Earning/README.md) |
 | 📁 `DZ_Automation/` | [DZ Automation](https://www.youtube.com/@DZAutomation1) | `@DZAutomation1` | `1` | [🌐 Blog](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/DZ_Automation/) · [📄 Index](DZ_Automation/README.md) |
 | 📁 `File_Transfer/` | 📁 File Transfer | `Multi-Creator` | `2` | [🌐 Blog](https://satyenderparihar.github.io/all-repos/video-link-to-notes-everything/File_Transfer/) · [📄 Index](File_Transfer/README.md) |
