@@ -1,0 +1,104 @@
+name: Sync Useful Websites README
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'useful-websites/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-useful-websites-readme
+  cancel-in-progress: true
+
+jobs:
+  sync-useful-websites-readme:
+    if: "!startsWith(github.event.head_commit.message, 'chore(readme):')"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Sync useful-websites/README.md via GitHub API (zero clone)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          BRANCH: main
+          TARGET_DIR: useful-websites
+        run: |
+          python3 - <<'PY'
+          import base64, json, os, urllib.request, urllib.error
+
+          repo = os.environ["REPO"]
+          branch = os.environ["BRANCH"]
+          token = os.environ["GH_TOKEN"]
+          target = os.environ["TARGET_DIR"]
+
+          DESCS = {
+              "useful-websites-manual": "Curated & deduplicated Useful Websites & Media Tools directory (formerly `Websites-Scrapes-Manually`)",
+          }
+
+          def api(path, method="GET", data=None):
+              url = f"https://api.github.com{path}"
+              body = json.dumps(data).encode("utf-8") if data is not None else None
+              req = urllib.request.Request(
+                  url,
+                  data=body,
+                  method=method,
+                  headers={
+                      "Authorization": f"Bearer {token}",
+                      "Accept": "application/vnd.github+json",
+                      "Content-Type": "application/json",
+                  },
+              )
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  return json.loads(r.read().decode("utf-8"))
+
+          items = api(f"/repos/{repo}/contents/{target}?ref={branch}")
+          dirs = sorted(
+              x["name"]
+              for x in items
+              if isinstance(x, dict) and x.get("type") == "dir" and not x["name"].startswith(".")
+          )
+
+          lines = [
+              "# 🌐 Useful Websites",
+              "",
+              f"Auto-synced index (**{len(dirs)} folder{'s' if len(dirs) != 1 else ''}**). Any subfolder added or deleted updates this README automatically.",
+              "",
+              "| Subfolder | Contents |",
+              "| --- | --- |",
+          ]
+          if dirs:
+              for d in dirs:
+                  desc = DESCS.get(d, f"`{d}` collection")
+                  lines.append(f"| [`{d}/`]({d}/) | {desc} |")
+          else:
+              lines.append("| — | *No subfolders yet* |")
+          lines.append("")
+          new_text = "\n".join(lines)
+
+          sha = None
+          old_text = ""
+          readme_path = f"{target}/README.md"
+          try:
+              cur = api(f"/repos/{repo}/contents/{readme_path}?ref={branch}")
+              sha = cur.get("sha")
+              old_text = base64.b64decode(cur.get("content", "")).decode("utf-8", errors="ignore")
+          except urllib.error.HTTPError as e:
+              if e.code != 404:
+                  raise
+
+          if old_text == new_text:
+              print(f"{readme_path} already up to date.")
+          else:
+              payload = {
+                  "message": f"chore(readme): sync {readme_path}",
+                  "content": base64.b64encode(new_text.encode("utf-8")).decode("ascii"),
+                  "branch": branch,
+              }
+              if sha:
+                  payload["sha"] = sha
+              api(f"/repos/{repo}/contents/{readme_path}", "PUT", payload)
+              print(f"Updated {readme_path} with {len(dirs)} subfolder(s)!")
+          PY
