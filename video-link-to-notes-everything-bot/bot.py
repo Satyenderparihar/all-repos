@@ -26,6 +26,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import uuid
+import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
@@ -100,6 +101,14 @@ ALLOWED_USER_IDS = {
     for s in os.environ.get("ALLOWED_USER_IDS", "").split(",")
     if s.strip()
 }
+ALLOWED_CHAT_IDS = [
+    int(s.strip())
+    for s in os.environ.get("ALLOWED_CHAT_IDS", "").split(",")
+    if s.strip().lstrip("-").isdigit()
+]
+YT_WATCH_INTERVAL_SECONDS = max(
+    60, int(os.environ.get("YT_WATCH_INTERVAL_SECONDS", "300"))
+)
 JOB_TIMEOUT_SECONDS = int(os.environ.get("JOB_TIMEOUT_SECONDS", "1800"))
 MAX_CONCURRENT_JOBS = max(1, int(os.environ.get("MAX_CONCURRENT_JOBS", "1")))
 AGY_MODEL = os.environ.get("AGY_MODEL", "").strip()
@@ -2175,6 +2184,165 @@ def pick_key_screenshots(guide_dir: Path, max_count: int) -> list[Path]:
     return selected
 
 
+WATCHED_CHANNELS_STATE_FILE = TMPDIR / "watched_channels.json"
+WATCHED_YT_CHANNELS: dict[str, dict[str, Any]] = {
+    "UCyf1KP1w4XVNKHAGmeEhx1w": {
+        "name": "Dipeshkyd",
+        "handle": "@Dipeshkyd",
+        "url": "https://www.youtube.com/@Dipeshkyd",
+        "folder": "Dipeshkyd",
+        "seed_ids": {
+            "lTsAdEYRyd8",
+            "JzkQYCSm070",
+            "PRW6m7Ck4fo",
+            "UQ9Up5m7GTA",
+            "nAIPwvRwC1g",
+            "F_UVoN3conA",
+            "x91WSj5dJfk",
+            "I6KoJ7zpaN4",
+            "faAj5PCkcjY",
+            "Eg--8z9jz9k",
+            "uZJPMTKVs_U",
+            "iHoS37EtfHI",
+            "kUAV4o0bAEQ",
+            "jHoEZbAvDjs",
+        },
+        "auto_detect_after": "2026-12-20",
+    },
+}
+
+
+def parse_youtube_rss(xml_bytes: bytes) -> list[dict[str, str]]:
+    """Parse YouTube Atom RSS XML into chronological (oldest -> newest) entries."""
+    root = ET.fromstring(xml_bytes)
+    ns = {
+        "atom": "http://www.w3.org/2005/Atom",
+        "yt": "http://www.youtube.com/xml/schemas/2015",
+    }
+    entries: list[dict[str, str]] = []
+    for entry in root.findall("atom:entry", ns):
+        vid = (entry.findtext("yt:videoId", "", ns) or "").strip()
+        if not vid:
+            continue
+        title = (entry.findtext("atom:title", "", ns) or f"Video {vid}").strip()
+        pub_raw = (entry.findtext("atom:published", "", ns) or "").strip()
+        pub_date = pub_raw[:10] if len(pub_raw) >= 10 else ""
+        entries.append(
+            {
+                "video_id": vid,
+                "title": title,
+                "published": pub_date,
+                "published_raw": pub_raw,
+                "url": f"https://youtu.be/{vid}",
+            }
+        )
+    entries.reverse()
+    return entries
+
+
+def fetch_youtube_rss(channel_id: str, timeout: int = 20) -> list[dict[str, str]]:
+    """Fetch official YouTube Atom feed for a channel ID (zero API key needed)."""
+    feed_url = f"https://www.youtube.com/feeds/videos.xml?channel_id={urllib.parse.quote(channel_id)}"
+    req = urllib.request.Request(
+        feed_url,
+        headers={"User-Agent": "Mozilla/5.0 (compatible; VideoNotesBot/1.0)"},
+    )
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return parse_youtube_rss(resp.read())
+
+
+def fetch_github_folder_video_ids(folder_name: str) -> set[str]:
+    """Read published YouTube video IDs from the channel's GitHub README.md."""
+    if not GITHUB_ASSETS_REPO or not folder_name or not shutil.which("gh"):
+        return set()
+    readme_rel = (
+        f"{GITHUB_ASSETS_SUBDIR}/{folder_name}/README.md"
+        if GITHUB_ASSETS_SUBDIR
+        else f"{folder_name}/README.md"
+    )
+    try:
+        info = _gh_api_json(
+            f"repos/{GITHUB_ASSETS_REPO}/contents/{urllib.parse.quote(readme_rel, safe='/')}?ref={GITHUB_ASSETS_BRANCH}",
+            timeout=15,
+        )
+        content_b64 = info.get("content", "")
+        if not content_b64:
+            return set()
+        txt = base64.b64decode(content_b64).decode("utf-8", errors="ignore")
+        ids = set(re.findall(r"(?:youtu\.be/|youtube\.com/(?:watch\?v=|shorts/))([A-Za-z0-9_-]{11})", txt))
+        return ids
+    except Exception:
+        return set()
+
+
+def load_watched_state(state_file: Path = WATCHED_CHANNELS_STATE_FILE) -> dict[str, Any]:
+    """Load persisted YouTube channel watcher state from JSON."""
+    if state_file.exists():
+        try:
+            data = json.loads(state_file.read_text(encoding="utf-8"))
+            if isinstance(data, dict):
+                data.setdefault("channels", {})
+                return data
+        except Exception:
+            pass
+    return {"channels": {}}
+
+
+def save_watched_state(
+    state: dict[str, Any], state_file: Path = WATCHED_CHANNELS_STATE_FILE
+) -> None:
+    """Atomically persist YouTube channel watcher state."""
+    state_file.parent.mkdir(parents=True, exist_ok=True)
+    tmp_path = state_file.with_suffix(".tmp")
+    tmp_path.write_text(json.dumps(state, indent=2, ensure_ascii=False), encoding="utf-8")
+    tmp_path.replace(state_file)
+
+
+def find_new_channel_videos(
+    channel_id: str,
+    cfg: dict[str, Any],
+    entries: list[dict[str, str]],
+    state: dict[str, Any],
+    github_ids: Optional[set[str]] = None,
+    include_waiting_auth: bool = False,
+) -> list[dict[str, str]]:
+    """Return unseen new channel uploads while safely seeding pre-automation history."""
+    channels = state.setdefault("channels", {})
+    ch_state = channels.setdefault(channel_id, {})
+    seen = set(ch_state.get("seen_ids") or [])
+    waiting_auth = set(ch_state.get("waiting_auth_ids") or [])
+    seed_ids = set(cfg.get("seed_ids") or set())
+    known = seen | seed_ids | (github_ids or set())
+
+    cutoff = str(cfg.get("auto_detect_after") or "").strip()
+    if not ch_state.get("initialized"):
+        for ent in entries:
+            vid = ent["video_id"]
+            pub = ent.get("published", "")
+            if vid in known or (cutoff and pub and pub < cutoff):
+                seen.add(vid)
+        ch_state["initialized"] = True
+
+    seen |= seed_ids | (github_ids or set())
+    if include_waiting_auth:
+        waiting_auth.clear()
+
+    new_entries: list[dict[str, str]] = []
+    for ent in entries:
+        vid = ent["video_id"]
+        if vid in seen or vid in waiting_auth:
+            continue
+        pub = ent.get("published", "")
+        if cutoff and pub and pub < cutoff:
+            seen.add(vid)
+            continue
+        new_entries.append(ent)
+
+    ch_state["seen_ids"] = sorted(seen)
+    ch_state["waiting_auth_ids"] = sorted(waiting_auth)
+    return new_entries
+
+
 @dataclass
 class Job:
     chat_id: int
@@ -2188,6 +2356,7 @@ class Job:
     temp_file: Optional[Path] = None
     cancelled: bool = False
     proc: Optional[subprocess.Popen[str]] = field(default=None, repr=False)
+    on_complete: Optional[Callable[[bool, str], None]] = field(default=None, repr=False)
 
 
 class VideoNotesBot:
@@ -2197,6 +2366,7 @@ class VideoNotesBot:
         self.active_jobs: dict[int, Job] = {}
         self.queued_jobs: dict[int, list[Job]] = {}
         self.lock = threading.Lock()
+        self.watch_lock = threading.Lock()
         self.running = True
         self.workers: list[threading.Thread] = []
 
@@ -2209,6 +2379,7 @@ class VideoNotesBot:
         commands = [
             {"command": "start", "description": "Bot welcome & usage guide"},
             {"command": "notes", "description": "Generate full notes from a video link"},
+            {"command": "watch", "description": "YouTube channel auto-watch status/check"},
             {"command": "status", "description": "Check tools & skill readiness"},
             {"command": "guides", "description": "List saved Markdown guides"},
             {"command": "latest", "description": "Send latest generated .md guide"},
@@ -2267,6 +2438,7 @@ class VideoNotesBot:
         user_note: str = "",
         batch_label: str = "",
         temp_file: Optional[Path] = None,
+        on_complete: Optional[Callable[[bool, str], None]] = None,
     ) -> bool:
         with self.lock:
             active = self.active_jobs.get(chat_id)
@@ -2311,6 +2483,7 @@ class VideoNotesBot:
             user_note=user_note,
             batch_label=batch_label,
             temp_file=temp_file,
+            on_complete=on_complete,
         )
         with self.lock:
             self.queued_jobs.setdefault(chat_id, []).append(job)
@@ -2318,6 +2491,19 @@ class VideoNotesBot:
         return True
 
     def _process_job(self, job: Job) -> None:
+        finished_notified = False
+
+        def _notify_complete(ok: bool, reason: str) -> None:
+            nonlocal finished_notified
+            if finished_notified:
+                return
+            finished_notified = True
+            if job.on_complete:
+                try:
+                    job.on_complete(ok, reason)
+                except Exception as cb_err:
+                    log(f"on_complete callback error: {cb_err}")
+
         agy_bin = shutil.which("agy")
         if not agy_bin:
             self.api.edit_message(
@@ -2325,6 +2511,7 @@ class VideoNotesBot:
                 job.status_message_id,
                 "❌ `agy` CLI nahi mila PATH me. Please check Antigravity CLI installation.",
             )
+            _notify_complete(False, "agy_missing")
             return
 
         cleaned = cleanup_old_guides()
@@ -2373,6 +2560,7 @@ class VideoNotesBot:
             ):
                 proc = subprocess.Popen(
                     cmd,
+                    stdin=subprocess.DEVNULL,
                     stdout=fout,
                     stderr=ferr,
                     text=True,
@@ -2397,10 +2585,44 @@ class VideoNotesBot:
                         self.api.edit_message(
                             job.chat_id, job.status_message_id, "🛑 Job cancelled."
                         )
+                        _notify_complete(False, "cancelled")
                         return
 
                     elapsed = int(time.time() - started_at)
+                    if elapsed >= 4 and stderr_file.exists():
+                        try:
+                            err_head = stderr_file.read_text(encoding="utf-8", errors="ignore")[:2048].lower()
+                        except Exception:
+                            err_head = ""
+                        if "authentication required" in err_head or "visit the url to log in" in err_head:
+                            try:
+                                os.killpg(os.getpgid(proc.pid), signal.SIGKILL)
+                            except Exception:
+                                pass
+                            self.api.edit_message(
+                                job.chat_id,
+                                job.status_message_id,
+                                "🔐 Antigravity CLI (`agy`) logged in nahi hai.\n\n"
+                                "Termux me ek baar ye command chalao aur browser se login complete karo:\n"
+                                "agy login\n\n"
+                                "Login complete hone ke baad `/watch check` bhejo ya video link dubara bhejo! 🚀",
+                            )
+                            log(f"Job agy auth required (early abort {elapsed}s) chat={job.chat_id}")
+                            _notify_complete(False, "auth_required")
+                            return
+
                     if elapsed > JOB_TIMEOUT_SECONDS + 30:
+                        try:
+                            os.killpg(os.getpgid(proc.pid), signal.SIGKILL)
+                        except Exception:
+                            pass
+                        self.api.edit_message(
+                            job.chat_id,
+                            job.status_message_id,
+                            f"⏱️ Timeout after {JOB_TIMEOUT_SECONDS}s. Chhota video link try karo ya /status check karo.",
+                        )
+                        _notify_complete(False, "timeout")
+                        return
                         try:
                             os.killpg(os.getpgid(proc.pid), signal.SIGKILL)
                         except Exception:
@@ -2448,6 +2670,10 @@ class VideoNotesBot:
                     friendly = f"❌ Skill error: {agy_error}"
                 self.api.edit_message(job.chat_id, job.status_message_id, friendly)
                 log(f"Job agy error chat={job.chat_id}: {agy_error[:250]}")
+                _notify_complete(
+                    False,
+                    "auth_required" if ("auth" in low_err or "login" in low_err) else "agy_error",
+                )
                 return
 
             if proc.returncode != 0 and not reply:
@@ -2460,6 +2686,7 @@ class VideoNotesBot:
                 log(
                     f"Job failed chat={job.chat_id} rc={proc.returncode}: {err_tail[:250]}"
                 )
+                _notify_complete(False, f"exit_{proc.returncode}")
                 return
 
             guide_dir = find_new_guide_dir(before_dirs, started_at, reply)
@@ -2500,6 +2727,7 @@ class VideoNotesBot:
                     job.status_message_id,
                     f"✅ {job.batch_label}Done in {tm}m {ts:02d}s! [{render_progress_bar(100)}] 100%",
                 )
+                _notify_complete(True, "done")
             else:
                 self.api.edit_message(
                     job.chat_id,
@@ -2509,8 +2737,10 @@ class VideoNotesBot:
                 log(
                     f"No new yt_guide_* directory detected in {OUTPUT_ROOT} for chat={job.chat_id}"
                 )
+                _notify_complete(False, "no_output_dir")
 
         finally:
+            _notify_complete(False, "exception")
             job.proc = None
             for f in (stdout_file, stderr_file):
                 try:
@@ -2631,6 +2861,12 @@ class VideoNotesBot:
             )
             return
 
+        with self.watch_lock:
+            st = load_watched_state()
+            if st.get("last_chat_id") != chat_id:
+                st["last_chat_id"] = chat_id
+                save_watched_state(st)
+
         text = (msg.get("text") or msg.get("caption") or "").strip()
 
         if text.startswith("/"):
@@ -2650,6 +2886,7 @@ class VideoNotesBot:
                     "• 📝 Full Verbatim Transcript (expandable section inside `.md`)\n\n"
                     "*Commands:*\n"
                     "/notes `<url>` — Notes banao (ya seedha link paste karo)\n"
+                    "/watch — Dipeshkyd auto-watch status (`check` se abhi scan karo)\n"
                     "/status — Tools check karo (`agy`, `yt-dlp`, `ffmpeg`)\n"
                     "/guides — Saved guides list\n"
                     "/latest — Latest `.md` guide bhejo\n"
@@ -2657,6 +2894,35 @@ class VideoNotesBot:
                     "/help — Help & supported platforms"
                 )
                 self.api.send_message(chat_id, welcome, reply_to_message_id=message_id)
+                return
+
+            if cmd == "/watch":
+                sub = arg.lower().strip()
+                if sub in ("check", "scan", "now", "retry"):
+                    self.api.send_message(
+                        chat_id,
+                        "🔍 *YouTube Channel Auto-Watcher* — abhi check kar raha hoon...",
+                        reply_to_message_id=message_id,
+                    )
+                    threading.Thread(
+                        target=self._check_watched_channels_once,
+                        kwargs={"manual": True, "reply_chat_id": chat_id, "reply_message_id": message_id},
+                        daemon=True,
+                    ).start()
+                    return
+                with self.watch_lock:
+                    st = load_watched_state()
+                lines = ["📡 *YouTube Channel Auto-Watcher*", f"⏱️ Check Interval: every `{YT_WATCH_INTERVAL_SECONDS // 60} min`", ""]
+                for cid, cfg in WATCHED_YT_CHANNELS.items():
+                    ch_st = (st.get("channels") or {}).get(cid, {})
+                    seen_n = len(ch_st.get("seen_ids") or [])
+                    wait_n = len(ch_st.get("waiting_auth_ids") or [])
+                    last_chk = ch_st.get("last_checked_at") or "not yet"
+                    lines.append(f"• [{cfg['name']}]({cfg['url']}) (`{cfg['handle']}`)")
+                    lines.append(f"  ID: `{cid}` | Seeded/Done: `{seen_n}` | Waiting Auth: `{wait_n}`")
+                    lines.append(f"  Last Check: `{last_chk}`")
+                lines.append("\nAbhi scan karne ke liye `/watch check` bhejo.")
+                self.api.send_message(chat_id, "\n".join(lines), reply_to_message_id=message_id)
                 return
 
             if cmd == "/help":
@@ -2891,6 +3157,138 @@ class VideoNotesBot:
                 log(f"Inbox loop warning: {e}")
             time.sleep(3)
 
+    def _get_notify_chat_ids(self) -> list[int]:
+        if ALLOWED_CHAT_IDS:
+            return list(ALLOWED_CHAT_IDS)
+        ids = [int(u) for u in ALLOWED_USER_IDS if u.lstrip("-").isdigit()]
+        if ids:
+            return ids
+        st = load_watched_state()
+        last_cid = st.get("last_chat_id")
+        return [int(last_cid)] if isinstance(last_cid, int) else []
+
+    def _check_watched_channels_once(
+        self,
+        manual: bool = False,
+        reply_chat_id: Optional[int] = None,
+        reply_message_id: int = 0,
+    ) -> None:
+        if not WATCHED_YT_CHANNELS:
+            return
+        targets = [reply_chat_id] if reply_chat_id else self._get_notify_chat_ids()
+        if not targets:
+            log("YT watcher skipped enqueue: no ALLOWED_CHAT_IDS / ALLOWED_USER_IDS / last_chat_id set.")
+            return
+
+        total_queued = 0
+        for cid, cfg in WATCHED_YT_CHANNELS.items():
+            try:
+                entries = fetch_youtube_rss(cid, timeout=20)
+                gh_ids = fetch_github_folder_video_ids(cfg.get("folder", ""))
+                with self.watch_lock:
+                    state = load_watched_state()
+                    ch_st = state.setdefault("channels", {}).setdefault(cid, {})
+                    in_flight = set(ch_st.get("in_flight_ids") or [])
+                    new_entries = find_new_channel_videos(
+                        cid,
+                        cfg,
+                        entries,
+                        state,
+                        github_ids=gh_ids,
+                        include_waiting_auth=manual,
+                    )
+                    new_entries = [e for e in new_entries if e["video_id"] not in in_flight]
+                    ch_st["last_checked_at"] = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+                    for ent in new_entries:
+                        in_flight.add(ent["video_id"])
+                    ch_st["in_flight_ids"] = sorted(in_flight)
+                    save_watched_state(state)
+
+                for ent in new_entries:
+                    vid = ent["video_id"]
+                    title = ent["title"]
+                    pub = ent.get("published") or datetime.now().strftime("%Y-%m-%d")
+                    url = ent["url"]
+                    note = (
+                        f"Auto-detected new upload from {cfg['name']} ({cfg['handle']}), "
+                        f"published {pub}. Title: {title}. Save in {cfg['folder']} folder."
+                    )
+                    banner = (
+                        f"🔔 *New Upload Detected on {cfg['name']}!*\n"
+                        f"📺 {title}\n"
+                        f"📅 Upload Date: `{pub}`\n"
+                        f"🔗 {url}\n\n"
+                        "⚙️ Auto-generating notes + screenshots & publishing to GitHub..."
+                    )
+                    for target_chat in targets:
+                        try:
+                            self.api.send_message(target_chat, banner)
+                        except Exception as msg_err:
+                            log(f"YT watcher banner send error: {msg_err}")
+
+                        def _make_cb(channel_id: str, video_id: str):
+                            def _on_done(ok: bool, reason: str) -> None:
+                                with self.watch_lock:
+                                    st = load_watched_state()
+                                    cst = st.setdefault("channels", {}).setdefault(channel_id, {})
+                                    inf = set(cst.get("in_flight_ids") or [])
+                                    inf.discard(video_id)
+                                    cst["in_flight_ids"] = sorted(inf)
+                                    seen = set(cst.get("seen_ids") or [])
+                                    wait_a = set(cst.get("waiting_auth_ids") or [])
+                                    if ok:
+                                        seen.add(video_id)
+                                        wait_a.discard(video_id)
+                                    elif reason == "auth_required":
+                                        wait_a.add(video_id)
+                                    cst["seen_ids"] = sorted(seen)
+                                    cst["waiting_auth_ids"] = sorted(wait_a)
+                                    save_watched_state(st)
+                            return _on_done
+
+                        enqueued = self._enqueue_job(
+                            chat_id=target_chat,
+                            user_id=target_chat,
+                            message_id=0,
+                            source=url,
+                            source_type="url",
+                            user_note=note,
+                            batch_label="[Auto-YT] ",
+                            on_complete=_make_cb(cid, vid),
+                        )
+                        if not enqueued:
+                            with self.watch_lock:
+                                st = load_watched_state()
+                                cst = st.setdefault("channels", {}).setdefault(cid, {})
+                                inf = set(cst.get("in_flight_ids") or [])
+                                inf.discard(vid)
+                                cst["in_flight_ids"] = sorted(inf)
+                                save_watched_state(st)
+                        else:
+                            total_queued += 1
+            except Exception as e:
+                log(f"YT channel watcher error ({cfg.get('name', cid)}): {e}")
+
+        if manual and reply_chat_id and total_queued == 0:
+            self.api.send_message(
+                reply_chat_id,
+                "✅ Sab watched channels check ho gaye — koi naya pending video nahi mila.",
+                reply_to_message_id=reply_message_id,
+            )
+
+    def _youtube_channel_watcher_loop(self) -> None:
+        """Poll watched YouTube channels via Atom RSS every YT_WATCH_INTERVAL_SECONDS."""
+        for _ in range(5):
+            if not self.running:
+                return
+            time.sleep(1)
+        while self.running:
+            self._check_watched_channels_once(manual=False)
+            for _ in range(YT_WATCH_INTERVAL_SECONDS):
+                if not self.running:
+                    break
+                time.sleep(1)
+
     def _code_backup_loop(self) -> None:
         """Realtime watcher: push safe bot folder + SKILL.md changes to GitHub every 12s."""
         try:
@@ -2926,6 +3324,7 @@ class VideoNotesBot:
         self.register_commands()
         self.start_workers()
         threading.Thread(target=self._inbox_loop, name="inbox-watcher", daemon=True).start()
+        threading.Thread(target=self._youtube_channel_watcher_loop, name="yt-channel-watcher", daemon=True).start()
         threading.Thread(target=self._code_backup_loop, name="github-code-sync", daemon=True).start()
 
         offset: Optional[int] = None
