@@ -2,7 +2,7 @@
 
 # 📦 All Repositories & Video Notes Archive
 
-Auto-synced directory index (**15 folders**). Any folder added or deleted updates this README automatically.
+Auto-synced directory index (**14 folders**). Any folder added or deleted updates this README automatically.
 
 | # | Folder | Open |
 | :-: | :--- | :--- |
@@ -18,6 +18,5 @@ Auto-synced directory index (**15 folders**). Any folder added or deleted update
 | 10 | `gravitas-security-skills` | [Browse](gravitas-security-skills/) |
 | 11 | `headroom` | [Browse](headroom/) |
 | 12 | `hermes-agent` | [Browse](hermes-agent/) |
-| 13 | `instagram-agent-skill` | [Browse](instagram-agent-skill/) |
-| 14 | `openreply` | [Browse](openreply/) |
-| 15 | `ytb-edit-kit` | [Browse](ytb-edit-kit/) |
+| 13 | `openreply` | [Browse](openreply/) |
+| 14 | `ytb-edit-kit` | [Browse](ytb-edit-kit/) |
