@@ -3278,6 +3278,16 @@ class VideoNotesBot:
 
     def _youtube_channel_watcher_loop(self) -> None:
         """Poll watched YouTube channels via Atom RSS every YT_WATCH_INTERVAL_SECONDS."""
+        with self.watch_lock:
+            st = load_watched_state()
+            changed = False
+            for ch_st in (st.get("channels") or {}).values():
+                if ch_st.get("in_flight_ids"):
+                    ch_st["in_flight_ids"] = []
+                    changed = True
+            if changed:
+                save_watched_state(st)
+
         for _ in range(5):
             if not self.running:
                 return
