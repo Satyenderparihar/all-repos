@@ -1,9 +1,0 @@
-.env
-runs/
-output/
-queue_inbox/
-tmp/
-*.log
-__pycache__/
-*.pyc
-bot.pid
