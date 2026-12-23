@@ -2,7 +2,7 @@
 
 # 📦 All Repositories & Video Notes Archive
 
-Auto-synced directory index (**10 folders**). Any folder added or deleted updates this README automatically.
+Auto-synced directory index (**9 folders**). Any folder added or deleted updates this README automatically.
 
 | # | Folder | Open |
 | :-: | :--- | :--- |
@@ -13,6 +13,5 @@ Auto-synced directory index (**10 folders**). Any folder added or deleted update
 | 5 | `Useful-Websites` | [Browse](Useful-Websites/) |
 | 6 | `Websites-Scrapers` | [Browse](Websites-Scrapers/) |
 | 7 | `Websites-Scrapes-Manually` | [Browse](Websites-Scrapes-Manually/) |
-| 8 | `get-shit-done` | [Browse](get-shit-done/) |
-| 9 | `gravitas-security-skills` | [Browse](gravitas-security-skills/) |
-| 10 | `hermes-agent` | [Browse](hermes-agent/) |
+| 8 | `gravitas-security-skills` | [Browse](gravitas-security-skills/) |
+| 9 | `hermes-agent` | [Browse](hermes-agent/) |
