@@ -2,14 +2,13 @@
 
 # 📦 All Repositories & Video Notes Archive
 
-Auto-synced directory index (**7 folders**). Any folder added or deleted updates this README automatically.
+Auto-synced directory index (**6 folders**). Any folder added or deleted updates this README automatically.
 
 | # | Folder | Open |
 | :-: | :--- | :--- |
-| 1 | `32-claude-code-skills-and-repos` | [Browse](32-claude-code-skills-and-repos/) |
-| 2 | `Android-Tools` | [Browse](Android-Tools/) |
-| 3 | `Genius-Book-Topic-Editor` | [Browse](Genius-Book-Topic-Editor/) |
-| 4 | `Genius-Trading-Wallah` | [Browse](Genius-Trading-Wallah/) |
-| 5 | `gravitas-security-skills` | [Browse](gravitas-security-skills/) |
-| 6 | `hermes-agent` | [Browse](hermes-agent/) |
-| 7 | `useful-websites` | [Browse](useful-websites/) |
+| 1 | `Android-Tools` | [Browse](Android-Tools/) |
+| 2 | `Genius-Book-Topic-Editor` | [Browse](Genius-Book-Topic-Editor/) |
+| 3 | `Genius-Trading-Wallah` | [Browse](Genius-Trading-Wallah/) |
+| 4 | `gravitas-security-skills` | [Browse](gravitas-security-skills/) |
+| 5 | `hermes-agent` | [Browse](hermes-agent/) |
+| 6 | `useful-websites` | [Browse](useful-websites/) |
