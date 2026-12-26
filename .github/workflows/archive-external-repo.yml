@@ -105,18 +105,6 @@ jobs:
               target.parent.mkdir(parents=True, exist_ok=True)
               shutil.copy2(p, target)
               copied += 1
-
-          meta_note = [
-              f"# 📦 Archived Repository: `{owner_repo}`",
-              "",
-              f"- **Source:** https://github.com/{owner_repo}",
-              f"- **Upstream Commit:** `{src_sha}`",
-              f"- **Archived At:** `{datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')}`",
-              f"- **Files Archived:** `{copied}`",
-          ]
-          if skipped:
-              meta_note.append(f"- **Skipped (>95 MB GitHub limit):** {', '.join(skipped[:20])}")
-          (dst / "ARCHIVED_SOURCE.md").write_text("\n".join(meta_note) + "\n", encoding="utf-8")
           print(f"Copied {copied} files into all-repos/{folder}/ (skipped {len(skipped)} oversized files)")
           PY
           cd all-repos
