@@ -2,7 +2,7 @@
 
 # 📦 All Repositories & Video Notes Archive
 
-Auto-synced directory index (**7 folders**). Any folder added or deleted updates this README automatically.
+Auto-synced directory index (**6 folders**). Any folder added or deleted updates this README automatically.
 
 | # | Folder | Open |
 | :-: | :--- | :--- |
@@ -12,4 +12,3 @@ Auto-synced directory index (**7 folders**). Any folder added or deleted updates
 | 4 | `VoiceStudio` | [Browse](VoiceStudio/) |
 | 5 | `hermes-agent` | [Browse](hermes-agent/) |
 | 6 | `useful-websites` | [Browse](useful-websites/) |
-| 7 | `video-link-to-notes-everything-video-notes` | [Browse](video-link-to-notes-everything/) |
