@@ -1,0 +1,144 @@
+name: Archive External GitHub Repo into all-repos
+
+on:
+  workflow_dispatch:
+    inputs:
+      repo_url:
+        description: "External GitHub repo URL or owner/repo"
+        required: true
+        type: string
+      folder_name:
+        description: "Optional target folder name in all-repos root"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: archive-external-repo
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Parse repo URL & target folder
+        id: meta
+        env:
+          RAW_URL: ${{ inputs.repo_url }}
+          CUSTOM_FOLDER: ${{ inputs.folder_name }}
+        run: |
+          python3 - <<'PY'
+          import os, re, urllib.request, json
+          raw = os.environ["RAW_URL"].strip().rstrip("/")
+          custom = os.environ["CUSTOM_FOLDER"].strip().strip("/")
+          if raw.endswith(".git"):
+              raw = raw[:-4]
+          m = re.search(r"(?:https?://github\.com/)?([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)$", raw)
+          if not m:
+              raise SystemExit(f"Invalid GitHub repo spec: {raw}")
+          owner_repo = m.group(1)
+          owner, repo = owner_repo.split("/", 1)
+          if owner.lower() == "satyenderparihar":
+              raise SystemExit(f"Skipping own repo: {owner_repo}")
+          folder = re.sub(r"[^A-Za-z0-9._-]+", "-", custom or repo).strip("-")
+          clone_url = f"https://github.com/{owner_repo}.git"
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"owner_repo={owner_repo}\n")
+              f.write(f"folder={folder}\n")
+              f.write(f"clone_url={clone_url}\n")
+          print("Parsed:", owner_repo, "->", folder)
+          PY
+
+      - name: Shallow clone external repo (latest snapshot)
+        run: |
+          git clone --depth 1 "${{ steps.meta.outputs.clone_url }}" _ext_repo
+          SRC_SHA=$(git -C _ext_repo rev-parse --short HEAD)
+          echo "SRC_SHA=$SRC_SHA" >> "$GITHUB_ENV"
+          rm -rf _ext_repo/.git
+
+      - name: Sparse checkout target folder in all-repos
+        uses: actions/checkout@v4
+        with:
+          path: all-repos
+          sparse-checkout: |
+            ${{ steps.meta.outputs.folder }}
+          sparse-checkout-cone-mode: true
+          fetch-depth: 1
+
+      - name: Replace archived folder safely (exclude >95MB binaries) and push
+        run: |
+          python3 - <<'PY'
+          import json, os, shutil
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          folder = os.environ["FOLDER_NAME"]
+          owner_repo = os.environ["OWNER_REPO"]
+          clone_url = os.environ["CLONE_URL"]
+          src_sha = os.environ.get("SRC_SHA", "")
+
+          src = Path("_ext_repo")
+          dst = Path("all-repos") / folder
+          if dst.exists():
+              shutil.rmtree(dst)
+          dst.mkdir(parents=True, exist_ok=True)
+
+          max_bytes = 95 * 1024 * 1024
+          copied = 0
+          skipped = []
+          for p in src.rglob("*"):
+              rel = p.relative_to(src)
+              if p.is_symlink():
+                  continue
+              if p.is_dir():
+                  (dst / rel).mkdir(parents=True, exist_ok=True)
+                  continue
+              sz = p.stat().st_size
+              if sz > max_bytes:
+                  skipped.append(f"{rel.as_posix()} ({sz // (1024*1024)} MB)")
+                  continue
+              target = dst / rel
+              target.parent.mkdir(parents=True, exist_ok=True)
+              shutil.copy2(p, target)
+              copied += 1
+
+          meta_note = [
+              f"# 📦 Archived Repository: `{owner_repo}`",
+              "",
+              f"- **Source:** https://github.com/{owner_repo}",
+              f"- **Upstream Commit:** `{src_sha}`",
+              f"- **Archived At:** `{datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')}`",
+              f"- **Files Archived:** `{copied}`",
+          ]
+          if skipped:
+              meta_note.append(f"- **Skipped (>95 MB GitHub limit):** {', '.join(skipped[:20])}")
+          (dst / "ARCHIVED_SOURCE.md").write_text("\n".join(meta_note) + "\n", encoding="utf-8")
+          print(f"Copied {copied} files into all-repos/{folder}/ (skipped {len(skipped)} oversized files)")
+          PY
+          cd all-repos
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A "${{ steps.meta.outputs.folder }}"
+          if git diff --cached --quiet; then
+            echo "Already archived and up to date."
+            echo "CHANGED=false" >> "$GITHUB_ENV"
+            exit 0
+          fi
+          git commit -m "feat(archive): clone ${{ steps.meta.outputs.owner_repo }} into ${{ steps.meta.outputs.folder }}/"
+          git pull --rebase origin main
+          git push origin main
+          echo "CHANGED=true" >> "$GITHUB_ENV"
+        env:
+          FOLDER_NAME: ${{ steps.meta.outputs.folder }}
+          OWNER_REPO: ${{ steps.meta.outputs.owner_repo }}
+          CLONE_URL: ${{ steps.meta.outputs.clone_url }}
+
+      - name: Sync root README.md in all-repos
+        if: env.CHANGED == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run sync-root-readme.yml --repo "${{ github.repository }}" || true
